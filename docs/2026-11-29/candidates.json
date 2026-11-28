@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-29",
+  "candidates": [
+    {"emoji": "💰", "group": "경제·생활", "title": "한국은행이 금리를 3.25%로 올렸어요", "summary": "한국은행이 11월 26일 기준금리를 연 3.00%에서 3.25%로 0.25%포인트 올렸다. 올해 세 번째 인상이다.", "hook": "금리가 오르면 엄마 아빠의 대출 이자와 저금통(예금) 이자가 어떻게 달라질까? 돈의 값, 이자 이야기.", "sources": ["https://www.hankyung.com/article/2026112620816", "https://www.ytn.co.kr/_cs/_ln_0102_202611261014324589_005.html"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "LG, 베테랑 포수 김민식 영입!", "summary": "LG 트윈스가 11월 26일 SSG에서 나온 베테랑 포수 김민식을 영입했다. 주전 박동원이 FA 시장에 나온 가운데 포수진을 보강한다.", "hook": "우리 LG의 안방마님은 누가 될까? 포수가 하는 일과 FA 이야기.", "sources": ["https://sports.khan.co.kr/article/202611261008003", "https://www.newspim.com/news/view/20261126000411"]},
+    {"emoji": "🌙", "group": "우주·천문", "title": "달에 원자로를 세운다고?", "summary": "NASA가 11월 23일 달 표면에 놓을 20kW급 원자로(LR-1)를 만들 기업을 찾는 공고를 냈다. 2030년 발사, 달에서 최소 5년 가동이 목표다.", "hook": "달의 밤은 약 2주나 계속돼서 태양 전지가 멈춘다! 그래서 원자로가 필요해.", "sources": ["https://www.khan.co.kr/article/202611241448001/", "https://www.fnnews.com/news/202611281101161543"]},
+    {"emoji": "🐢", "group": "동물·식물", "title": "194살 거북 조너선의 장수 비밀", "summary": "세인트헬레나섬에 사는 알다브라코끼리거북 조너선(약 194살)의 유전자를 분석했더니, 중요한 유전자 스위치 부분이 어린 거북처럼 잘 유지되고 있었다.", "hook": "빅토리아 여왕보다 먼저 태어난 거북이! 이 종의 보통 수명은 약 80~94년인데 100년 넘게 더 살았다.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/251?searchCategory=223&nscvrgSn=262729", "https://www.hankyung.com/article/2026100801407"]},
+    {"emoji": "🧬", "group": "과학·기술", "title": "동물 세포에 조류 DNA를 통째로!", "summary": "일본 도쿄대 등 연구진이 조류(藻類)의 DNA 거의 전체를 햄스터 세포에 넣어 100세대 넘게 유지시켰다. 11월 12일 Nature Communications에 실렸다.", "hook": "동물과 식물의 경계를 넘은 '플래니멀' 세포! 언젠가 광합성하는 동물 세포가 가능할까?", "sources": ["https://www.imaeil.com/page/view/2026111419250762057", "https://www.jk-daily.co.kr/news/articleView.html?idxno=42132"]}
+  ]
+}
