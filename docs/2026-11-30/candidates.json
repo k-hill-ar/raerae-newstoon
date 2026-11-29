@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-30",
+  "candidates": [
+    {"emoji": "🌊", "group": "환경", "title": "세계 강물과 호수가 크게 줄었어요", "summary": "2023~2024년 세계 강 유량이 평균보다 5.72%, 호수·저수지 물은 9.50% 줄었어요. 남미 아마존이 40년 만에 가장 낮았어요(사이언스 논문, 중국과학원 연구진).", "hook": "물이 줄어든 이유를 지도와 숫자로 알아보고, 물을 아끼는 방법을 생각해 봐요.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/253?searchCategory=225&nscvrgSn=262740", "https://www.cnnbrasil.com.br/tecnologia/fluxos-de-rios-mapeados-ao-longo-de-35-anos-revelam-mudancas-alarmantes/"]},
+    {"emoji": "🪐", "group": "우주·천문", "title": "달 옆에 목성! 화성·레굴루스도 모였다", "summary": "11월 30일 새벽 동쪽 하늘에서 기운 달과 목성이 2도 안쪽으로 가깝고, 화성과 사자자리 레굴루스도 함께 보여요. 목성은 시리우스보다 두 배 넘게 밝아요.", "hook": "달까지 약 38만 km, 목성까지 약 7억 5천만 km인데 왜 붙어 보일까? 직접 찾아볼 수 있어요.", "sources": ["https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30", "https://starwalk.space/ko/news/moon-jupiter-mars-regulus-november-30-2026"]},
+    {"emoji": "🚀", "group": "우주·천문", "title": "큰 화물선 시그너스가 우주정거장으로!", "summary": "11월 29일(미국 동부시간) 팰컨9 로켓이 시그너스 XL 화물우주선을 쏘아 올렸어요. 약 11,000파운드(약 5톤)의 보급품과 과학 실험 장비를 싣고 국제우주정거장으로 가요.", "hook": "우주 택배 로켓! 암·관절염 약 전달 실험도 실려 있어요.", "sources": ["https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25", "https://www.nasa.gov/blogs/spacestation/"]},
+    {"emoji": "⚽", "group": "야구·스포츠", "title": "손흥민 두 골! LAFC 4-1 승리", "summary": "손흥민의 LA FC가 MLS컵 플레이오프 1라운드 2차전에서 세인트루이스를 4-1로 꺾었어요. 손흥민이 전반에 두 골을 넣어 시리즈를 3차전(12월 3일)으로 끌고 갔어요.", "hook": "득점이 잠잠하던 에이스가 가장 필요한 순간에 터뜨린 두 골!", "sources": ["https://www.news1.kr/sports/overseas-soccer/6369473", "https://sports.khan.co.kr/article/202611291806003", "https://www.osen.co.kr/article/G1112916733"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "삼성 20년 만의 우승 카퍼레이드", "summary": "한국시리즈 우승 삼성이 대구 도심에서 20년 만에 카퍼레이드를 했고, 우승 기쁨을 지역사회와 나누려고 20억 원을 기부하기로 했어요.", "hook": "우승 퍼레이드와 기부! 야구장 밖에서 팬과 기쁨을 나누는 모습이에요.", "sources": ["https://news1.kr/local/daegu-gyeongbuk/6369552", "https://news1.kr/sports/baseball/6369502"]}
+  ]
+}
