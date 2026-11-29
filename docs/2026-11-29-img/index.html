@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>래래 뉴스툰 11월 29일 이미지개선편</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/newstoon.css">
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script src="../assets/newstoon.js"></script>
+<script src="../assets/imgpanel.js"></script>
+<style>
+  .hist{border:2.5px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;margin-bottom:12px}
+  .hist:last-child{margin-bottom:0}
+  .hist h3{font-family:Jua,sans-serif;font-weight:400;font-size:18px;margin:0 0 6px}
+  .hist p{margin:4px 0;font-size:15px}
+  .big{font-family:Jua,sans-serif;font-size:22px;color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="capture">
+  <header class="card">
+    <div class="brand"><a href="../"><b>래래 뉴스툰</b> · 아침 만화 뉴스</a><span>2026.11.29 (일)</span></div>
+    <span class="tag" style="background:#e0712c">🎨 이미지개선편 · 🌙 우주 뉴스</span>
+    <h1>달에 <em>원자로</em>를 세운다고?</h1>
+    <p class="sub">NASA가 달에 놓을 작은 원자로를 만들 회사를 찾고 있어요. 왜 태양 전지만으로는 안 되는지 알아봐요.</p>
+  </header>
+
+  <section id="comic" aria-label="9컷 만화">
+    <div class="comic-title">🎨 에이든 &amp; 라이언의 이미지개선편 ⚡</div>
+    <div id="panels"></div>
+  </section>
+  </div>
+
+  <section class="card">
+    <h2><span class="chip">📰 뉴스 정리</span></h2>
+    <ul class="facts">
+      <li>NASA가 달에 놓을 원자로 <b>LR-1</b>을 만들 회사를 찾고 있어요.</li>
+      <li>목표는 <b>2030년</b> 발사, <b>20kW</b> 전기를 <b>5년</b> 넘게 만들기예요.</li>
+      <li>달의 밤은 약 <b>2주</b>라서 태양 전지만으로는 기지를 돌릴 수 없어요.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📊 역사 속 우주 원자력</span></h2>
+    <div class="hist">
+      <h3>🇺🇸 우주에 간 첫 원자로 <span class="big">1965년</span></h3>
+      <p>SNAP-10A가 지구 둘레를 돌며 약 500W 전기를 만들었어요.<br>다른 부품이 고장 나서 43일 만에 멈췄어요.</p>
+    </div>
+    <div class="hist">
+      <h3>🌕 아폴로의 원자력 전지 <span class="big">70W</span></h3>
+      <p>1969년 아폴로 12호부터 달에 둔 실험 장비를 원자력 전지로 돌렸어요.<br>원자로가 아니라, 저절로 나오는 열로 전기를 만드는 전지예요.</p>
+    </div>
+    <p style="margin:10px 0 0">👉 <b>기억할 것:</b> 이번 달 원자로는 1965년 원자로보다 <b>약 40배</b> 센 전기를 5년 넘게 만드는 게 목표예요.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📖 뉴스 도감</span></h2>
+    <div class="dex">
+      <div class="no" style="background:#5b5bd6">도감<b>No.069</b></div>
+      <div class="body">
+        <div class="name">원자로 <span class="type" style="background:#f0b400">전기 타입</span></div>
+        <p>아주 작은 원자가 쪼개질 때 나오는 <b>열로 전기를 만드는 장치</b>예요. 밤낮이나 날씨와 상관없이 오래 일해요.</p>
+      </div>
+    </div>
+    <div class="dex">
+      <div class="no" style="background:#5b5bd6">도감<b>No.070</b></div>
+      <div class="body">
+        <div class="name">달의 밤 <span class="type" style="background:#6b5aa6">어둠 타입</span></div>
+        <p>달은 한 바퀴 도는 데 <b>약 한 달</b> 걸려요. 그래서 한곳의 밤이 <b>약 2주</b> 이어져요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">🔭 한 걸음 더</span><span style="font-size:14px;color:var(--muted)">6학년 도전</span></h2>
+    <div class="step">
+      ① 달의 남극 근처 밤은 약 <b>354시간</b>이에요. 20kW를 밤새 쓰려면 전기가 얼마나 필요할까요?
+      <span class="calc">20kW × 354시간 = 7,080kWh</span>
+      ② 전기차(아이오닉 5 롱레인지) 배터리는 <b>84kWh</b>예요. 몇 대 분량일까요?
+      <span class="calc">7,080 ÷ 84 ≈ 84대</span>
+      👉 <b>그래서 알 수 있는 것:</b> 밤 한 번을 버티려면 전기차 84대 분량의 배터리를 달까지 실어 가야 해요. 그래서 밤에도 일하는 원자로가 필요해요.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">❓ 오늘의 퀴즈</span></h2>
+    <details>
+      <summary><span class="lv lv4">4학년</span>달에서 밤은 한 번에 얼마나 계속될까요?<span class="hint">① 약 12시간 ② 약 2주 ③ 약 1년 — 눌러서 정답 확인</span></summary>
+      <div class="answer">정답은 <b>② 약 2주</b>! 달은 한 바퀴 도는 데 약 한 달이 걸려서 낮도 약 2주, 밤도 약 2주예요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lv6">6학년</span>이번 원자로(20kW)는 1965년 우주 원자로(약 500W)보다 몇 배 센가요?<span class="hint">1kW = 1,000W — 눌러서 정답 확인</span></summary>
+      <div class="answer">20kW는 20,000W예요. <b>20,000 ÷ 500 = 40배</b>! 게다가 43일이 아니라 5년 넘게 일하는 게 목표예요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lvC">🧠 창의 도전</span>달 기지에서 <b>2주 동안의 긴 밤</b>을 버티려면 전기를 어떻게 얻거나 아낄 수 있을까요? 원자로 말고 <b>서로 다른 종류로 5가지 이상</b> 떠올려 보세요.<span class="hint">정답은 여러 개! 생각해 본 뒤 눌러 보세요</span></summary>
+      <div class="answer">
+        <b>생각 길잡이</b>: <b>만들기·모아 두기·아끼기</b>로 나눠 생각해 봐요. 그리고 달에 <b>있는 것</b>(돌, 모래, 높은 산, 깊은 구덩이)과 <b>없는 것</b>(바람, 공기, 많은 물)을 떠올려 보세요.<br><br>
+        <b>예시 답</b><br>
+        ① <b>해가 오래 드는 곳 찾기</b>: 남극 근처 높은 봉우리처럼 해가 더 오래 비치는 곳에 태양 전지를 세워요. (밤이 짧은 곳을 고르면 버틸 시간이 줄어드니까)<br>
+        ② <b>열 모아 두기</b>: 낮에 햇빛으로 달의 돌과 모래를 뜨겁게 데워 두고, 밤에 그 열로 기지를 데우거나 전기를 만들어요. (돌은 달에 많아서 지구에서 가져올 필요가 없으니까)<br>
+        ③ <b>우주에서 받아 오기</b>: 달 하늘을 도는 위성이 햇빛을 받아 전기를 만들고, 빛이나 전파로 기지에 보내요. (위성은 달 그림자 밖에 있을 때가 많으니까)<br>
+        ④ <b>땅속에 숨기</b>: 기지를 모래로 덮거나 땅속에 지어 열이 덜 빠져나가게 해요. (난방에 드는 전기를 아낄 수 있으니까)<br>
+        ⑤ <b>밤 시간표 만들기</b>: 밤에는 꼭 필요한 기계만 켜고, 실험은 낮에 몰아서 해요. (쓰는 양을 줄이면 모아 둘 전기도 줄어드니까)<br><br>
+        <b>🏅 한 단계 더</b>: 원자로를 기지 바로 옆이 아니라 조금 떨어진 곳에 두려고 한대요. 왜 그럴지, 그리고 멀리 두면 생기는 문제는 무엇일지 써 보세요.
+        <span class="tip">채점 팁: 많이(유창성), 여러 종류로(융통성), 남과 다르게(독창성), 자세히(정교성) 쓸수록 좋은 답이에요.</span>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">💾 저장하기</span></h2>
+    <div class="btns">
+      <button type="button" id="saveComic">🖼️ 만화만 이미지로 저장</button>
+      <button type="button" class="alt" id="saveAll">📄 전체 페이지 저장</button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+
+  <section class="card src">
+    출처: <a href="https://www.khan.co.kr/article/202611241448001/">경향신문 (NASA 달 원자로 LR-1 공고, 20kW, 2030년)</a> ·
+    <a href="https://www.fnnews.com/news/202611281101161543">파이낸셜뉴스 (달 원자로, 달의 밤)</a> ·
+    <a href="https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/">미국원자력학회 ANS (20kWe, 2030년 12월 발사 준비, 5년 무보수 가동, 14.75일 어둠)</a> ·
+    <a href="https://newspaceeconomy.ca/2026/09/01/what-does-nasas-sparc-lunar-reactor-procurement-reveal-about-lunar-reactor-1/">New Space Economy (20kWe 이상, 5년, 약 2주·354시간 밤)</a> ·
+    <a href="https://newspaceeconomy.ca/2026/11/22/nasa-final-sparc-solicitation-space-nuclear-systems/">New Space Economy (11월 20일 최종 공고)</a> ·
+    <a href="https://npr.org/2025/08/08/nx-s1-5493500/nasa-nuclear-reactor-on-the-moon-explainer">NPR (달의 밤 2주, 태양과 배터리로는 어려움)</a> ·
+    <a href="https://www.energy.gov/etec/system-nuclear-auxiliary-power-snap-overview">미국 에너지부 (SNAP-10A 1965년, 500W 이상, 43일)</a> ·
+    <a href="https://en.wikipedia.org/wiki/SNAP-10A">위키백과 SNAP-10A (궤도에서 가동한 첫 원자로)</a> ·
+    <a href="https://www.energy.gov/ne/articles/history-nuclear-power-space">미국 에너지부 (아폴로 ALSEP 70W SNAP-27)</a> ·
+    <a href="https://www.sandia.gov/labnews/2019/07/15/may-23-1969-sandia-helps-in-apollo-moon-program/">샌디아 연구소 (SNAP-27 70W, 아폴로 12호부터)</a> ·
+    <a href="https://ino1.com/car/ioniq5-guide/">아이오닉 5 가이드 (후기형 롱레인지 84.0kWh)</a> ·
+    <a href="https://car.withnews.kr/newcar/hyundai-the-new-ioniq-5-launched">위드뉴스 (더 뉴 아이오닉 5 배터리 84.0kWh)</a><br>
+    그림은 Google 나노바나나(Gemini 이미지 모델)로 만들었어요. 에이든, 라이언, 피카는 래래 뉴스툰의 오리지널 캐릭터예요.
+  </section>
+
+  <footer><a href="../">← 지난 뉴스툰 모아보기</a></footer>
+</div>
+
+<script>
+const VIOLET = '#5b5bd6';
+/* 그림이 아직 없을 때 보이는 SVG 그림 (나노바나나 그림이 생기면 그 위를 덮는다) */
+const lunar = (y, w, h, c = '#b9b9c4') => `<path d="M 0 ${y} Q ${w * .3} ${y - 10} ${w * .55} ${y} T ${w} ${y - 4} V ${h} H 0 Z" fill="${c}" ${S}/>
+  <ellipse cx="${w * .2}" cy="${y + (h - y) * .45}" rx="${w * .07}" ry="${(h - y) * .12}" fill="#9c9ca8"/><ellipse cx="${w * .72}" cy="${y + (h - y) * .6}" rx="${w * .09}" ry="${(h - y) * .14}" fill="#9c9ca8"/>`;
+const dome = (x, y, s = 1, lit = true) => `<g transform="translate(${x},${y}) scale(${s})"><path d="M -40 0 A 40 34 0 0 1 40 0 Z" fill="#e8ecf2" ${S}/>
+  <rect x="-10" y="-16" width="20" height="16" rx="3" fill="${lit ? '#ffd43b' : '#4a4f6a'}" ${S}/></g>`;
+const panelArr = (x, y, s = 1, lit = true) => `<g transform="translate(${x},${y}) scale(${s})"><path d="M 0 0 V -30" stroke="${INK}" stroke-width="4"/>
+  <rect x="-34" y="-58" width="68" height="30" fill="${lit ? '#3d6fd6' : '#2a3150'}" ${S}/><path d="M -11 -58 V -28 M 12 -58 V -28" stroke="#9fb8f0" stroke-width="2"/></g>`;
+const reactor = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})">
+  <path d="M -70 -70 L -14 -54 L -14 -14 L -70 -24 Z M 70 -70 L 14 -54 L 14 -14 L 70 -24 Z" fill="#d9dde6" ${S}/>
+  <rect x="-16" y="-80" width="32" height="80" rx="6" fill="#f2f2f2" ${S}/><circle cx="0" cy="-60" r="7" fill="#ffd43b" ${S}/></g>`;
+const FB = {
+  p1: sky('s1', ['#0e1640', '#2b2f6a'], 0).replace('height="300"', 'height="200"') + stars(30, 4, 120) + moon(200, 56, 34)
+    + `<rect y="150" width="400" height="50" fill="#2f5d3a" stroke="${INK}" stroke-width="3"/>`
+    + ryan({ x: 70, y: 140, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 330, y: 140, s: .42, expr: 'smile', flip: true }),
+  p2: sky('s2', ['#0e1640', '#2b2f6a'], 20) + moon(150, 70, 26) + ryan({ x: 100, y: 226, s: 1.2, pose: 'chin', expr: 'think', mark: 'q' }),
+  p3: burst(100, 175, '#8fd0ff', '#e3f4ff', 200, 300) + pika({ x: 100, y: 200, s: 1.3, pose: 'explain', expr: 'wink', zap: true }),
+  p4: space(4) + `<rect x="200" width="200" height="300" fill="#05081c" opacity=".55"/>` + lunar(200, 400, 300)
+    + `<rect x="200" y="190" width="200" height="110" fill="#05081c" opacity=".6"/>` + panelArr(90, 236, 1) + panelArr(300, 236, 1, false)
+    + `<circle cx="40" cy="120" r="20" fill="#fff3a0" ${S}/>`
+    + pika({ x: 150, y: 266, s: .45, pose: 'explain', expr: 'talk' }) + ryan({ x: 352, y: 268, s: .4, pose: 'shock', expr: 'shock', mark: 'sweat', flip: true }),
+  p5: space(5) + lunar(220, 400, 300) + `<g transform="translate(210,236)"><path d="M -70 0 L -86 40 M 70 0 L 86 40" stroke="${INK}" stroke-width="5"/><rect x="-80" y="-16" width="160" height="20" fill="#c9a227" ${S}/>
+    ${[0, 1, 2, 3].map(r => [0, 1, 2, 3, 4].map(c => `<rect x="${-75 + c * 30}" y="${-40 - r * 24}" width="28" height="22" rx="3" fill="#43c463" ${S}/>`).join('')).join('')}</g>`
+    + pika({ x: 210, y: 116, s: .4, expr: 'shock', mark: 'sweat' }) + aiden({ x: 350, y: 268, s: .4, pose: 'chin', expr: 'think', flip: true }),
+  p6: bgField(400, 340).replace(/#bfe3ff|#cfe9ff|#aee0ff/g, '#1b2350') + `<rect width="400" height="110" fill="#1b2350"/>` + stars(25, 6, 100)
+    + [40, 360].map(x => `<g><path d="M ${x} 230 V 60" stroke="${INK}" stroke-width="6"/><rect x="${x - 26}" y="36" width="52" height="30" fill="#fff8c8" ${S}/><path d="M ${x - 26} 66 L ${x - 80} 220 L ${x + 80} 220 L ${x + 26} 66 Z" fill="#fff8c8" opacity=".22"/></g>`).join('')
+    + aiden({ x: 110, y: 262, s: .5, pose: 'explain', expr: 'talk' }) + ryan({ x: 290, y: 262, s: .5, pose: 'cheer', expr: 'grin', mark: 'sparkle', flip: true }),
+  p7: space(7) + lunar(210, 400, 300) + reactor(110, 246, .9) + `<path d="M 130 246 Q 220 270 300 240" stroke="${INK}" stroke-width="4" fill="none" stroke-dasharray="7 5"/>` + dome(320, 240, 1)
+    + pika({ x: 230, y: 280, s: .38, expr: 'happy', mark: 'sparkle' }),
+  p8: space(8) + earth(80, 300, 120) + `<g transform="translate(250,170) rotate(-12)"><rect x="-90" y="-12" width="150" height="24" rx="10" fill="#d9dde6" ${S}/><path d="M 60 -12 L 110 -4 L 110 4 L 60 12 Z" fill="#c0c4cf" ${S}/><circle cx="104" cy="0" r="5" fill="#ffd43b"/></g>`
+    + pika({ x: 330, y: 260, s: .42, expr: 'wow', mark: 'ex' }),
+  p9: bgLiving(400, 300) + ryan({ x: 60, y: 256, s: .48, pose: 'raise', expr: 'grin' }) + aiden({ x: 342, y: 256, s: .48, pose: 'cheer', expr: 'smile', flip: true })
+    + pika({ x: 300, y: 282, s: .38, expr: 'happy', zap: true }),
+};
+renderPanels([
+  { // 1. [넓은 컷·장소] 밤, 달을 보며 뉴스를 듣다
+    size: 'wide', svg: imgPanel('p1', 400, 200, FB.p1),
+    html: `<div class="b shout t-bl" style="left:2%;top:4%;width:33%">형! 달에 원자로를 세운대!</div>
+      <div class="b box t-br" style="left:65%;top:4%;width:33%">NASA가 만들 회사를 찾고 있어</div>`
+  },
+  { // 2. [반 컷·클로즈업] 궁금증
+    half: true, svg: imgPanel('p2', 200, 300, FB.p2),
+    html: `<div class="b think t-bl" style="left:6%;top:5%;width:88%">태양 전지 붙이면 되잖아?</div>`
+  },
+  { // 3. [반 컷·등장]
+    half: true, svg: imgPanel('p3', 200, 300, FB.p3),
+    html: `<div class="b shout t-bl" style="left:7%;top:5%;width:86%">찌릿! 설명 시작!</div>`
+  },
+  { // 4. 핵심: 달의 낮과 밤은 2주씩
+    svg: imgPanel('p4', 400, 300, FB.p4),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:46%">달은 한 바퀴 도는 데 약 한 달! 밤이 2주나 돼</div>
+      <div class="b shout t-br" style="left:58%;top:3%;width:40%">2주 동안 깜깜하다고?!</div>`
+  },
+  { // 5. 배터리는?
+    svg: imgPanel('p5', 400, 300, FB.p5),
+    html: `<div class="b box t-br" style="left:1%;top:3%;width:40%">낮에 배터리에 모아 두면?</div>
+      <div class="b shout t-bl" style="left:54%;top:3%;width:44%">2주 치는 너무 무겁고 커!</div>`
+  },
+  { // 6. [큰 컷·야구 비유] 조명탑
+    size: 'big', svg: imgPanel('p6', 400, 340, FB.p6),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:46%">태양 전지만 있으면 낮 경기만 하는 야구장이야</div>
+      <div class="b shout t-br" style="left:53%;top:3%;width:45%">원자로는 밤에도 켜지는 조명탑!</div>`
+  },
+  { // 7. 계획: 2030년, 20kW, 5년
+    svg: imgPanel('p7', 400, 300, FB.p7),
+    html: `<div class="nar" style="left:2%;top:3%;width:34%">2030년 발사 목표</div>
+      <div class="b box t-br" style="left:44%;top:3%;width:54%">20kW 전기를 5년 넘게 쉬지 않고!</div>`
+  },
+  { // 8. 역사·놀라운 포인트: 1965년 첫 우주 원자로
+    svg: imgPanel('p8', 400, 300, FB.p8),
+    html: `<div class="nar" style="left:2%;top:3%;width:46%">1965년, 우주에 간 첫 원자로</div>
+      <div class="b box t-bl" style="left:1%;top:26%;width:40%">그땐 약 500W로 43일 일했어</div>
+      <div class="b shout t-br" style="left:58%;top:3%;width:40%">이번 건 40배나 세구나!</div>`
+  },
+  { // 9. [고정 엔딩] 오늘의 도감 획득!
+    svg: imgPanel('p9', 400, 300, FB.p9) + dexCard(200, 172, .8, '069', '원자로', VIOLET, -8),
+    html: `<div class="b shout t-bl" style="left:2%;top:3%;width:44%">📖 오늘의 도감 획득!</div>
+      <div class="b box t-br" style="left:52%;top:3%;width:46%">긴 달밤엔 원자로가 해결사!</div>`
+  }
+]);
+setupSave('2026-11-29-img');
+</script>
+</body>
+</html>
