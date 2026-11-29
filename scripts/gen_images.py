@@ -233,7 +233,12 @@ def generate(text, refs, ratio, auth):
                     try:
                         return fn(model, text, refs, ratio, size, auth), f"{auth.backend}:{model}@{size}"
                     except urllib.error.HTTPError as e:
-                        body = e.read().decode("utf-8", "ignore")[:300]
+                        body = e.read().decode("utf-8", "ignore")
+                        try:  # 한 줄 메시지만 (여러 줄 JSON은 GitHub 비밀값 가리기에 걸려 *** 로 보인다)
+                            body = json.loads(body)["error"]["message"]
+                        except Exception:  # noqa: BLE001
+                            body = " ".join(body.split())
+                        body = body[:300]
                         errors.append(f"{model}/{fn.__name__}/{size}: HTTP {e.code} {body}")
                         if e.code == 429:
                             # Vertex 는 공유 한도라 잠깐 몰릴 때도 429 가 난다: 30초 뒤 한 번만 다시, 그래도면 멈춤
