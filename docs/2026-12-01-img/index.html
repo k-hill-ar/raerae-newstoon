@@ -149,7 +149,7 @@ const board = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}
 const shelf = (x, y) => `<rect x="${x}" y="${y}" width="150" height="150" fill="#b07a4a" ${S}/>` + [0, 1, 2].map(r => `<path d="M ${x} ${y + 50 * (r + 1)} H ${x + 150}" stroke="${INK}" stroke-width="3"/>`
   + [0, 1, 2, 3, 4, 5].map(k => `<rect x="${x + 8 + k * 23}" y="${y + 50 * r + 12}" width="18" height="36" fill="${TEAMC[(k + r * 2) % 10]}" stroke="${INK}" stroke-width="2"/>`).join('')).join('');
 const FB = {
-  p1: bgLiving(400, 200) + ryan({ x: 70, y: 146, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 330, y: 146, s: .42, expr: 'smile', flip: true }),
+  p1: bgLiving(400, 200) + ryan({ x: 135, y: 146, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 250, y: 146, s: .42, expr: 'smile', flip: true }),
   p2: bgLiving(200, 300, false) + ryan({ x: 100, y: 226, s: 1.2, pose: 'chin', expr: 'think', mark: 'q' }),
   p3: burst(100, 175, '#8ee0c0', '#e6fbf2', 200, 300) + pika({ x: 100, y: 200, s: 1.3, pose: 'explain', expr: 'happy', zap: true }),
   p4: bgClassroom(400, 300) + board(70, 110, 260, 90) + pika({ x: 60, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + ryan({ x: 345, y: 262, s: .45, expr: 'wow', mark: 'ex', flip: true }),
