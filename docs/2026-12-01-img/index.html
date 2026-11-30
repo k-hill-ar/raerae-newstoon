@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>래래 뉴스툰 12월 1일 이미지개선편</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/newstoon.css">
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script src="../assets/newstoon.js"></script>
+<script src="../assets/imgpanel.js"></script>
+<style>
+  .hist{border:2.5px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;margin-bottom:12px}
+  .hist:last-child{margin-bottom:0}
+  .hist h3{font-family:Jua,sans-serif;font-weight:400;font-size:18px;margin:0 0 6px}
+  .hist p{margin:4px 0;font-size:15px}
+  .big{font-family:Jua,sans-serif;font-size:22px;color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="capture">
+  <header class="card">
+    <div class="brand"><a href="../"><b>래래 뉴스툰</b> · 아침 만화 뉴스</a><span>2026.12.01 (화)</span></div>
+    <span class="tag" style="background:#e0712c">🎨 이미지개선편 · ⚾ 야구</span>
+    <h1>2027 <em>보류선수</em> 568명! LG는 톨허스트 남겼다</h1>
+    <p class="sub">KBO가 내년에도 팀에 남을 선수 명단을 발표했어요. '보류선수'가 뭔지, 명단에서 빠지면 어떻게 되는지 알아봐요.</p>
+  </header>
+
+  <section id="comic" aria-label="9컷 만화">
+    <div class="comic-title">🎨 에이든 &amp; 라이언의 이미지개선편 ⚡</div>
+    <div id="panels"></div>
+  </section>
+  </div>
+
+  <section class="card">
+    <h2><span class="chip">📰 뉴스 정리</span></h2>
+    <ul class="facts">
+      <li>KBO가 11월 30일 2027년 <b>보류선수 568명</b>을 공시했어요.</li>
+      <li>명단에서 빠진 <b>44명</b>은 다른 팀과 자유롭게 계약할 수 있어요.</li>
+      <li>LG는 <b>59명</b>을 남기고 7명을 뺐어요. 외국인 투수 <b>톨허스트</b>는 남겨서 재계약 협상 권리를 지켰어요.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📊 역사 속 보류와 FA</span></h2>
+    <div class="hist">
+      <h3>🇺🇸 메이저리그 '평생 보류' 끝 <span class="big">1975년</span></h3>
+      <p>예전에는 팀이 선수를 끝없이 묶어 둘 수 있었어요.<br>1975년 12월, 투수 메서스미스와 맥널리가 이겨서 FA 시대가 열렸어요.</p>
+    </div>
+    <div class="hist">
+      <h3>🇰🇷 한국 첫 FA <span class="big">1999년</span></h3>
+      <p>KBO는 1999년 시즌이 끝난 뒤 FA 제도를 시작했어요.<br>1호 FA 송진우 투수는 한화와 3년 7억 원에 계약했어요.</p>
+    </div>
+    <p style="margin:10px 0 0">👉 <b>기억할 것:</b> 보류 제도는 <b>팀</b>이 선수를 지키는 규칙이고, FA는 <b>선수</b>가 팀을 고를 수 있게 해 주는 규칙이에요.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📖 뉴스 도감</span></h2>
+    <div class="dex">
+      <div class="no" style="background:#c0392b">도감<b>No.075</b></div>
+      <div class="body">
+        <div class="name">보류선수 <span class="type" style="background:#8a8f98">노말 타입</span></div>
+        <p>다음 해에도 <b>그 구단이 계약 권리를 갖는 선수</b>예요. 다른 팀이 마음대로 데려갈 수 없어요.</p>
+      </div>
+    </div>
+    <div class="dex">
+      <div class="no" style="background:#c0392b">도감<b>No.076</b></div>
+      <div class="body">
+        <div class="name">FA (자유계약선수) <span class="type" style="background:#2f9e44">바람 타입</span></div>
+        <p>정해진 기간을 뛰어 자격을 얻으면 <b>어느 팀과도 계약할 수 있는 선수</b>예요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">🔭 한 걸음 더</span><span style="font-size:14px;color:var(--muted)">6학년 도전</span></h2>
+    <div class="step">
+      ① 올해 KBO에 등록된 선수는 <b>621명</b>, 내년 보류선수는 <b>568명</b>이에요. 몇 명이 빠졌을까요?
+      <span class="calc">621 − 568 = 53명</span>
+      ② 남은 선수는 전체의 몇 %일까요?
+      <span class="calc">568 ÷ 621 × 100 ≈ 91%</span>
+      👉 <b>그래서 알 수 있는 것:</b> 10명 중 약 9명은 같은 팀에 남아요. 그래서 겨울에 팀이 얼마나 달라질지는 <b>빠진 1명 자리를 누구로 채우느냐</b>(FA, 새 외국인 선수)에 달려 있어요.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">❓ 오늘의 퀴즈</span></h2>
+    <details>
+      <summary><span class="lv lv4">4학년</span>보류선수 명단에서 빠진 선수는 어떻게 될까요?<span class="hint">① 바로 은퇴해요 ② 다른 팀과 자유롭게 계약할 수 있어요 ③ 내년에도 꼭 같은 팀에서 뛰어요 — 눌러서 정답 확인</span></summary>
+      <div class="answer">정답은 <b>②</b>! 명단에서 빠지면 원래 팀의 권리가 풀려서, 다른 KBO 팀과 자유롭게 계약할 수 있어요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lv6">6학년</span>보류선수 568명을 10개 구단으로 나누면 평균 몇 명일까요? LG(59명)는 평균보다 몇 명 많나요?<span class="hint">평균 = 전체 ÷ 팀 수 — 눌러서 정답 확인</span></summary>
+      <div class="answer"><b>568 ÷ 10 = 56.8명</b>이 평균이에요. LG는 <b>59 − 56.8 = 2.2명</b> 더 많아요. 가장 많은 팀은 롯데(62명), 가장 적은 팀은 KT·두산(50명)이에요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lvC">🧠 창의 도전</span>"팀이 재계약을 제안했는데 외국인 선수가 거절하면, 5년 동안 다른 KBO 팀에 갈 수 없다"는 규칙이 있어요. <b>구단 입장</b>과 <b>선수 입장</b>에서 각각 좋은 점·아쉬운 점을 쓰고, 둘 다 납득할 <b>나만의 규칙</b>을 만들어 보세요.<span class="hint">정답은 여러 개! 생각해 본 뒤 눌러 보세요</span></summary>
+      <div class="answer">
+        <b>생각 길잡이</b>: 같은 규칙도 <b>누구 자리에 서느냐</b>에 따라 다르게 보여요. 구단은 무엇을 지키고 싶고, 선수는 무엇을 원할지 먼저 한 줄씩 써 보세요.<br><br>
+        <b>예시 답</b><br>
+        ① <b>구단의 좋은 점</b>: 힘들게 찾아 키운 선수를 라이벌 팀이 바로 데려가지 못해요. (돈과 시간을 들여 데려온 선수니까)<br>
+        ② <b>구단의 아쉬운 점</b>: 선수가 안 오면 5년 동안 묶어 둬도 우리 팀 전력이 되지 않아요. (붙잡는 것과 함께 뛰는 것은 다르니까)<br>
+        ③ <b>선수의 아쉬운 점</b>: 한국에서 계속 뛰고 싶어도 원래 팀이 허락하지 않으면 다른 팀에 못 가요. (자기 일할 곳을 스스로 고르기 어려우니까)<br>
+        ④ <b>선수의 좋은 점</b>: 팀이 재계약을 원한다는 건 실력을 인정받았다는 뜻이라, 협상에서 당당할 수 있어요.<br>
+        ⑤ <b>나만의 규칙</b>: "5년 대신 1년만 묶고, 다른 팀이 데려가면 원래 팀에 보상 선수를 준다." (구단은 보상을 받고, 선수는 길이 열리니까)<br><br>
+        <b>🏅 한 단계 더</b>: 1975년 메이저리그에서 '평생 보류'가 깨진 뒤 선수와 구단은 각각 무엇이 달라졌을까요? 내가 만든 규칙이 생기면 KBO는 어떻게 달라질지 예상해 써 보세요.
+        <span class="tip">채점 팁: 양쪽 입장을 모두 썼는지, 이유가 있는지, 내 규칙이 양쪽의 아쉬운 점을 줄이는지 확인해요.</span>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">💾 저장하기</span></h2>
+    <div class="btns">
+      <button type="button" id="saveComic">🖼️ 만화만 이미지로 저장</button>
+      <button type="button" class="alt" id="saveAll">📄 전체 페이지 저장</button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+
+  <section class="card src">
+    출처: <a href="https://www.mediapen.com/news/view/1141292">미디어펜 (보류선수 568명, 구단별 인원, 제외 44명은 자유롭게 계약)</a> ·
+    <a href="https://www.mt.co.kr/sports/2026/11/30/2026113017255180460">머니투데이 (LG 59명, 톨허스트 보류·카라스코 제외)</a> ·
+    <a href="https://www.newspim.com/news/view/20261130001339">뉴스핌 (621명 중 568명, LG 7명 제외)</a> ·
+    <a href="https://www.newdaily.co.kr/site/data/html/2025/11/27/2025112700125.html">뉴데일리 (외국인 선수 보류권 5년 규정)</a> ·
+    <a href="https://osen.co.kr/article/G1112702628">OSEN (보류권 행사 = 재계약 의사, 5년)</a> ·
+    <a href="https://v.daum.net/v/5GXP2WvmXe">다음 스포츠 (톨허스트 2025년 LG 합류·우승)</a> ·
+    <a href="https://www.nbcsports.com/mlb/news/free-agency-was-born-40-years-ago-today">NBC Sports (1975년 12월 23일 Seitz 결정)</a> ·
+    <a href="https://baseballhall.org/discover/short-stops/free-agency-still-fuels-baseball">미국 야구 명예의 전당 (메서스미스·맥널리, 1975년)</a> ·
+    <a href="https://mobile.newsis.com/view/NISX20200116_0000891238">뉴시스 (KBO 1호 FA 송진우, 3년 7억 원)</a> ·
+    <a href="https://osen.co.kr/article/G0711050072">OSEN (1999년 FA 제도 도입)</a><br>
+    그림은 Google 나노바나나(Gemini 이미지 모델)로 만들었어요. 에이든, 라이언, 피카는 래래 뉴스툰의 오리지널 캐릭터예요.
+  </section>
+
+  <footer><a href="../">← 지난 뉴스툰 모아보기</a></footer>
+</div>
+
+<script>
+const RED = '#c0392b';
+/* 그림이 아직 없을 때 보이는 SVG 그림 (나노바나나 그림이 생기면 그 위를 덮는다) */
+const TEAMC = ['#c0392b', '#1d3f8f', '#e67e22', '#2f9e44', '#7b3fb5', '#111', '#d6336c', '#0b7285', '#f0b400', '#495057'];
+const board = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#fff" ${S}/>`
+  + TEAMC.map((c, i) => `<rect x="${x + 8 + i * (w - 16) / 10}" y="${y + 8}" width="${(w - 16) / 10 - 4}" height="12" fill="${c}"/>`
+    + [0, 1, 2, 3].map(r => `<rect x="${x + 10 + i * (w - 16) / 10}" y="${y + 26 + r * 14}" width="${(w - 16) / 10 - 8}" height="10" rx="2" fill="#e9ecef" stroke="${INK}" stroke-width="1.5"/>`).join('')).join('');
+const shelf = (x, y) => `<rect x="${x}" y="${y}" width="150" height="150" fill="#b07a4a" ${S}/>` + [0, 1, 2].map(r => `<path d="M ${x} ${y + 50 * (r + 1)} H ${x + 150}" stroke="${INK}" stroke-width="3"/>`
+  + [0, 1, 2, 3, 4, 5].map(k => `<rect x="${x + 8 + k * 23}" y="${y + 50 * r + 12}" width="18" height="36" fill="${TEAMC[(k + r * 2) % 10]}" stroke="${INK}" stroke-width="2"/>`).join('')).join('');
+const FB = {
+  p1: bgLiving(400, 200) + ryan({ x: 70, y: 146, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 330, y: 146, s: .42, expr: 'smile', flip: true }),
+  p2: bgLiving(200, 300, false) + ryan({ x: 100, y: 226, s: 1.2, pose: 'chin', expr: 'think', mark: 'q' }),
+  p3: burst(100, 175, '#8ee0c0', '#e6fbf2', 200, 300) + pika({ x: 100, y: 200, s: 1.3, pose: 'explain', expr: 'happy', zap: true }),
+  p4: bgClassroom(400, 300) + board(70, 110, 260, 90) + pika({ x: 60, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + ryan({ x: 345, y: 262, s: .45, expr: 'wow', mark: 'ex', flip: true }),
+  p5: bgField(400, 300) + `<path d="M 150 300 L 200 190 L 250 300 Z" fill="#e9d8a6" ${S}/><path d="M 200 190 L 90 300 M 200 190 L 310 300" stroke="${INK}" stroke-width="3"/>`
+    + `<rect x="150" y="150" width="100" height="44" fill="none" stroke="${INK}" stroke-width="5"/><path d="M 200 150 V 194" stroke="${INK}" stroke-width="4"/>`
+    + pika({ x: 70, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + aiden({ x: 340, y: 262, s: .45, pose: 'chin', expr: 'think', flip: true }),
+  p6: `<rect width="400" height="340" fill="#f6ead7"/>` + shelf(125, 100) + `<path d="M 212 162 v 22 l 6 -6 l 6 6 v -22 z" fill="#ffd43b" ${S}/>`
+    + aiden({ x: 70, y: 286, s: .5, pose: 'explain', expr: 'talk' }) + ryan({ x: 330, y: 286, s: .5, pose: 'point', expr: 'grin', mark: 'sparkle', flip: true }),
+  p7: bgStadium('#1d3f8f') + `<rect x="150" y="150" width="100" height="70" rx="6" fill="#fff" ${S}/><text x="200" y="198" font-size="36" font-weight="900" text-anchor="middle" fill="${RED}">5년</text>`
+    + pika({ x: 80, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + ryan({ x: 330, y: 262, s: .45, pose: 'shock', expr: 'shock', mark: 'sweat', flip: true }),
+  p8: `<rect width="400" height="300" fill="#e8d5b0"/>`
+    + `<g transform="translate(200,190)"><path d="M -90 0 h 60 M 30 0 h 60" stroke="#6b6b6b" stroke-width="10" stroke-dasharray="14 6"/><circle r="26" fill="#fff" ${S}/><path d="M -12 -8 q 12 8 24 0 M -12 8 q 12 -8 24 0" stroke="${RED}" stroke-width="2.5" fill="none"/></g>`
+    + pika({ x: 320, y: 264, s: .42, expr: 'wow', mark: 'ex' }) + aiden({ x: 70, y: 264, s: .42, pose: 'cheer', expr: 'grin' }),
+  p9: bgField(400, 300) + ryan({ x: 60, y: 256, s: .48, pose: 'raise', expr: 'grin' }) + aiden({ x: 342, y: 256, s: .48, pose: 'cheer', expr: 'smile', flip: true })
+    + pika({ x: 300, y: 282, s: .38, expr: 'happy', zap: true }),
+};
+renderPanels([
+  { // 1. [넓은 컷·장소] 거실에서 뉴스 보기
+    size: 'wide', svg: imgPanel('p1', 400, 200, FB.p1),
+    html: `<div class="b shout t-bl" style="left:2%;top:3%;width:42%">형! LG가 톨허스트를 보류했대!</div>
+      <div class="b box t-br" style="left:64%;top:4%;width:34%">보류선수 명단에 남겼다는 뜻이야</div>`
+  },
+  { // 2. [반 컷·클로즈업] 궁금증
+    half: true, svg: imgPanel('p2', 200, 300, FB.p2),
+    html: `<div class="b think t-bl" style="left:6%;top:5%;width:88%">보류? 결정을 미뤄 둔 거야?</div>`
+  },
+  { // 3. [반 컷·등장]
+    half: true, svg: imgPanel('p3', 200, 300, FB.p3),
+    html: `<div class="b shout t-bl" style="left:7%;top:5%;width:86%">찌릿! 설명 시작!</div>`
+  },
+  { // 4. 핵심: 보류선수 = 내년에도 우리 팀 권리
+    svg: imgPanel('p4', 400, 300, FB.p4),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:50%">내년에도 이 팀이 계약 권리를 갖는 선수 명단이야</div>
+      <div class="b shout t-br" style="left:60%;top:3%;width:38%">10개 팀에 568명이나?!</div>`
+  },
+  { // 5. 빠진 선수는 자유
+    svg: imgPanel('p5', 400, 300, FB.p5),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:46%">빠진 44명은 다른 팀과 자유롭게 계약해</div>
+      <div class="b box t-br" style="left:56%;top:3%;width:42%">LG는 카라스코 등 7명을 뺐어</div>`
+  },
+  { // 6. [큰 컷·생활 비유] 도서관 예약
+    size: 'big', svg: imgPanel('p6', 400, 340, FB.p6),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:46%">도서관에서 책을 '예약'해 둔 거랑 비슷해</div>
+      <div class="b shout t-br" style="left:54%;top:3%;width:44%">예약된 책은 남이 못 빌리지!</div>`
+  },
+  { // 7. 외국인 선수 5년 규칙
+    svg: imgPanel('p7', 400, 300, FB.p7),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:56%">외국인 선수가 팀의 재계약 제안을 거절하면 5년간 다른 팀 못 가</div>
+      <div class="b shout t-br" style="left:62%;top:3%;width:36%">5년이나?!</div>`
+  },
+  { // 8. 역사·놀라운 포인트: 1975년 평생 보류가 깨지다
+    svg: imgPanel('p8', 400, 300, FB.p8),
+    html: `<div class="nar" style="left:2%;top:3%;width:44%">1975년, 미국 메이저리그</div>
+      <div class="b box t-br" style="left:54%;top:3%;width:44%">평생 묶던 규칙이 깨지고 FA가 생겼어!</div>
+      <div class="b shout t-bl" style="left:2%;top:27%;width:40%">한국 FA는 1999년부터!</div>`
+  },
+  { // 9. [고정 엔딩] 오늘의 도감 획득!
+    svg: imgPanel('p9', 400, 300, FB.p9) + dexCard(200, 172, .8, '075', '보류선수', RED, -8),
+    html: `<div class="b shout t-bl" style="left:2%;top:3%;width:44%">📖 오늘의 도감 획득!</div>
+      <div class="b box t-br" style="left:52%;top:3%;width:46%">LG의 재계약 소식 기다려 보자!</div>`
+  }
+]);
+setupSave('2026-12-01-img');
+</script>
+</body>
+</html>

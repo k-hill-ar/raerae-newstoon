@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-01-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {
+      "id": "p1",
+      "size": "wide",
+      "chars": [
+        "ryan",
+        "aiden"
+      ],
+      "prompt": "Wide shot of a cozy Korean living room on a winter morning. Ryan sits on the left edge of the sofa holding a tablet, pointing at its screen with an excited open-mouth face; Aiden stands on the right holding a mug and smiling as he explains. The tablet screen shows only a simple baseball field picture, no text. Both keep their caps on. Upper third is a plain light wall."
+    },
+    {
+      "id": "p2",
+      "size": "half",
+      "chars": [
+        "ryan"
+      ],
+      "prompt": "Vertical close-up of Ryan's face and shoulders in a living room, looking puzzled with one finger on his chin, head tilted. Upper third is a plain light wall."
+    },
+    {
+      "id": "p3",
+      "stock": "pika-intro-c"
+    },
+    {
+      "id": "p4",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "ryan"
+      ],
+      "prompt": "A big bulletin board in a bright room showing ten neat colored columns (red, navy, orange, green, purple, black, pink, teal, yellow, grey), each column filled with many small blank player cards with simple silhouettes of baseball players; no letters, no numbers, no logos anywhere on the board. Pika floats in the lower left pointing at the board like a teacher; Ryan in the lower right looks amazed. Upper third is a plain light wall above the board."
+    },
+    {
+      "id": "p5",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "aiden"
+      ],
+      "prompt": "A wide-open gate in a fence at the edge of a baseball field, and beyond it a crossroads with several paths leading to small distant baseball stadiums of different colors. Three generic baseball players in plain uniforms with no logos or names, seen from behind, walk out through the open gate with duffel bags, looking hopeful. Pika floats in the lower left explaining; Aiden in the lower right holds his chin thoughtfully. Upper third is plain blue winter sky."
+    },
+    {
+      "id": "p6",
+      "size": "big",
+      "chars": [
+        "aiden",
+        "ryan"
+      ],
+      "prompt": "Everyday analogy scene in a warm school library. On a bookshelf in the center, one book stands out with a big bright yellow ribbon tied around it like a reserved tag (no writing). Ryan in the lower right reaches toward the ribbon book and stops, grinning as he realizes; Aiden in the lower left explains with one hand open toward the shelf. No text on any book spine. Upper third is a plain warm wall above the shelves."
+    },
+    {
+      "id": "p7",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "ryan"
+      ],
+      "prompt": "Outside a baseball stadium in winter, a large wall calendar-like sign shows five big pages being flipped one after another, drawn only as five stacked blank pages with no writing; a closed stadium gate with a small padlock stands behind. Pika floats in the lower left with a serious explaining face; Ryan in the lower right looks shocked with sweat drops. No logos, no text. Upper third is plain grey winter sky."
+    },
+    {
+      "id": "p8",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "aiden"
+      ],
+      "prompt": "Retro 1970s-style warm sepia-tinted baseball scene: an old ballpark with a generic pitcher in a plain vintage uniform (no logo, no name, face simple and not resembling any real person) joyfully snapping a big heavy chain that was wrapped around a baseball, chain links flying apart. Pika floats in the upper-right-middle area amazed; Aiden stands in the lower left cheering. No text. Upper third is plain sepia sky."
+    },
+    {
+      "id": "p9",
+      "stock": "ending-c"
+    }
+  ]
+}
