@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-01",
+  "candidates": [
+    {"emoji": "🌿", "group": "환경", "title": "'친환경'이라고 다 친환경일까? 그린워싱 기준", "summary": "정부가 '친환경' 광고를 할 때 지켜야 할 기준을 새로 발표했어요. 재활용 원료를 조금만 쓴 옷에 '친환경 제품'이라고 붙이면 오해를 줄 수 있어요.", "hook": "내 운동화·유니폼의 '친환경' 표시, 진짜일까? 광고 속 거짓말 탐정이 되어 보기", "sources": ["https://www.news1.kr/economy/env-policy/6369989", "https://www.khan.co.kr/article/202611301256001/"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "2027 보류선수 568명 공시! LG는 톨허스트 남겼다", "summary": "KBO가 30일 내년에 구단이 계약 권리를 갖는 보류선수 568명 명단을 공시했어요. LG는 외국인 투수 톨허스트를 명단에 남겼어요.", "hook": "보류선수가 뭘까? 다른 팀 선수가 되는 FA·방출 규칙을 LG 팬 눈으로 알아보기", "sources": ["https://www.news1.kr/sports/baseball/6371029", "https://www.newsis.com/view/NISX20261130_0003889450"]},
+    {"emoji": "☄️", "group": "우주·천문", "title": "유클리드 망원경, 처음으로 새 혜성 발견!", "summary": "유럽 유클리드 우주망원경이 처음으로 새 혜성 C/2026 S1을 찾았어요. 지구에서 약 13억 km, 목성과 토성 궤도 사이에서 포착됐어요.", "hook": "암흑물질을 찾다가 우연히 혜성을 발견! 혜성은 어떻게 이름이 붙을까?", "sources": ["https://www.space.com/astronomy/comets/euclid-discovers-its-1st-comet-space-photo-of-the-day-for-nov-16-2026", "https://www.sciencedaily.com/releases/2026/11/261124055852.htm"]},
+    {"emoji": "🎄", "group": "동물·식물", "title": "크리스마스트리 원조 구상나무, 유전체 지도 완성", "summary": "한라산 구상나무의 유전체 지도가 세계 최초로 완성됐어요. 유전자 약 4만 8000개를 확인했고, 멸종위기 구상나무를 지키는 데 쓰일 거예요.", "hook": "12월 크리스마스트리의 고향이 한국 한라산? 나무의 설계도 읽기", "sources": ["https://www.khan.co.kr/article/202611241409001/", "https://www.news1.kr/local/jeju/6363979"]},
+    {"emoji": "🐐", "group": "동물·식물", "title": "울타리 열자 산양이 지나갔다!", "summary": "멧돼지 병을 막으려던 울타리를 일부 열었더니 천연기념물 산양이 다니기 시작했어요. 정부는 울타리를 단계적으로 철거하고 있어요.", "hook": "동물에게 길이 막히면 어떻게 될까? 야생동물 이동길 만들기", "sources": ["https://www.news1.kr/economy/env-policy/6359038", "https://www.hankookilbo.com/news/article/A2026111217170004909"]}
+  ]
+}
