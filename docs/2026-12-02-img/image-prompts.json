@@ -1,0 +1,75 @@
+{
+  "slug": "2026-12-02-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {
+      "id": "p1",
+      "size": "wide",
+      "chars": [
+        "ryan",
+        "aiden"
+      ],
+      "prompt": "Wide shot inside a planetarium dome: the curved dome ceiling shows a starry night sky with one dreamy glowing nebula like a dandelion of thin orange threads. Ryan sits on the left in a reclined seat pointing up at the nebula with an amazed open-mouth face; Aiden sits on the right smiling and explaining. Soft dark blue light, faces clearly lit. Upper third is plain starry dome."
+    },
+    {
+      "id": "p2",
+      "size": "half",
+      "chars": [
+        "ryan"
+      ],
+      "prompt": "Vertical close-up of Ryan's face and shoulders in a dark planetarium, eyes wide and shocked with sweat drops, both hands up near his cheeks in funny surprise. Behind him, stars on the dome. Upper third is plain starry dark sky."
+    },
+    {
+      "id": "p3",
+      "stock": "pika-intro-a"
+    },
+    {
+      "id": "p4",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "ryan"
+      ],
+      "prompt": "Historical night scene from about 850 years ago: on a wooden palace rooftop terrace in old East Asia, two court astronomers in simple traditional robes and hats, faces simple and friendly, one pointing up and the other writing with a brush on a paper scroll (the scroll shows only blank lines, no readable characters). In the starry sky above, one unusually bright new star shines among the normal stars. Pika floats in the lower left explaining; Ryan peeks in from the lower right corner looking curious. Upper third is plain starry night sky."
+    },
+    {
+      "id": "p5",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "aiden"
+      ],
+      "prompt": "Outer space scene: a star explosion in progress, bright orange and yellow debris and glowing gas flying outward in all directions like a firework, yet in the very center a small glowing white star survives, still shining, with a slightly cheeky tough look (no face, just a bright little star). Pika floats in the lower left pointing at the surviving star; Aiden in the lower right holds his chin thoughtfully. Upper third is plain black starry space."
+    },
+    {
+      "id": "p6",
+      "size": "big",
+      "chars": [
+        "aiden",
+        "ryan"
+      ],
+      "prompt": "Baseball analogy scene on a sunny baseball field: in the middle, two baseballs float side by side. LEFT ball: completely shattered into many small white pieces flying apart. RIGHT ball: its white leather cover is torn open and peeling, red stitches loose, but the round ball inside is still whole. Aiden in the lower left explains with one hand open toward the balls; Ryan in the lower right points at the right ball with a big grin and sparkles. No logos, no text. Upper third is plain blue sky."
+    },
+    {
+      "id": "p7",
+      "size": "normal",
+      "chars": [
+        "pika"
+      ],
+      "prompt": "Night on a high mountain summit above a sea of clouds: a large white dome observatory with its slit open, a big telescope peeking out toward the sky. Above, in the starry sky, a round glowing nebula made of many thin orange threads radiating from a tiny white star in the center, each thread beaded with small glowing blobs like a string of pearls. Pika floats in the lower right looking amazed with sparkles. No text, no logos. Upper third is plain starry sky with the nebula."
+    },
+    {
+      "id": "p8",
+      "size": "normal",
+      "chars": [
+        "pika",
+        "aiden"
+      ],
+      "prompt": "Outer space close-up: one huge glowing orange gas blob (a pearl from the nebula) fills the middle of the image. Drawn inside it, like a diagram, are about ten tiny solar-system models in neat rows, each a small yellow sun with thin white orbit rings. Pika floats in the lower right amazed; Aiden in the lower left looks shocked with his mouth open. No text. Upper third is plain black starry space."
+    },
+    {
+      "id": "p9",
+      "stock": "ending-a"
+    }
+  ]
+}
