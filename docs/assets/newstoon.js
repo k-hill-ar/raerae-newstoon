@@ -26,6 +26,23 @@
     add('meta', { name: 'apple-mobile-web-app-title', content: '래래툰' });
   }
   if ('serviceWorker' in navigator) navigator.serviceWorker.register(root + 'sw.js', { scope: root }).catch(() => {});
+  // 만화 페이지 아래: '같은 주제 더 보기' + '지난 뉴스 모아보기' 링크 (meta.json 의 group 으로)
+  if (/\/20\d\d-\d\d-\d\d[^/]*\/(index\.html)?$/.test(location.pathname)) {
+    document.addEventListener('DOMContentLoaded', () => {
+      fetch('meta.json').then(r => r.json()).then(meta => {
+        const foot = document.querySelector('footer');
+        if (!foot || !meta.group || foot.querySelector('.more-links')) return;
+        const box = document.createElement('div');
+        box.className = 'more-links';
+        box.style.cssText = 'display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:10px;font-size:15px';
+        const btn = (href, text) => `<a href="${href}" style="font-family:Jua,sans-serif;text-decoration:none;color:#1d1d1f;background:#ffe14d;border:2.5px solid #1d1d1f;border-radius:999px;padding:6px 14px;box-shadow:2px 2px 0 #1d1d1f">${text}</a>`;
+        box.innerHTML = btn(root + 'archive/#topic/' + encodeURIComponent(meta.group), '🏷️ ' + meta.group + ' 더 보기') + btn(root + 'archive/', '📚 지난 뉴스 모아보기');
+        foot.prepend(box);
+        const home = foot.querySelector('a[href="../"]');
+        if (home) home.textContent = '← 래래 뉴스툰 메인';
+      }).catch(() => {});
+    });
+  }
 })();
 
 const INK = '#1d1d1f', SKIN = '#ffd9b8';

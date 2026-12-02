@@ -49,9 +49,9 @@ python scripts/discord_bot.py choice DATE
 - 그림 도구: `aiden()`, `ryan()`, `pika()`, `friend('chan'|'jayden'|'julia'|'heart'|'sophia', {...})`, `space()`, `sky()`, `stars()`, `earth()`, `moon()`, `planet()`, `meteor()`, `baseball()`, `voyager()`, `fx()`. 필요한 소품이 없으면 그 회차 `<script>` 안에 간단한 SVG로 직접 그린다.
 - 컷 배치 규칙: SVG 좌표는 가로 400 × 세로 300. 인물 머리는 컷 아래쪽 절반에, 말풍선은 위쪽에 두어 **말풍선이 얼굴을 가리지 않게** 한다. 말풍선 위치는 % 단위.
 - 야구 비유를 최소 1컷, 몬스터 도감 형식의 "뉴스 도감"을 1~2개 넣는다. 도감 번호는 `docs/*/index.html`에 있는 가장 큰 `No.###` 다음 번호부터.
-- `docs/SLUG/meta.json` 작성: `{"date": "DATE", "title": "제목", "category": "🚀 우주"}` — 특별편이면 `"special": true`도 넣는다.
-- `docs/index.html` 목록 맨 위(`<!-- 새 뉴스는 ... -->` 바로 아래)에 항목을 추가한다. 특별편이면 날짜 줄에 `⭐ 특별편 ·`을 붙인다.
-  - 그 표시줄 **위에 있는 📌 상단 고정 항목(영재원 특별편, `id="pinGifted"`)은 2026-12-05까지 항상 맨 위에 있어야 한다.** 옮기거나 지우거나 고치지 말고, 새 항목은 반드시 표시줄 아래에 넣는다.
+- `docs/SLUG/meta.json` 작성: `{"date": "DATE", "title": "제목", "category": "🚀 우주", "group": "우주·천문"}` — 특별편이면 `"special": true`도 넣는다. `group`은 `config/rules.md` 2장의 주제 묶음 8개 중 하나.
+- **목록 갱신**: `python scripts/build_archive.py` 를 실행한다. `meta.json`을 읽어 `group`(주제 묶음)·`kind`를 채우고, `docs/archive.json`(지난 뉴스 모아보기)과 메인 화면 `docs/index.html`의 '최근 7일' 목록을 다시 만든다. **`docs/index.html` 목록은 손으로 고치지 않는다.** (📌 영재원 고정 항목과 표시줄 `<!-- 새 뉴스는 … -->`·`<!-- 목록 끝 -->`도 건드리지 않는다)
+  - `group`이 어색하게 정해졌으면 `meta.json`에 `"group"`을 8개 묶음(`config/rules.md` 2장) 중 하나로 직접 적고 스크립트를 다시 돌린다.
 
 ## 5. 점검
 ### 5-1. 이야기 검토 (반드시)

@@ -66,8 +66,9 @@
 - 정확한 그래프·표·지도가 필요한 컷은 그림 대신 기존 SVG(`bgClassroom` 칠판, 전광판 등)로 그려도 된다. 한 회차 안에 섞어도 된다.
 
 ## 5. 올리기
-- `meta.json`: `{"date": "DATE", "title": "제목", "category": "🎨 분야", "special": true}`
-- `docs/index.html` 목록 맨 위(`<!-- 새 뉴스는 … -->` 바로 아래)에 `🎨 이미지개선편 · YYYY.MM.DD (요일) · 분야`로 추가.
+- `meta.json`: `{"date": "DATE", "title": "제목", "category": "🎨 분야", "group": "주제 묶음", "special": true}` (`group`은 `config/rules.md` 2장의 8개 중 하나)
+- **목록 갱신**: `python scripts/build_archive.py` 를 실행한다. `meta.json`을 읽어 `group`(주제 묶음)·`kind`를 채우고, `docs/archive.json`(지난 뉴스 모아보기)과 메인 화면 `docs/index.html`의 '최근 7일' 목록을 다시 만든다. **`docs/index.html` 목록은 손으로 고치지 않는다.** (📌 영재원 고정 항목과 표시줄 `<!-- 새 뉴스는 … -->`·`<!-- 목록 끝 -->`도 건드리지 않는다)
+  - `group`이 어색하게 정해졌으면 `meta.json`에 `"group"`을 8개 묶음(`config/rules.md` 2장) 중 하나로 직접 적고 스크립트를 다시 돌린다.
 - `node scripts/check_layout.js docs/SLUG/index.html` (말풍선끼리 겹침 확인)
 - 커밋하고 `git push origin HEAD:main` → Actions가 그림을 그린다.
 

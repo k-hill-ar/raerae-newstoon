@@ -1,0 +1,43 @@
+# 래래 뉴스툰 목록 자동 갱신 (안전장치)
+# 만화의 meta.json 이 올라오면 scripts/build_archive.py 를 돌려
+# docs/archive.json(지난 뉴스 모아보기)과 메인 화면 '최근 7일' 목록을 맞춘다.
+# 만화 만들기 작업이 이미 스크립트를 돌렸다면 바뀐 게 없어서 아무것도 커밋하지 않는다.
+name: build-archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/*/meta.json'
+      - 'scripts/build_archive.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-archive
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build archive
+        run: python scripts/build_archive.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "변경 없음"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "목록 자동 갱신 (archive.json, 최근 7일)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && python scripts/build_archive.py && git add docs && (git diff --cached --quiet || git commit --amend --no-edit) && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
