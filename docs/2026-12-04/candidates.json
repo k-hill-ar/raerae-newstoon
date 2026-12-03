@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "candidates": [
+    {
+      "emoji": "🌡️",
+      "group": "날씨·계절",
+      "title": "12월에 25도! 그런데 오늘 아침은 영하",
+      "summary": "12월 3일 울산 장생포가 한낮 25.3도까지 올라 창원·통영·서귀포 등에서 12월 최고기온 기록이 새로 쓰였다. 하루 뒤인 4일 아침에는 찬 공기가 내려와 전국 아침 기온이 전날보다 5~10도 떨어지고 일부 지역은 영하권, 낮과 밤 기온 차이는 10~15도로 벌어졌다.",
+      "hook": "한겨울에 반팔을 입다가 하루 만에 패딩을 꺼내는 날씨! 왜 이렇게 널뛰는지, 엘니뇨가 무엇인지 배울 수 있어요.",
+      "sources": [
+        "https://www.news1.kr/society/environment/6375557",
+        "https://www.ytn.co.kr/_ln/0108_202612020031587329"
+      ]
+    },
+    {
+      "emoji": "🛰️",
+      "group": "우주·천문",
+      "title": "목성 가는 탐사선, 지구 옆을 휙 지나갔다!",
+      "summary": "NASA 유로파 클리퍼가 12월 3일 지구 위 약 3,200km를 스쳐 지나가며 중력으로 속도를 얻었다. 연료를 더 쓰지 않고 2030년 4월 목성 얼음 위성 유로파에 도착하기 위한 마지막 지구 중력 도움이고, 이때 장비 9개를 지구에서 시험했다.",
+      "hook": "연료 대신 행성의 중력으로 속도를 올리는 우주 '새총'! 국제우주정거장보다 약 10배 높은 곳을 지나갔어요.",
+      "sources": [
+        "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+        "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+      ]
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "LG의 겨울 훈련장은 잠실, 마지막 겨울!",
+      "summary": "잠실야구장은 올해 모든 경기를 마쳤지만 철거는 바로 시작하지 않는다. 선수들은 봄 스프링캠프를 떠나기 전까지 이곳에서 겨울 훈련을 하고, 임찬규는 15년 쓴 짐을 벌써 빼는 중이라고 했다. LG는 11월 29일 팬 17,800명과 마지막 팬 행사를 열었다.",
+      "hook": "LG 팬이라면 뭉클한 이야기! 우리 팀의 집이 바뀌는 순간, 선수들은 어떤 마음일까요?",
+      "sources": [
+        "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022852",
+        "https://www.osen.co.kr/article/G1112916750"
+      ]
+    },
+    {
+      "emoji": "🦑",
+      "group": "동물·식물",
+      "title": "아기 오징어는 뇌를 눈 뒤에서 만든다!",
+      "summary": "미국 존스홉킨스대 연구팀이 12월 3일 과학저널 '사이언스'에 발표했다. 꼬마 오징어의 뇌는 알에서 나온 뒤 몇 달 만에 200배 넘게 커지는데, 새 신경세포 대부분이 뇌 바깥 눈 뒤쪽의 한 쌍의 기관에서 만들어져 뇌로 이동했다.",
+      "hook": "뇌 세포를 뇌 밖에서 만들어 배달한다고? 사람과 전혀 다른 방법에 놀랄 거예요.",
+      "sources": [
+        "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+        "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/"
+      ]
+    },
+    {
+      "emoji": "🤖",
+      "group": "과학·기술",
+      "title": "AI가 정맥 찾고 로봇이 채혈한다!",
+      "summary": "한국기계연구원 연구팀이 근적외선 영상에서 AI가 정맥 위치와 바늘 방향을 찾고, 수술 로봇에 쓰는 RCM 방식으로 바늘을 움직이는 채혈 로봇 기술을 12월 2일 발표했다. 정맥 인식 정확도는 90% 이상, 바늘 위치 오차는 1mm 이내다.",
+      "hook": "주사 맞는 게 무서운 친구들에게 희소식? 로봇이 얼마나 정확해야 하는지 1mm로 느껴 봐요.",
+      "sources": [
+        "https://www.news1.kr/local/daejeon-chungnam/6372967",
+        "https://www.newspim.com/news/view/20261202000598"
+      ]
+    }
+  ]
+}
