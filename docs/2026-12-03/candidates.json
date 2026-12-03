@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "candidates": [
+    {
+      "emoji": "🦇",
+      "group": "동물·식물",
+      "title": "밤이 밝아지자 박쥐 유전자가 바뀌었다!",
+      "summary": "영국 엑서터대 연구팀이 작은관박쥐 쉼터 입구에 도시만큼 밝은 불을 켜자, 박쥐 몸속 유전자 250여 개가 강하게 켜졌다. 영국 19곳의 박쥐 약 200마리를 조사해 보니, 불빛이 많은 곳의 박쥐는 시력·뇌와 관련된 유전자 448개가 달랐다.",
+      "hook": "가로등 불빛이 박쥐의 몸속 설계도까지 바꾼다고? 우리 동네 밤 불빛이 동물에게 어떤 영향을 주는지 생각해 볼 수 있어요.",
+      "sources": [
+        "https://insideecology.com/2026/12/02/artificial-lights-cause-extensive-genetic-changes-in-bats-new-research/",
+        "https://www.anthropocenemagazine.org/2026/12/what-happens-to-a-bat-when-the-night-disappears/"
+      ]
+    },
+    {
+      "emoji": "🛰️",
+      "group": "우주·천문",
+      "title": "목성 가는 탐사선, 지구 옆을 휙 지나간다!",
+      "summary": "NASA 유로파 클리퍼가 12월 3일(한국 시간 4일 새벽) 지구 위 약 3,200km를 스쳐 지나가며 속도를 얻는다. 지구 중력을 '새총'처럼 써서 2030년 4월 목성에 도착해 얼음 위성 유로파의 숨은 바다를 조사한다.",
+      "hook": "연료 대신 행성의 중력으로 속도를 올린다! 우주의 '새총 던지기'를 배울 수 있어요.",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+        "https://www.telescopeadvisor.com/europa-clipper-earth-flyby-december-2026/"
+      ]
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "메이저리그 문 닫았다! 구자욱·원태인은 한국에",
+      "summary": "메이저리그 구단들과 선수노조가 샐러리캡(연봉 총액 상한)을 두고 합의하지 못해, 5년 만에 '직장폐쇄'에 들어갔다. 계약과 트레이드가 멈추면서 미국 진출을 노리던 삼성 구자욱·원태인은 사실상 KBO에 남게 됐다.",
+      "hook": "야구장이 문을 닫는다는 게 무슨 뜻일까? 구단과 선수가 돈을 어떻게 나누는지 알 수 있어요.",
+      "sources": [
+        "https://www.news1.kr/sports/overseas-baseball/6373074",
+        "https://www.mt.co.kr/sports/2026/12/02/202612021336772237O"
+      ]
+    },
+    {
+      "emoji": "🧊",
+      "group": "과학·기술",
+      "title": "콘크리트만큼 단단한 '슈퍼 얼음'!",
+      "summary": "이스라엘 히브리대 연구팀이 얼음에 식물에서 얻은 아주 작은 섬유와 '접착 단백질'을 넣어, 보통 얼음보다 약 10배 단단하고 70배 더 많은 힘을 버티는 얼음을 만들었다. 제2차 세계대전 때 연구한 나무 섞인 얼음 '파이크리트'에서 아이디어를 얻었다.",
+      "hook": "얼음으로 남극 기지를 지을 수 있을까? 쉽게 깨지는 얼음을 튼튼하게 만든 비밀이 궁금해져요.",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+        "https://scitechdaily.com/scientists-create-super-ice-thats-10-times-stronger-and-rivals-concrete-in-strength/"
+      ]
+    },
+    {
+      "emoji": "🌧️",
+      "group": "날씨·계절",
+      "title": "12월인데 낮 21도! 전국에 겨울비",
+      "summary": "12월 3일 낮 최고기온이 13~21도로 평년(6~13도)보다 7~8도 높고, 아침 최저기온도 평년보다 약 10도 높다. 수도권에는 5~20mm의 겨울비가 내리고 오후부터 갠다.",
+      "hook": "겨울인데 왜 봄처럼 따뜻할까? '평년'이 무슨 뜻인지, 날씨를 비교하는 법을 배울 수 있어요.",
+      "sources": [
+        "https://www.news1.kr/society/weather-disaster/6374160",
+        "https://view.asiae.co.kr/article/2026120307311932109"
+      ]
+    }
+  ]
+}
