@@ -39,7 +39,7 @@
         "pika",
         "aiden"
       ],
-      "prompt": "Weather-map style cartoon: the Korean peninsula (green, no labels) in the upper middle, and over the sea to its south a big friendly high-pressure swirl drawn as an orange circle with arrows turning CLOCKWISE; from its west side, warm red-orange wind arrows blow northward up into Korea. No letters, no numbers. Pika floats in the lower left pointing at the swirl; Aiden in the lower right holds his chin thoughtfully. Upper third is plain light blue."
+      "prompt": "Weather-map style cartoon: the Korean peninsula (green, no labels) in the upper middle. Over the sea directly SOUTH of the peninsula sits a big friendly high-pressure area drawn as a simple orange RING (NOT a spiral, NOT a typhoon) with exactly four large arrowheads on the ring showing CLOCKWISE motion: the arrow on the top of the ring points RIGHT (east), the arrow on the right side points DOWN, the arrow on the bottom points LEFT (west), the arrow on the left side points UP (north). From the left (west) side of the ring, three warm red-orange wind arrows blow northward up into Korea. No letters, no numbers. Pika floats in the lower left pointing at the ring; Aiden in the lower right holds his chin thoughtfully. Upper third is plain light blue."
     },
     {
       "id": "p6",
