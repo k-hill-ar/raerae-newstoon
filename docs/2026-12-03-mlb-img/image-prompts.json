@@ -39,7 +39,7 @@
         "pika",
         "aiden"
       ],
-      "prompt": "A long meeting table seen from the side: on the LEFT, a group of team owners in plain suits (simple friendly faces, not real people) pushing a paper with a drawing of a money jar with a lid; on the RIGHT, a group of baseball players in plain uniforms with no logos or numbers, arms crossed and shaking their heads. A big dashed red line on the table between them. No text. Pika floats in the lower left pointing at the money jar; Aiden in the lower right holds his chin thoughtfully. Upper third is a plain wall."
+      "prompt": "A long meeting table seen from the side: on the LEFT, a group of team owners in plain suits (simple friendly faces, not real people) pushing a paper with a drawing of a money jar with a lid; on the RIGHT, a group of baseball players in plain GREY uniforms and GREY caps (NOT red, NOT blue) with no logos, no letters and no numbers, arms crossed and shaking their heads. A big dashed red line on the table between them. No text. Pika floats in the lower left pointing at the money jar; Aiden in the lower right holds his chin thoughtfully. Upper third is a plain wall."
     },
     {
       "id": "p6",
