@@ -64,7 +64,8 @@
   var btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'fb-btn';
-  btn.innerHTML = '📮 의견<span class="fb-long"> 보내기</span>';
+  btn.innerHTML = '📮<span class="lbl"> 의견<span class="fb-long"> 보내기</span></span>';
+  btn.setAttribute('aria-label', '의견 보내기');
   wrap.appendChild(btn);
 
   var back = document.createElement('div');

@@ -28,6 +28,8 @@
   var css = document.createElement('style');
   css.textContent = '.top-btns{position:absolute;top:18px;right:16px;display:flex;gap:8px}' +
     '.top-btns .fb-btn{position:static}' +
+    '@media (max-width:420px){.top-btns .lbl{display:none}.top-btns .fb-btn{padding:6px 10px;font-size:18px}}' +
+    '.fb-box ol{margin:6px 0 4px;padding-left:22px;line-height:1.7}' +
     '.bell.on{background:#9be39b}';
   document.head.appendChild(css);
   var wrap = document.querySelector('.wrap');
@@ -36,7 +38,19 @@
   var bell = document.createElement('button');
   bell.type = 'button';
   bell.className = 'fb-btn bell';
-  bell.textContent = '🔔 알림';
+  bell.innerHTML = '🔔<span class="lbl"> 알림</span>';
+  bell.setAttribute('aria-label', '새 만화 알림');
+
+  // 📲 앱 설치 버튼 (이미 앱으로 열었으면 보이지 않는다)
+  var deferredInstall = null;
+  var inst = document.createElement('button');
+  inst.type = 'button';
+  inst.className = 'fb-btn inst';
+  inst.innerHTML = '📲<span class="lbl"> 앱 설치</span>';
+  inst.setAttribute('aria-label', '앱으로 설치');
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredInstall = e; });
+  window.addEventListener('appinstalled', function () { inst.remove(); });
+  if (!standalone) box.appendChild(inst);
   box.appendChild(bell);
   var fb = document.querySelector('.fb-btn:not(.bell)');
   if (fb) box.appendChild(fb);
@@ -70,7 +84,7 @@
     currentSub().then(function (s) {
       var on = !!s && Notification.permission === 'granted';
       bell.classList.toggle('on', on);
-      bell.textContent = on ? '🔔 알림 켜짐' : '🔔 알림';
+      bell.innerHTML = on ? '🔔<span class="lbl"> 알림 켜짐</span>' : '🔔<span class="lbl"> 알림</span>';
     });
   }
   refreshBell();
@@ -142,7 +156,32 @@
     }).catch(function () { say('인터넷 연결을 확인해 주세요.'); }).then(function () { el.disabled = false; });
   }
 
+  function installHelp() {
+    var ua = navigator.userAgent;
+    var how;
+    if (/KAKAOTALK/i.test(ua)) how = '<p>카카오톡 안에서는 설치할 수 없어요.</p><ol><li>오른쪽 위 <b>⋮</b> 또는 <b>공유</b> 버튼</li><li><b>다른 브라우저로 열기</b> (크롬·삼성 인터넷)</li><li>열린 화면에서 <b>📲 앱 설치</b>를 다시 눌러 주세요</li></ol>';
+    else if (isIOS) how = '<ol><li>사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요</li><li><b>홈 화면에 추가</b>를 눌러요</li><li>오른쪽 위 <b>추가</b>를 누르면 끝!</li></ol><p>사파리가 아닌 다른 앱에서 열었다면 먼저 사파리로 열어 주세요.</p>';
+    else if (/SamsungBrowser/.test(ua)) how = '<ol><li>아래쪽 <b>메뉴(≡)</b>를 눌러요</li><li><b>현재 페이지 추가</b> → <b>홈 화면</b>을 눌러요</li></ol>';
+    else if (/Android/.test(ua)) how = '<ol><li>오른쪽 위 <b>⋮</b> 메뉴를 눌러요</li><li><b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 눌러요</li></ol>';
+    else how = '<ol><li>주소창 오른쪽의 <b>설치 아이콘(⊕ 또는 모니터 모양)</b>을 눌러요</li><li>또는 브라우저 메뉴에서 <b>앱 설치</b> / <b>홈 화면에 추가</b>를 눌러요</li></ol>';
+    $('ntTitle').textContent = '📲 래래툰 앱으로 설치하기';
+    $('ntBody').innerHTML = '<p>홈 화면에 <b>래래툰</b> 아이콘이 생겨서 앱처럼 바로 열 수 있어요.</p>' + how;
+    buttons([{ label: '닫기', cls: 'fb-cancel', fn: close }]);
+    say('');
+    back.classList.add('on');
+  }
+  inst.addEventListener('click', function () {
+    if (deferredInstall) {
+      var ev = deferredInstall; deferredInstall = null;
+      ev.prompt();
+      ev.userChoice.then(function (c) { if (c.outcome === 'accepted') inst.remove(); }).catch(function () {});
+      return;
+    }
+    installHelp();
+  });
+
   bell.addEventListener('click', function () {
+    $('ntTitle').textContent = '🔔 새 만화 알림';
     say('');
     back.classList.add('on');
     if (!canPush) { showUnsupported(); return; }

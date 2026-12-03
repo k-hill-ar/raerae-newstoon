@@ -75,7 +75,9 @@ def load():
             changed = True
         if changed:
             meta_path.write_text(json.dumps(meta, ensure_ascii=False) + "\n", encoding="utf-8")
-        thumb = f"{slug}/img/p1.jpg" if (meta_path.parent / "img" / "p1.jpg").exists() else ""
+        # 이미지개선편 그림은 페이지가 올라간 뒤 GitHub Actions(나노바나나)가 나중에 그려 넣으므로,
+        # 지금 파일이 없어도 1컷 그림 주소를 적어 둔다 (그림이 생기면 모아보기에 바로 보인다)
+        thumb = f"{slug}/img/p1.jpg" if meta["kind"] == "img" or (meta_path.parent / "img" / "p1.jpg").exists() else ""
         items.append({
             "slug": slug, "date": meta["date"], "title": meta.get("title", ""),
             "category": meta.get("category", ""), "group": meta["group"], "kind": meta["kind"], "thumb": thumb,

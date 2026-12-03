@@ -40,6 +40,7 @@
   a.pic{display:block;text-decoration:none;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:14px;overflow:hidden;margin-bottom:14px;box-shadow:4px 4px 0 var(--ink)}
   a.pic img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:3px solid var(--ink);background:#eee}
   a.pic div{padding:10px 14px}
+  .nopic{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#efe9ff;border-bottom:3px solid var(--ink);font-family:Jua,sans-serif;color:#7b4fd6}
   .empty{text-align:center;color:var(--muted);padding:30px 0}
   footer{text-align:center;font-size:12px;color:var(--muted);padding:12px 0 24px}
   footer a{color:inherit}
@@ -55,6 +56,7 @@
 <script>
 (function () {
   var WEEK = '일월화수목금토';
+  window.noPic = function (img) { var d = document.createElement('div'); d.className = 'nopic'; d.textContent = '🎨 그림을 그리는 중이에요'; img.replaceWith(d); };
   var DATA = null;
   var view = document.getElementById('view');
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); };
@@ -135,7 +137,7 @@
     var list = DATA.items.filter(function (it) { return it.kind === 'img'; });
     head('🎨 이미지개선편', list.length + '편 · 그림으로 골라 봐요', '#', '← 모아보기');
     view.innerHTML = list.length ? list.map(function (it) {
-      return '<a class="pic" href="../' + it.slug + '/">' + (it.thumb ? '<img loading="lazy" alt="" src="../' + it.thumb + '">' : '') +
+      return '<a class="pic" href="../' + it.slug + '/">' + (it.thumb ? '<img loading="lazy" alt="" src="../' + it.thumb + '" onerror="window.noPic(this)">' : '<div class="nopic">🎨 그림을 그리는 중이에요</div>') +
         '<div><span class="item"><span class="date">' + dateText(it.date, true) + ' · ' + cat(it) + '</span><br><span class="title">' + esc(it.title) + '</span></span></div></a>';
     }).join('') : '<p class="empty">아직 이미지개선편이 없어요.</p>';
   }
