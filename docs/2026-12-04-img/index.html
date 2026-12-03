@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>래래 뉴스툰 12월 4일 이미지개선편</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/newstoon.css">
+<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
+<script src="../assets/newstoon.js"></script>
+<script src="../assets/imgpanel.js"></script>
+<style>
+  .hist{border:2.5px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;margin-bottom:12px}
+  .hist:last-child{margin-bottom:0}
+  .hist h3{font-family:Jua,sans-serif;font-weight:400;font-size:18px;margin:0 0 6px}
+  .hist p{margin:4px 0;font-size:15px}
+  .big{font-family:Jua,sans-serif;font-size:22px;color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div id="capture">
+  <header class="card">
+    <div class="brand"><a href="../"><b>래래 뉴스툰</b> · 아침 만화 뉴스</a><span>2026.12.04 (금)</span></div>
+    <span class="tag" style="background:#e0712c">🎨 이미지개선편 · 🌡️ 날씨 뉴스</span>
+    <h1>12월에 <em>25도!</em> 그런데 오늘 아침은 영하</h1>
+    <p class="sub">어제 울산은 한낮 25.3도, 오늘 아침은 곳곳이 영하예요. 하루 만에 계절이 바뀐 것 같은 날씨의 비밀을 알아봐요.</p>
+  </header>
+
+  <section id="comic" aria-label="9컷 만화">
+    <div class="comic-title">🎨 에이든 &amp; 라이언의 이미지개선편 ⚡</div>
+    <div id="panels"></div>
+  </section>
+  </div>
+
+  <section class="card">
+    <h2><span class="chip">📰 뉴스 정리</span></h2>
+    <ul class="facts">
+      <li>12월 3일 울산 장생포가 한낮 <b>25.3도</b>까지 올랐고, 창원·통영·서귀포는 <b>12월 최고기온 기록</b>을 새로 썼어요.</li>
+      <li>따뜻한 까닭은 남쪽 고기압이 보낸 <b>따뜻한 남풍</b>, 그리고 그 뒤에 있는 <b>슈퍼 엘니뇨</b>예요.</li>
+      <li>4일 아침에는 찬 공기가 내려와 기온이 <b>5~10도</b> 떨어졌고, 낮과 밤 기온 차이(일교차)가 <b>15도 안팎</b>이에요.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📊 역사 속 기록</span></h2>
+    <div class="hist">
+      <h3>🇰🇷 부산 12월 최고기온 <span class="big">73년 만</span></h3>
+      <p>어제 부산은 20.9도로, 1953년 12월 1일에 세운 12월 최고기록과 같았어요.</p>
+    </div>
+    <div class="hist">
+      <h3>🇰🇷 지난번 슈퍼 엘니뇨 겨울 <span class="big">영하 18도</span></h3>
+      <p>2015~16년 슈퍼 엘니뇨 때도 12월은 포근했지만, 2016년 1월 24일 서울은 영하 18도까지 내려가 15년 만에 가장 추웠어요.</p>
+    </div>
+    <p style="margin:10px 0 0">👉 <b>기억할 것:</b> 엘니뇨 겨울은 '계속 따뜻한 겨울'이 아니라 <b>따뜻하다가 갑자기 추워지는 롤러코스터 겨울</b>일 수 있어요. 겉옷을 늘 챙겨요!</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">📖 뉴스 도감</span></h2>
+    <div class="dex">
+      <div class="no" style="background:#e8590c">도감<b>No.085</b></div>
+      <div class="body">
+        <div class="name">엘니뇨 <span class="type" style="background:#1c7ed6">물 타입</span></div>
+        <p>적도 근처 <b>태평양 바닷물이 평소보다 뜨거워지는 현상</b>이에요. 바다와 바람의 흐름이 바뀌어 먼 우리나라 날씨에도 영향을 줘요.</p>
+      </div>
+    </div>
+    <div class="dex">
+      <div class="no" style="background:#e8590c">도감<b>No.086</b></div>
+      <div class="body">
+        <div class="name">일교차 <span class="type" style="background:#6b5aa6">에스퍼 타입</span></div>
+        <p>하루 중 <b>가장 높은 기온과 가장 낮은 기온의 차이</b>예요. 맑은 날일수록 커져요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">🔭 한 걸음 더</span><span style="font-size:14px;color:var(--muted)">6학년 도전 · 영하가 들어간 빼기</span></h2>
+    <div class="step">
+      ① 어제(3일) 가장 더웠던 곳은 울산 장생포 <b>25.3도</b>, 오늘(4일) 아침 가장 추운 곳은 <b>영하 4도</b> 예보예요. 차이는 몇 도일까요?
+      <span class="calc">25.3 − (−4) = 25.3 + 4 = 29.3도</span>
+      ② 영하 4도에서 0도까지 4도, 0도에서 25.3도까지 25.3도를 더한 것과 같아요.
+      <span class="calc">수직선: −4 ──(4)── 0 ──(25.3)── 25.3</span>
+      👉 <b>그래서 알 수 있는 것:</b> 하루 사이 우리나라 안에서 거의 <b>30도</b> 차이가 났어요. 영하가 들어간 차이는 <b>0을 기준으로 두 부분을 더하면</b> 쉽게 구할 수 있어요.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">❓ 오늘의 퀴즈</span></h2>
+    <details>
+      <summary><span class="lv lv4">4학년</span>아침에 춥고 낮에 따뜻해서 '일교차'가 큰 날은 어떤 날씨일 때 잘 생길까요?<span class="hint">① 구름 없이 맑은 날 ② 하루 종일 흐린 날 ③ 비가 계속 오는 날 — 눌러서 정답 확인</span></summary>
+      <div class="answer">정답은 <b>① 구름 없이 맑은 날</b>! 낮에는 햇볕이 땅을 잘 데우고, 밤에는 열을 막아 줄 구름이 없어서 땅의 열이 하늘로 빠져나가요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lv6">6학년</span>오늘 서울은 아침 최저 2도, 낮 최고 11도 예보예요. 서울의 일교차는 몇 도일까요? 전국 일교차(15도 안팎)보다 큰가요, 작은가요?<span class="hint">일교차 = 최고 − 최저 — 눌러서 정답 확인</span></summary>
+      <div class="answer"><b>11 − 2 = 9도</b>예요. 전국 15도 안팎보다 <b>작아요</b>. 지역마다 일교차가 달라서, 우리 동네 예보를 꼭 확인해야 해요.</div>
+    </details>
+    <details>
+      <summary><span class="lv lvC">🧠 창의 도전</span>아침엔 영하, 낮엔 15도가 넘는 날! 등교부터 하교까지 <b>춥지도 덥지도 않게</b> 지낼 수 있는 '<b>변신 옷</b>'을 발명해 보세요. 이름, 모양, 변신 방법, 쓴 과학 원리를 써 보세요.<span class="hint">정답은 여러 개! 생각해 본 뒤 눌러 보세요</span></summary>
+      <div class="answer">
+        <b>생각 길잡이</b>: 옷이 하는 일은 <b>몸의 열을 가두거나 내보내는 것</b>이에요. 언제 가두고 언제 내보내야 하는지, 어떻게 쉽게 바꿀지 떠올려 보세요.<br><br>
+        <b>예시 답</b><br>
+        ① <b>지퍼 날개 패딩</b>: 팔과 몸통 패딩을 지퍼로 떼면 조끼가 돼요. (덮는 넓이를 줄이면 열이 잘 빠져나가니까)<br>
+        ② <b>공기주머니 점퍼</b>: 빨대로 바람을 넣으면 두꺼워지고, 빼면 얇아져요. (공기층은 열을 잘 전달하지 않아 보온이 되니까)<br>
+        ③ <b>색 바뀌는 겉감</b>: 차가우면 어두운색, 따뜻하면 밝은색으로 바뀌어요. (어두운색은 햇빛을 더 많이 흡수하니까)<br>
+        ④ <b>접이식 목도리 모자</b>: 아침엔 목도리, 낮엔 접어서 가방 고리에 달아요. (목과 머리로 열이 많이 빠져나가니까)<br><br>
+        <b>🏅 한 단계 더</b>: 내 발명품이 정말 따뜻한지 확인하려면 어떤 실험을 할까요? 따뜻한 물병 두 개로 하는 비교 실험을 설계해 보세요(바꿀 조건 1개, 같게 할 조건 3개).
+        <span class="tip">채점 팁: 과학 원리를 이유로 썼는지(정교성), 남과 다른 아이디어인지(독창성) 확인해요.</span>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2><span class="chip">💾 저장하기</span></h2>
+    <div class="btns">
+      <button type="button" id="saveComic">🖼️ 만화만 이미지로 저장</button>
+      <button type="button" class="alt" id="saveAll">📄 전체 페이지 저장</button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+
+  <section class="card src">
+    출처: <a href="https://www.news1.kr/society/environment/6375557">뉴스1 (울산 25.3도, 창원·통영·서귀포 12월 최고 경신, 4일 5~10도 하락)</a> ·
+    <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008876974">SBS (부산 20.9도, 남쪽 고기압의 남풍, 슈퍼 엘니뇨 2.6도)</a> ·
+    <a href="https://www.theonetv.kr/news/articleView.html?idxno=256663">OBC (부산 1953년 12월 1일 기록과 같음)</a> ·
+    <a href="https://www.news1.kr/society/weather-disaster/6375685">뉴스1 (4일 최저 -4~8도, 일교차 15도 안팎)</a> ·
+    <a href="https://view.asiae.co.kr/article/2026120407312849404">아시아경제 (북서쪽 찬 공기, 5~10도 하락)</a> ·
+    <a href="https://m.news.nate.com/view/20261204n00039">뉴시스 (서울 아침 2도·낮 11도, 평년 기온)</a> ·
+    <a href="https://www.khan.co.kr/en/article/202611231603007">경향신문 (엘니뇨의 뜻, 3개월 전망)</a> ·
+    <a href="https://www.koreaherald.com/article/10928548">코리아헤럴드 (10월 해수면 온도 2.6도 높음, 역대 가장 강한 엘니뇨)</a> ·
+    <a href="https://www.koreajoongangdaily.com/korea/a-storm-is-brewing-super-el-nino-could-put-korea-right-in-the-crosshairs/12828471">코리아중앙데일리 (1982-83, 1997-98, 2015-16 슈퍼 엘니뇨)</a> ·
+    <a href="https://www.koreatimes.co.kr/southkorea/20261015/super-el-nino-could-bring-roller-coaster-winter-weather-to-korea">코리아타임스 (롤러코스터 겨울, 2015년 12월)</a> ·
+    <a href="https://seoul.co.kr/news/society/2016/01/25/20160125001009">서울신문 (2016년 1월 24일 서울 영하 18도, 15년 만)</a> ·
+    <a href="https://www.kukinews.com/article/view/kuk201601240054">쿠키뉴스 (2016년 1월 24일 영하 18도)</a> ·
+    <a href="https://www.vegannews.co.kr/news/article.html?no=391309">비건뉴스 (맑은 날 복사냉각으로 일교차 커짐, 기상청 설명)</a> ·
+    <a href="https://weather.yahoo.co.jp/weather/promo/column/knowledge/hoshareikyaku.html">야후 날씨 (구름이 적은 밤 방사냉각)</a><br>
+    그림은 Google 나노바나나(Gemini 이미지 모델)로 만들었어요. 에이든, 라이언, 피카는 래래 뉴스툰의 오리지널 캐릭터예요.
+  </section>
+
+  <footer><a href="../">← 지난 뉴스툰 모아보기</a></footer>
+</div>
+
+<script>
+const ORANGE = '#e8590c';
+/* 그림이 아직 없을 때 보이는 SVG 그림 (나노바나나 그림이 생기면 그 위를 덮는다) */
+const thermo = (x, y, hot) => `<g transform="translate(${x},${y})"><rect x="-7" y="-50" width="14" height="56" rx="7" fill="#fff" ${S}/><rect x="-3" y="${hot ? -44 : -8}" width="6" height="${hot ? 50 : 14}" fill="${hot ? '#e03131' : '#1c7ed6'}"/><circle cy="10" r="11" fill="${hot ? '#e03131' : '#1c7ed6'}" ${S}/></g>`;
+const sun = (x, y, r = 26) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#ffd43b" ${S}/>`;
+const FB = {
+  p1: `<rect width="400" height="200" fill="#dbeafe"/><rect x="150" y="30" width="100" height="160" fill="#b07a4a" ${S}/><rect x="0" y="170" width="400" height="30" fill="#e9ecef" ${S}/>`
+    + ryan({ x: 130, y: 146, s: .42, expr: 'shock', mark: 'sweat' }) + aiden({ x: 270, y: 146, s: .42, expr: 'smile', flip: true }),
+  p2: `<rect width="200" height="300" fill="#dbeafe"/>` + ryan({ x: 100, y: 226, s: 1.2, pose: 'shock', expr: 'shock', mark: 'sweat' }),
+  p3: burst(100, 175, '#ffd43b', '#fff6c8', 200, 300) + pika({ x: 100, y: 200, s: 1.3, pose: 'explain', expr: 'happy', zap: true }),
+  p4: `<rect width="400" height="300" fill="#e3f4ff"/><path d="M 170 60 Q 140 120 170 170 Q 140 220 190 250 L 260 240 Q 280 200 250 150 Q 270 100 220 60 Z" fill="#8fd18c" ${S}/>` + thermo(200, 240, 1) + thermo(250, 225, 1) + thermo(180, 200, 1)
+    + pika({ x: 70, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + ryan({ x: 345, y: 262, s: .45, expr: 'wow', mark: 'ex', flip: true }),
+  p5: `<rect width="400" height="300" fill="#e3f4ff"/><path d="M 170 40 Q 150 90 175 130 Q 150 170 190 190 L 240 180 Q 255 150 235 120 Q 250 80 215 40 Z" fill="#8fd18c" ${S}/>`
+    + `<g transform="translate(205,250)"><circle r="40" fill="none" stroke="#e8590c" stroke-width="6" stroke-dasharray="20 10"/><text y="10" font-size="28" font-weight="900" text-anchor="middle" fill="#e8590c">고</text></g><path d="M 230 215 Q 240 190 225 165" stroke="#e03131" stroke-width="6" fill="none"/>`
+    + pika({ x: 70, y: 262, s: .45, pose: 'explain', expr: 'talk' }) + aiden({ x: 340, y: 262, s: .45, pose: 'chin', expr: 'think', flip: true }),
+  p6: `<rect width="400" height="340" fill="#fff4e0"/><rect x="40" y="120" width="320" height="110" rx="10" fill="#4dabf7" ${S}/><rect x="40" y="120" width="140" height="110" rx="10" fill="#ff8787" ${S}/>` + sun(110, 175, 22)
+    + aiden({ x: 70, y: 290, s: .5, pose: 'explain', expr: 'talk' }) + ryan({ x: 330, y: 290, s: .5, pose: 'point', expr: 'grin', mark: 'sparkle', flip: true }),
+  p7: `<rect width="200" height="300" fill="#a5d8ff"/><rect x="200" width="200" height="300" fill="#fff3bf"/>` + sun(330, 60) + `<path d="M 200 0 V 300" stroke="${INK}" stroke-width="4"/>`
+    + ryan({ x: 100, y: 262, s: .45, pose: 'shock', expr: 'shock', mark: 'sweat' }) + pika({ x: 300, y: 262, s: .45, pose: 'explain', expr: 'talk' }),
+  p8: `<rect width="400" height="300" fill="#141b3d"/>` + stars(30, 8, 160) + `<rect x="140" y="190" width="120" height="80" fill="#868e96" ${S}/><path d="M 130 190 L 200 140 L 270 190 Z" fill="#c92a2a" ${S}/>`
+    + [150, 200, 250].map(x => `<path d="M ${x} 130 q 8 -15 0 -30 q -8 -15 0 -30" stroke="#ff8787" stroke-width="3" fill="none"/>`).join('')
+    + pika({ x: 70, y: 262, s: .42, pose: 'explain', expr: 'talk' }) + aiden({ x: 340, y: 262, s: .42, expr: 'wow', mark: 'ex', flip: true }),
+  p9: bgField(400, 300) + ryan({ x: 60, y: 256, s: .48, pose: 'raise', expr: 'grin' }) + aiden({ x: 342, y: 256, s: .48, pose: 'cheer', expr: 'smile', flip: true })
+    + pika({ x: 300, y: 282, s: .38, expr: 'happy', zap: true }),
+};
+renderPanels([
+  { // 1. [넓은 컷·장소] 등굣길 현관
+    size: 'wide', svg: imgPanel('p1', 400, 200, FB.p1),
+    html: `<div class="b shout t-bl" style="left:1%;top:3%;width:46%">어제는 반팔이었는데 오늘은 추워!</div>
+      <div class="b box t-br" style="left:58%;top:3%;width:41%">어제 울산은 25.3도였대</div>`
+  },
+  { // 2. [반 컷·클로즈업] 궁금증
+    half: true, svg: imgPanel('p2', 200, 300, FB.p2),
+    html: `<div class="b shout t-bl" style="left:6%;top:5%;width:88%">하루 만에 겨울이 된 거야?!</div>`
+  },
+  { // 3. [반 컷·등장]
+    half: true, svg: imgPanel('p3', 200, 300, FB.p3),
+    html: `<div class="b shout t-bl" style="left:7%;top:5%;width:86%">찌릿! 설명 시작!</div>`
+  },
+  { // 4. 어제의 기록
+    svg: imgPanel('p4', 400, 300, FB.p4),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:48%">창원·통영·서귀포는 12월 최고기온 기록을 깼어</div>
+      <div class="b shout t-br" style="left:58%;top:3%;width:40%">부산은 73년 전 기록과 같대!</div>`
+  },
+  { // 5. 핵심: 왜 따뜻했나
+    svg: imgPanel('p5', 400, 300, FB.p5),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:48%">남쪽 고기압이 빙글 돌며 따뜻한 남풍을 보냈어</div>
+      <div class="b box t-br" style="left:58%;top:3%;width:40%">그 뒤엔 '슈퍼 엘니뇨'가 있대</div>`
+  },
+  { // 6. [큰 컷·생활 비유] 거대한 바다 난로
+    size: 'big', svg: imgPanel('p6', 400, 340, FB.p6),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:48%">엘니뇨는 태평양 한쪽 바닷물이 평소보다 뜨거워지는 거야</div>
+      <div class="b shout t-br" style="left:56%;top:3%;width:42%">지구에 커다란 바다 난로가 켜졌구나!</div>`
+  },
+  { // 7. 오늘 아침: 찬 공기
+    svg: imgPanel('p7', 400, 300, FB.p7),
+    html: `<div class="b shout t-bl" style="left:1%;top:3%;width:44%">으으, 아침이 너무 추워!</div>
+      <div class="b box t-br" style="left:51%;top:3%;width:47%">북서쪽 찬 공기로 아침은 5~10도 뚝! 낮엔 다시 따뜻해져</div>`
+  },
+  { // 8. 놀라운 포인트: 맑은 밤에 열이 빠져나간다
+    svg: imgPanel('p8', 400, 300, FB.p8),
+    html: `<div class="b box t-bl" style="left:1%;top:3%;width:50%">맑은 밤엔 열을 막아 줄 구름이 없어서 땅의 열이 하늘로 빠져나가</div>
+      <div class="b shout t-br" style="left:60%;top:3%;width:38%">그래서 일교차가 15도나!</div>`
+  },
+  { // 9. [고정 엔딩] 오늘의 도감 획득!
+    svg: imgPanel('p9', 400, 300, FB.p9) + dexCard(200, 172, .8, '085', '엘니뇨', ORANGE, -8),
+    html: `<div class="b shout t-bl" style="left:2%;top:3%;width:44%">📖 오늘의 도감 획득!</div>
+      <div class="b box t-br" style="left:52%;top:3%;width:46%">겉옷 챙기는 거 잊지 말자!</div>`
+  }
+]);
+setupSave('2026-12-04-img');
+</script>
+</body>
+</html>
