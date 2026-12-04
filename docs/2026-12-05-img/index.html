@@ -146,7 +146,7 @@ const robot = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})">
   <rect x="-30" y="-46" width="60" height="56" rx="10" fill="#dee2e6" ${S}/><path d="M -30 -36 L -56 -6 M 30 -36 L 56 -6" stroke="${INK}" stroke-width="6" stroke-linecap="round"/><path d="M -14 10 V 40 M 14 10 V 40" stroke="${INK}" stroke-width="7"/></g>`;
 const FB = {
   p1: bgLiving(400, 200) + `<rect x="170" y="70" width="60" height="44" rx="6" fill="#222" ${S}/>` + robot(200, 108, .35)
-    + ryan({ x: 140, y: 150, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 270, y: 150, s: .42, expr: 'smile', flip: true }),
+    + ryan({ x: 100, y: 160, s: .42, pose: 'point', expr: 'wow', mark: 'ex' }) + aiden({ x: 300, y: 160, s: .42, expr: 'smile', flip: true }),
   p2: bgLiving(200, 300, false) + ryan({ x: 100, y: 226, s: 1.2, pose: 'chin', expr: 'think', mark: 'q' }),
   p3: burst(100, 175, '#8fd0ff', '#e3f4ff', 200, 300) + pika({ x: 100, y: 200, s: 1.3, pose: 'explain', expr: 'wink', zap: true }),
   p4: `<rect width="400" height="300" fill="#f1f3f5"/><rect x="40" y="90" width="140" height="110" rx="8" fill="#fff" ${S}/>` + [0, 1, 2, 3, 4].map(i => `<path d="M 55 ${108 + i * 18} H 165" stroke="#adb5bd" stroke-width="6"/>`).join('')
@@ -157,7 +157,7 @@ const FB = {
   p6: bgField(400, 340) + `<rect x="150" y="110" width="100" height="70" rx="6" fill="#222" ${S}/><circle cx="200" cy="145" r="10" fill="#fff"/>`
     + aiden({ x: 80, y: 290, s: .5, pose: 'explain', expr: 'talk' }) + ryan({ x: 320, y: 290, s: .5, pose: 'point', expr: 'grin', mark: 'sparkle', flip: true }),
   p7: `<rect width="400" height="300" fill="#f8f9fa"/><rect y="200" width="400" height="100" fill="#ced4da"/>` + robot(110, 230, .7) + robot(220, 230, .7) + robot(330, 230, .7)
-    + pika({ x: 60, y: 120, s: .38, expr: 'happy' }) + ryan({ x: 350, y: 140, s: .38, expr: 'grin', mark: 'sparkle', flip: true }),
+    + pika({ x: 70, y: 100, s: .38, expr: 'happy' }) + ryan({ x: 345, y: 250, s: .38, expr: 'grin', mark: 'sparkle', flip: true }),
   p8: `<rect width="400" height="300" fill="#fff4e0"/>` + [[100, 160], [200, 140], [300, 160]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="38" fill="#fff" ${S}/><path d="M ${x} ${y} V ${y - 26} M ${x} ${y} L ${x + 18} ${y + 8}" stroke="${INK}" stroke-width="4"/>`).join('')
     + pika({ x: 320, y: 266, s: .42, pose: 'explain', expr: 'talk' }) + aiden({ x: 70, y: 266, s: .42, expr: 'shock', mark: 'sweat' }),
   p9: bgLiving(400, 300) + ryan({ x: 60, y: 256, s: .48, pose: 'raise', expr: 'grin' }) + aiden({ x: 342, y: 256, s: .48, pose: 'cheer', expr: 'smile', flip: true })
@@ -166,8 +166,8 @@ const FB = {
 renderPanels([
   { // 1. [넓은 컷·장소] 거실 TV 뉴스
     size: 'wide', svg: imgPanel('p1', 400, 200, FB.p1),
-    html: `<div class="b shout t-bl" style="left:1%;top:3%;width:30%">형! 로봇도 공부를 한대!</div>
-      <div class="b box t-br" style="left:69%;top:3%;width:30%">데이터를 6만 시간 만든대</div>`
+    html: `<div class="b shout t-bl" style="left:1%;top:2%;width:47%">형! 로봇도 공부를 한대!</div>
+      <div class="b box t-br" style="left:52%;top:2%;width:47%">데이터를 6만 시간 만든대</div>`
   },
   { // 2. [반 컷·클로즈업] 궁금증
     half: true, svg: imgPanel('p2', 200, 300, FB.p2),
@@ -194,8 +194,8 @@ renderPanels([
   },
   { // 7. 데이터팩토리: 30가지 일, 무료로 나눔
     svg: imgPanel('p7', 400, 300, FB.p7),
-    html: `<div class="b box t-bl" style="left:1%;top:3%;width:48%">물류·전자·기계 등 30가지 일을 2030년까지 모아</div>
-      <div class="b shout t-br" style="left:58%;top:3%;width:40%">작은 회사와 대학도 무료로 쓴대!</div>`
+    html: `<div class="b box t-bl" style="left:31%;top:3%;width:36%">30가지 일을 2030년까지 모아</div>
+      <div class="b shout t-br" style="left:69%;top:3%;width:30%">대학도 무료로 쓴대!</div>`
   },
   { // 8. 놀라운 포인트: 6만 시간은 약 6.8년
     svg: imgPanel('p8', 400, 300, FB.p8),
