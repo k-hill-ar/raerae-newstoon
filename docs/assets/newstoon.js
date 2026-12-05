@@ -513,3 +513,15 @@ function dexCard(x, y, s, no, name, color = '#e8443a', rot = -6) {
     <circle cx="0" cy="4" r="24" fill="#fff3b0" ${S}/><text x="0" y="13" font-family="Jua" font-size="26" text-anchor="middle">⭐</text>
     <text x="0" y="54" font-family="Jua" font-size="${name.length > 5 ? 15 : 19}" text-anchor="middle">${name}</text></g>`;
 }
+
+/* 조회수 세기: 이 파일을 쓰는 모든 회차 페이지에서 views.js 를 불러온다 */
+(function () {
+  try {
+    var me = document.currentScript && document.currentScript.src;
+    if (!me || window.__raeraeViews) return;
+    window.__raeraeViews = true;
+    var s = document.createElement('script');
+    s.src = new URL('views.js', me).href; s.async = true;
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
