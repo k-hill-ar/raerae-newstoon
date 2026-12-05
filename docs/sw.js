@@ -14,6 +14,7 @@ self.addEventListener('activate', (e) => e.waitUntil(
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || !req.url.startsWith(BASE)) return;
+  if (req.destination === 'video' || req.headers.has('range') || req.url.includes('/promo/')) return; // 영상은 그대로 받는다
   e.respondWith(
     fetch(req).then((res) => {
       if (res.ok && (req.mode === 'navigate' || /\/assets\/|\/icons\//.test(req.url))) {
