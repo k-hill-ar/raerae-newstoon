@@ -9,6 +9,7 @@ PC에서도, Claude 클라우드 예약 작업에서도 똑같이 동작합니�
   python scripts/discord_bot.py candidates 2026-11-07    # 후보 5개 보내기 + 1~5 반응 달기
   python scripts/discord_bot.py candidates 2026-11-07 --special   # 이미 만화가 있는 날: 특별편 후보로 보내기
   python scripts/discord_bot.py choice 2026-11-07        # 부모님이 누른 번호 확인 (없으면 종료코드 2)
+  python scripts/discord_bot.py choice-img 2026-11-07    # 🎨 이미지개선편 메시지에서 누른 번호 확인 (없으면 종료코드 2)
   python scripts/discord_bot.py link 2026-11-07          # 웹페이지 반영을 기다린 뒤 링크 보내기
   python scripts/discord_bot.py link 2026-11-07-special  # 특별편 링크 보내기
   python scripts/discord_bot.py notify "메시지"           # 알림 보내기 (실패 알림 등)
@@ -89,18 +90,41 @@ def candidates_header(date):
     return f"☀️ **{date} 래래 뉴스툰 후보**"
 
 
-def find_candidates_message(date):
-    """오늘 보낸 후보 메시지를 찾는다. 로컬 기록이 없으면 디스코드에서 직접 찾는다."""
+def img_header(date):
+    return f"🎨 **{date} 이미지개선편 고르기**"
+
+
+def _find_message(date, state_key, header):
     p = STATE / f"{date}.json"
     if p.exists():
-        mid = json.loads(p.read_text(encoding="utf-8")).get("candidates_message_id")
+        mid = json.loads(p.read_text(encoding="utf-8")).get(state_key)
         if mid:
             return mid
     me = api("GET", "/users/@me")
     for m in api("GET", f"/channels/{channel()}/messages?limit=50") or []:
-        if m["author"]["id"] == me["id"] and m.get("content", "").startswith(candidates_header(date)):
+        if m["author"]["id"] == me["id"] and m.get("content", "").startswith(header):
             return m["id"]
     return None
+
+
+def find_candidates_message(date):
+    """오늘 보낸 (일반) 후보 메시지를 찾는다. 로컬 기록이 없으면 디스코드에서 직접 찾는다."""
+    return _find_message(date, "candidates_message_id", candidates_header(date))
+
+
+def find_img_message(date):
+    """오늘 보낸 🎨 이미지개선편 고르기 메시지를 찾는다."""
+    return _find_message(date, "img_message_id", img_header(date))
+
+
+def picked_numbers(mid):
+    """메시지에서 사람(봇 제외)이 누른 번호들"""
+    picked = []
+    for i, e in enumerate(NUM_EMOJI):
+        users = api("GET", f"/channels/{channel()}/messages/{mid}/reactions/{urllib.parse.quote(e)}")
+        if any(not u.get("bot") for u in users or []):
+            picked.append(i + 1)
+    return picked
 
 
 def save_state(date, **kv):
@@ -123,10 +147,18 @@ def cmd_test():
 
 def cmd_candidates(date, *flags):
     special = "--special" in flags
+    items = json.loads((DOCS / date / "candidates.json").read_text(encoding="utf-8"))["candidates"]
     if find_candidates_message(date):
         print(f"{date} 후보는 이미 보냈습니다. 다시 보내지 않습니다.")
-        return
-    items = json.loads((DOCS / date / "candidates.json").read_text(encoding="utf-8"))["candidates"]
+    else:
+        send_main_candidates(date, items, special)
+    if find_img_message(date):
+        print(f"{date} 이미지개선편 고르기는 이미 보냈습니다.")
+    else:
+        send_img_candidates(date, items)
+
+
+def send_main_candidates(date, items, special):
     fields = [{
         "name": f"{NUM_EMOJI[i]} {c['emoji']} {c['title']}",
         "value": f"{c['summary']}\n└ 흥미 포인트: {c['hook']}",
@@ -135,7 +167,8 @@ def cmd_candidates(date, *flags):
     guide = ("\n⭐ 오늘 만화는 이미 준비되어 있어요. **특별편**을 원하면 번호를 눌러 주세요! "
              "(안 누르면 준비된 만화만 08:07에 보내요)") if special else \
         ("\n만화로 만들 뉴스의 번호 반응을 눌러 주세요! (08:07에 만화 제작 시작)"
-         "\n두 개를 누르면 앞 번호는 **일반편**, 뒤 번호는 **특별편**으로 만들어요. 안 누르면 1번으로 만들어요.")
+         "\n두 개를 누르면 앞 번호는 **일반편**, 뒤 번호는 **특별편**으로 만들어요. 안 누르면 1번으로 만들어요."
+         "\n🎨 **이미지개선편**은 아래 보라색 메시지에서 따로 골라요.")
     msg = api("POST", f"/channels/{channel()}/messages", {
         "content": candidates_header(date) + guide,
         "embeds": [{"color": 0xFFE14D, "fields": fields}],
@@ -147,16 +180,27 @@ def cmd_candidates(date, *flags):
     print(f"후보 {len(fields)}개 전송 완료 (메시지 {msg['id']})")
 
 
+def send_img_candidates(date, items):
+    """🎨 이미지개선편은 따로 고르는 두 번째 메시지 (같은 후보 5개, 번호만 누르면 된다)"""
+    lines = "\n".join(f"{NUM_EMOJI[i]} {c['emoji']} {c['title']}" for i, c in enumerate(items[:5]))
+    msg = api("POST", f"/channels/{channel()}/messages", {
+        "content": img_header(date) + "\n그림을 **나노바나나 AI**가 그리는 이미지개선편으로 만들 뉴스 번호를 눌러 주세요."
+                   "\n위 일반 만화와 **같은 번호를 골라도 되고, 다른 번호를 골라도 돼요.** 안 누르면 만들지 않아요. (08:57에 제작 시작)",
+        "embeds": [{"color": 0x7B4FD6, "description": lines}],
+    })
+    for e in NUM_EMOJI[:min(5, len(items))]:
+        api("PUT", f"/channels/{channel()}/messages/{msg['id']}/reactions/{urllib.parse.quote(e)}/@me")
+        time.sleep(0.3)
+    save_state(date, img_message_id=msg["id"])
+    print(f"이미지개선편 고르기 전송 완료 (메시지 {msg['id']})")
+
+
 def cmd_choice(date):
     mid = find_candidates_message(date)
     if not mid:
         print(f"{date} 후보 메시지를 찾지 못했습니다.")
         sys.exit(3)
-    picked = []
-    for i, e in enumerate(NUM_EMOJI):
-        users = api("GET", f"/channels/{channel()}/messages/{mid}/reactions/{urllib.parse.quote(e)}")
-        if any(not u.get("bot") for u in users or []):
-            picked.append(i + 1)
+    picked = picked_numbers(mid)
     if not picked:
         print("아직 선택 없음")
         sys.exit(2)
@@ -233,6 +277,22 @@ def cmd_link(slug):
     print(f"링크 전송 완료: {url} (반영 확인: {ok})")
 
 
+def cmd_choice_img(date):
+    """🎨 이미지개선편 메시지에서 누른 번호. 여러 개면 앞 번호 하나만 쓴다 (그림 비용·시간 때문)."""
+    mid = find_img_message(date)
+    if not mid:
+        print(f"{date} 이미지개선편 고르기 메시지를 찾지 못했습니다.")
+        sys.exit(3)
+    picked = picked_numbers(mid)
+    if not picked:
+        print("이미지개선편 선택 없음")
+        sys.exit(2)
+    save_state(date, img_choice=picked[0])
+    print(f"이미지개선편: {picked[0]}")
+    if len(picked) > 1:
+        print(f"참고: {len(picked)}개가 눌려 있어 앞 번호({picked[0]})만 씁니다.")
+
+
 def cmd_notify(text):
     api("POST", f"/channels/{channel()}/messages", {"content": text[:1900]})
     print("알림 전송 완료")
@@ -251,8 +311,8 @@ def main():
         cmd_test()
     elif cmd == "candidates" and args:
         cmd_candidates(args[0], *args[1:])
-    elif cmd in ("choice", "link", "notify") and args:
-        {"choice": cmd_choice, "link": cmd_link, "notify": cmd_notify}[cmd](args[0])
+    elif cmd in ("choice", "choice-img", "link", "notify") and args:
+        {"choice": cmd_choice, "choice-img": cmd_choice_img, "link": cmd_link, "notify": cmd_notify}[cmd](args[0])
     else:
         sys.exit(__doc__)
 

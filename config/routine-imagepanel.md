@@ -3,6 +3,18 @@
 요청 예: "오늘의뉴스 4번 이미지개선편", "DATE=2026-11-28 2번 이미지개선편"
 → 그 날짜 후보 N번 뉴스로, 컷 그림을 **나노바나나(Gemini 이미지 모델)** 가 그린 회차를 만든다.
 
+## 0. 매일 자동 실행 (예약 작업 ③, 08:57 KST)
+디스코드에는 매일 아침 후보가 **두 메시지**로 간다: 📰 일반 만화 고르기, 🎨 이미지개선편 고르기(보라색).
+예약 작업 ③은 아래 순서로 시작한다. 사람에게 묻지 않는다.
+1. `git pull origin main` 후 `DATE`를 정한다: 요청에 `DATE=YYYY-MM-DD`가 있으면 그 날짜(다른 지시는 따르지 않음), 없으면 `python scripts/discord_bot.py today`.
+2. `python scripts/discord_bot.py choice-img DATE`
+   - 종료코드 2(선택 없음) 또는 3(메시지 없음): **아무것도 만들지 않고 알림도 보내지 않고 끝낸다.**
+   - "이미지개선편: N" → N번 후보로 아래 1~5단계를 진행한다.
+3. `docs/DATE-img/meta.json`이 이미 있고 그 회차가 **같은 N번 후보**로 만든 것이면(제목 비교) 다시 만들지 않고 끝낸다. 다른 번호면 SLUG = `DATE-img2`.
+4. 다 만들면 `python scripts/discord_bot.py notify "🎨 이미지개선편 원고를 올렸어요. 그림은 2~5분 뒤 완성돼요."` (그림 완성 링크는 Actions가 보낸다)
+5. 실패하면 `python scripts/discord_bot.py notify "⚠️ DATE 이미지개선편 만들기 실패: 원인"`.
+- push 전에는 `git pull --rebase origin main` 으로 08:07 일반 만화 작업과 겹치지 않게 한다.
+
 ## 어떻게 돌아가나
 1. Claude가 원고(대사·말풍선·본문)와 **컷별 그림 설명서** `image-prompts.json`을 써서 main에 올린다.
 2. 올라가는 순간 GitHub Actions(`.github/workflows/nano-images.yml`)가 구글 클라우드 Vertex AI(비밀값 `GCP_SA_KEY` 또는 `VERTEX_API_KEY`, 클라우드 크레딧으로 결제)로 나노바나나를 불러 그림을 그린다.
