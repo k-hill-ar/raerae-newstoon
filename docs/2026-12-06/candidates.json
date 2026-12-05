@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-06",
+  "candidates": [
+    {"emoji": "🥬", "group": "경제·생활", "title": "배추값 27% 뚝! 신선식품 5년 만에 최대 하락", "summary": "11월 소비자물가는 1년 전보다 2.7% 올랐지만, 신선식품은 7.4% 내려 2021년 10월 이후 5년 1개월 만에 가장 크게 떨어졌어요. 작황이 좋아 채소와 과일이 많이 나왔기 때문이에요.", "hook": "배추 -27.4%, 토마토 -28.0%! 왜 많이 나오면 값이 떨어질까? 물가와 수요·공급을 쉽게 배워요.", "sources": ["https://www.newspim.com/news/view/20261202000053", "https://m.sedaily.com/article/20121548", "https://www.hankyung.com/article/202612023648i", "https://www.news1.kr/economy/trend/6372812"]},
+    {"emoji": "🛰️", "group": "우주·천문", "title": "중국 톈원2호, 작은 소행성 시료 채취 성공", "summary": "중국 탐사선 톈원2호가 12월 5일 지구 근처 소행성 2016HO3(카모오알레와)에서 처음으로 시료를 채취했어요. 지름 약 18m로 시료 채취를 시도한 천체 중 가장 작고, 자전을 맞춰 내려앉았어요.", "hook": "30m 위에서 소행성의 회전 속도에 맞춰 내려앉았다! 달에서 떨어져 나온 걸로 추정되는 '준위성'이에요.", "sources": ["https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/", "https://korean.cri.cn/2026/12/05/ARTI1796467142577526"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "KBO 윈터미팅 끝! 신규 구단 울산 웨일즈도 참석", "summary": "12월 3~4일 경기도 광주 곤지암 리조트에서 2026 KBO 윈터미팅이 열렸어요. 신규 구단 울산 웨일즈를 포함해 전 구단 약 250명이 2027시즌 준비를 논의했고, 앞으로 매년 열기로 했어요.", "hook": "야구 팀이 하나 더 생긴다! 겨울에도 야구 사람들은 내년 시즌을 준비해요. AI와 데이터로 선수를 키우는 이야기도!", "sources": ["https://www.newspim.com/news/view/20261204001015", "https://www.newsis.com/view/NISX20261204_0003896211"]},
+    {"emoji": "🌧️", "group": "날씨·계절", "title": "눈 오는 날 '대설'인데 겨울비가 쏟아진다", "summary": "12월 첫 주말 전국에 강한 겨울비가 내려 많은 곳은 120mm 이상 예상이에요. 절기상 대설인 7일에도 비가 이어지고, 비는 10일쯤까지 오락가락한 뒤 9일 오후부터 강원 산지는 눈으로 바뀔 수 있어요.", "hook": "한겨울인데 여름 장마처럼 비가?! 울릉도는 한 시간에 100mm! 엘니뇨와 겨울 날씨 이야기.", "sources": ["https://www.news1.kr/society/weather-disaster/6377124", "https://www.fnnews.com/news/202612050904094842"]},
+    {"emoji": "📜", "group": "문화·세계", "title": "한지, 유네스코 인류무형문화유산이 되다", "summary": "12월 2일 한지 제작 기술과 문화가 유네스코 인류무형문화유산 대표목록에 올랐어요. 우리나라의 24번째 등재예요. 닥나무 껍질로 만드는 전통 종이로 천 년 넘게 쓰여 왔어요.", "hook": "종이가 천 년을 간다고? 우리 옛 종이의 비밀! 라이언 도감에 딱 맞는 '전통 종이' 이야기.", "sources": ["https://news.sbs.co.kr/news/endPage.do?news_id=N1008875843", "https://m.news.nate.com/view/20261202n17270"]}
+  ]
+}
