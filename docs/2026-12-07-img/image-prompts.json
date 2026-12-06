@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-07-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["ryan", "aiden"],
+     "prompt": "Wide shot of the front plaza of a big modern science museum building with a glass entrance on a crisp sunny December morning, bare trees and a light winter sky. A large blank banner with only a simple dinosaur skeleton silhouette hangs on the building (no letters, no logos, no game characters). Ryan on the left points excitedly at the banner with an open-mouth amazed face; Aiden on the right holds a tablet and smiles while explaining. Both wear winter jackets over their uniforms and keep their caps on. Upper third is plain pale winter sky."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders, holding a small grey ammonite fossil stone (a spiral shell pressed into rock) in his palm and staring at it with a puzzled face, head tilted, one eyebrow raised. Background is a softly blurred museum hall. Upper third is a plain soft beige wall."},
+    {"id": "p3", "stock": "pika-intro-a"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Underwater scene of an ancient shallow sea floor long ago, soft blue-green water with gentle light rays from above. In the center, an empty ammonite spiral shell has sunk onto the muddy bottom and is being quickly covered by a falling cloud of fine grey mud and sand. A few small fish swim far away. Pika floats in the lower left explaining with one paw raised; Ryan in the lower right wears a small diving mask and looks surprised, hands on cheeks. No text. Upper third is plain blue-green water."},
+    {"id": "p5", "size": "normal", "chars": ["pika", "aiden"],
+     "prompt": "Clear cut-away cross-section view of the ground, like a school science diagram but cute. Many flat horizontal rock layers in different colors (sandy yellow, brown, grey, reddish) stacked from the bottom to the surface. In the DEEPEST bottom layer lies a stone ammonite fossil; in a middle layer, a small fish skeleton fossil. On the thin top surface, green grass. Pika floats in the lower left in front of the layers explaining; Aiden in the lower right holds his chin, nodding thoughtfully. No text, no arrows, no numbers. Upper third is plain light sky above the grass."},
+    {"id": "p6", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Baseball infield on a sunny day, view of the brown dirt area near second base. Ryan has just finished a head-first slide, lying on the dirt near the base with a dusty grin, and behind him in the soft dirt there is a clear line of his sneaker footprints and a long slide mark. Aiden stands in the lower left, crouching slightly and pointing down at the footprints in the dirt with a knowing smile. Small dust clouds. No text, no logos, no numbers. Upper third is the plain green outfield grass and blue sky."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A wide flat grey rock shore by a calm blue sea in southern Korea. On the flat rock surface, many large three-toed dinosaur footprints and some big round footprints form long walking trails going across the rock. Pika floats in the lower left explaining happily; Ryan in the lower right crouches next to a giant three-toed footprint and puts his small hand beside it to compare size, eyes sparkling. No people other than them, no text. Upper third is plain blue sky over the sea."},
+    {"id": "p8", "size": "normal", "chars": ["aiden"],
+     "prompt": "Old-times scene with a soft sepia, old-picture color tone: a grey cliff and pebbly beach in England about two hundred years ago. Far away in the middle, seen from BEHIND only, a small girl in a long old-fashioned dress and bonnet and a boy kneel beside a huge long fossil skeleton of a sea reptile with a long snout and big round eye socket, half sticking out of the rock. Their faces are not visible. A small hammer and basket lie nearby. Aiden stands in the lower right foreground in normal colors, looking amazed with wide eyes and a hand on his cap. No text. Upper third is plain cloudy sky."},
+    {"id": "p9", "stock": "ending-a"}
+  ]
+}
