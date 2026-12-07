@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-08-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["ryan", "aiden"],
+     "prompt": "Wide shot of a cozy living room on a December morning, soft window light. Ryan on the left sits on the sofa holding a tablet and points at its screen with an open-mouth amazed face; the tablet screen shows only a colorful glowing pink-and-orange space cloud with stars (no text). Aiden on the right leans in beside him smiling and explaining. Both keep their caps on. Upper third is a plain light wall."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders, holding up a small toy camera and squinting at it with a puzzled face, head tilted, one eyebrow raised, a small question-mark feeling. Background is a softly blurred living room. Upper third is a plain pale blue wall."},
+    {"id": "p3", "stock": "pika-intro-b"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Deep space scene, black-blue sky full of small stars. In the center floats a space telescope: a silver-white cylindrical tube with an open round end, a gold-colored base, and flat blue solar panels on the side. Far in the lower background, a small blue Earth and an even smaller grey Moon are both visible, both far away from the telescope. Pika floats in the lower left in a tiny bubble helmet explaining with one paw raised; Ryan in the lower right wears a small space helmet over his cap and looks shocked, hands on cheeks. No text. Upper third is plain starry black space."},
+    {"id": "p5", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A glowing colorful nebula like the Orion Nebula fills the center: soft clouds of pink, orange and teal gas with dark dusty streaks and a cluster of bright white young stars in its heart, on a black starry background. Pika floats in the lower left pointing happily at the nebula; Ryan in the lower right looks stunned with wide eyes and mouth open, sweat drop. No text. Upper third is plain dark starry space."},
+    {"id": "p6", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Inside a sunny baseball stadium seen from high in the stands, the whole green field and brown infield spread out below with tiny players in position. Aiden in the lower left holds an empty paper towel tube up to one eye like a telescope, peeking through it with a playful knowing smile. Ryan in the lower right spreads both arms wide toward the whole field with sparkling, excited eyes. No text, no logos, no numbers, no scoreboard text. Upper third is plain blue sky over the stadium."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Inside a dark round planetarium dome. On the dome above the middle, a huge projected image of deep space filled with hundreds of tiny galaxies of different shapes and colors: small spirals, yellow ovals, red smudges, on black. Pika floats in the lower left explaining; Ryan in the lower right looks up at the galaxies with sparkling eyes and an open mouth. No text. Upper third is dark plain dome with faint stars."},
+    {"id": "p8", "size": "normal", "chars": ["aiden"],
+     "prompt": "Old-times scene with a soft sepia, old-picture color tone: an office of around 1960 with a big wooden desk, a chalkboard with only a simple drawing of a telescope tube (no letters), rolled blueprints and a small model rocket. In the middle distance, a woman in a 1960s dress with short wavy hair is seen from BEHIND only, sitting at the desk looking at a telescope drawing; her face is not visible. Aiden stands in the lower right foreground in normal colors, chin on hand, looking thoughtful and impressed. No text. Upper third is a plain beige wall."},
+    {"id": "p9", "stock": "ending-b"}
+  ]
+}
