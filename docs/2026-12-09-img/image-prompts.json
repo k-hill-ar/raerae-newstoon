@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-09-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["ryan", "aiden"],
+     "prompt": "Wide shot of a cozy living room in the evening, warm lamp light. Ryan on the left sits on the sofa holding up a white baseball with red stitches and a scribbled black squiggle on it, looking at it with a suspicious, squinting face. Aiden on the right sits beside him with a tablet, smiling knowingly. Both keep their caps on. No readable text anywhere. Upper third is a plain light wall."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders, holding a small magnifying glass up to a white baseball and peering at it with one big eye, puzzled frown, head tilted. Background is a softly blurred living room. Upper third is a plain pale yellow wall."},
+    {"id": "p3", "stock": "pika-intro-c"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A bright clean science lab with white tables. In the center on a table lies a small square silver tag, plain shiny metallic grey with no pattern and no text, like a little sticker. Pika floats in the lower left pointing at the tag and explaining; Ryan in the lower right leans forward staring at the plain silver tag with a confused face, a sweat drop. Upper third is a plain white lab wall."},
+    {"id": "p5", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Close view in a science lab. In the center, a small square tag sits on a gentle warming plate; above it a handheld thermal camera's screen shows the same square tag as a thermal image: a random speckled pattern of many small dots in red, orange, yellow, green and blue, like a unique fingerprint made of colored spots. No text on the screen. Pika in the lower left explains with one paw raised; Ryan in the lower right looks amazed with sparkling eyes and open mouth. Upper third is a plain white wall."},
+    {"id": "p6", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Sunny baseball stadium, view from beside home plate dugout at field level. In the middle distance, a catcher in full gear with a mask covering his face squats behind home plate, seen from the side, flashing finger signs low between his knees with one hand. Far away on the green field near second base, a small runner leans and squints toward the catcher trying to peek. In the foreground lower left, Aiden in his blue cap whispers with a hand beside his mouth and a sly grin; in the lower right, Ryan covers his mouth with both hands, eyes wide with an 'aha!' look. No text, no logos, no numbers, no scoreboard text. Upper third is plain blue sky over the stadium."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A friendly round white toy-like robot sits at a desk in the center, scratching its head, dizzy with swirling eyes, surrounded by many floating square cards that each show a different random colorful dot pattern; some cards are real and some are decoys so they all look slightly different. Pika in the lower left giggles and points at the confused robot; Ryan in the lower right cheers with a fist pump and a big grin. No text. Upper third is a plain light blue wall."},
+    {"id": "p8", "size": "normal", "chars": ["aiden", "ryan"],
+     "prompt": "Beside a bright window with sunlight streaming in. Aiden on the left holds a plain sheet of cream paper up against the window light; through the backlit paper a faint pale outline of a simple flower shape shows inside the paper, like a watermark, with no letters. Ryan on the right looks at the hidden shape with surprised round eyes and an open mouth. Upper third is the plain bright window frame and wall."},
+    {"id": "p9", "stock": "ending-c"}
+  ]
+}
