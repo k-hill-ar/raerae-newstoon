@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-09",
+  "candidates": [
+    {"emoji": "📜", "group": "문화·세계", "title": "천년 종이 한지, 유네스코 유산 됐다!", "summary": "12월 2일 중국 샤먼에서 열린 유네스코 위원회에서 '한지 제작의 전통 지식과 기술'이 인류무형유산에 올랐어요. 우리나라의 24번째 인류무형유산이에요.", "hook": "닥나무로 만든 종이가 천 년을 간다고? 한지의 비밀과 태권도 이야기까지!", "sources": ["https://www.news1.kr/life-culture/cultural-policy/6373438", "https://www.khan.co.kr/article/202612021237001/"]},
+    {"emoji": "🌠", "group": "우주·천문", "title": "13~14일 밤, 쌍둥이자리 별똥별 쏟아진다", "summary": "쌍둥이자리 유성우가 12월 13일 밤부터 14일 새벽에 가장 활발해요. 초승달이 일찍 져서 어두운 하늘에서 보기 좋고, 소행성 파에톤 부스러기 때문에 생겨요.", "hook": "혜성이 아니라 소행성이 만드는 별똥별! 온 가족 별똥별 소원 빌기", "sources": ["https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/", "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "LG 홍창기·박동원, FA 시장에서 어디로?", "summary": "KBO FA 22명 중 16명이 아직 계약 전이에요. LG의 홍창기와 박동원도 FA 시장에 나왔고, LG는 '몸값 경쟁은 안 한다'는 입장이에요.", "hook": "우리 LG 선수들이 남을까? FA 제도를 야구로 이해하기", "sources": ["https://www.news1.kr/sports/baseball/6377533", "https://www.osen.co.kr/article/G1112916750"]},
+    {"emoji": "🐟", "group": "동물·식물", "title": "130살 물고기! 타이태닉보다 나이 많아", "summary": "미국 몬태나 미주리강의 블루서커 물고기가 약 130년을 산다는 연구가 나왔어요. 귓속 뼈(이석)의 나이테로 알아냈고, 어린 물고기가 거의 없어 걱정이래요.", "hook": "물고기 귓속 뼈에 나이테가? 댐과 어린 물고기의 관계는?", "sources": ["https://www.sciencedaily.com/releases/2026/12/261201200715.htm", "https://www.eurekalert.org/news-releases/1152855"]},
+    {"emoji": "🔍", "group": "과학·기술", "title": "열을 가하면 나타나는 '숨은 지문' 개발", "summary": "KAIST 연구팀이 액체금속으로 열을 가할 때만 드러나는 고유한 무늬를 만들어 위조품과 AI 복제를 막는 기술을 12월 4일 발표했어요.", "hook": "스파이 영화 같은 비밀 무늬! 진짜와 가짜를 가리는 과학", "sources": ["https://www.news1.kr/local/daejeon-chungnam/6376161", "https://www.sciencetimes.co.kr/nscvrg/list/menu/251"]}
+  ]
+}
