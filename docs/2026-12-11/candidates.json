@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-11",
+  "candidates": [
+    {"emoji": "🥶", "group": "날씨·계절", "title": "엿새 겨울비 끝! 주말엔 영하 추위", "summary": "12월 들어 장마처럼 이어진 비가 11일 아침 그치고, 12일 아침에는 서울 영하 1도 등 중부·남부 내륙이 영하권으로 떨어집니다. 13일 오후에는 다시 비나 눈이 예보됐습니다.", "hook": "비가 왜 그렇게 오래 왔을까? 북고남저 기압계와 동풍 이야기, 청주·추풍령은 12월 하루 강수량 관측 이래 최고!", "sources": ["https://www.khan.co.kr/article/202612102059025/", "https://www.etoday.co.kr/news/view/2659339"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "홍창기, 10년 LG 떠나 KIA로! 4년 100억", "summary": "LG에서 10년을 뛴 출루왕 홍창기가 KIA와 4년 총액 100억 원(계약금 40억·연봉 40억·인센티브 20억)에 FA 계약했습니다. LG는 이제 박동원의 선택을 기다립니다.", "hook": "LG 팬 형제의 아쉬움! 통산 출루율 0.421 '출루 머신'은 어떤 선수였을까?", "sources": ["https://newspim.com/news/view/20261210000670", "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024653", "https://sports.khan.co.kr/article/202612101106003/"]},
+    {"emoji": "🚀", "group": "우주·천문", "title": "25년 화성 지킨 오디세이, 임무 끝!", "summary": "2001년 발사된 NASA 화성 궤도선 마스 오디세이가 연료 부족과 장치 고장으로 12월 7일 종료 명령을 받고 임무를 마쳤습니다. 화성 지표 아래 얼음 발견과 로버 통신 중계에 큰 역할을 했습니다.", "hook": "원래 3년짜리 임무가 25년! 화성 얼음 지도를 만든 최장수 탐사선의 마지막 이야기", "sources": ["https://www.livescience.com/space/mars/nasa-shuts-down-mars-odyssey-orbiter-after-historic-25-year-mission", "https://www.sciencetimes.com/articles/63031/20261210/nasa-shuts-down-mars-odyssey-orbiter-mission-after-25-years-exploring-red-planet.htm"]},
+    {"emoji": "🐆", "group": "동물·식물", "title": "청주동물원에 아무르표범이 온다!", "summary": "청주동물원이 유럽 동물원 보전 프로그램(EEP)을 통해 영국에서 수컷 아무르표범 1마리를 무상으로 들여옵니다. 내년 초 도착해 2027년 하반기 공개, 2028년께 번식을 추진합니다.", "hook": "야생에 100여 마리뿐인 표범! 동물원이 하는 '종 보전'이란?", "sources": ["https://www.khan.co.kr/article/202612061146011/", "https://m.news.nate.com/view/20261206n05954"]},
+    {"emoji": "💵", "group": "경제·생활", "title": "국민소득 4만 달러, 12년 만에 넘는다", "summary": "정부는 올해 1인당 국민소득(GNI)이 4만 달러대에 들어설 것이 확실하다고 밝혔습니다. 2014년 3만 798달러를 기록한 뒤 12년 만이며, 환율이 크게 영향을 줍니다.", "hook": "나라의 '평균 용돈'이 4만 달러? 환율이 오르내리면 왜 달라질까?", "sources": ["https://biz.sbs.co.kr/article/20000342331", "https://m.sedaily.com/article/20017323"]}
+  ]
+}
