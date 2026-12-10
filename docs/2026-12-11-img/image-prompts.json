@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-11-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a cozy living room in the morning, warm window light. Aiden on the left sits on the sofa holding a tablet and turning toward Ryan with an excited, proud face. Ryan on the right sits beside him leaning in with a curious, puzzled face, one finger on his chin. A small piggy bank sits on the low table in front of them. Both keep their caps on. No readable text anywhere, the tablet screen shows only a simple upward line chart with no letters or numbers. Upper third is a plain light wall."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders, hugging a pink piggy bank with both arms, eyes sparkling with a huge dreamy grin, imagining he is rich; a few plain gold coins (no symbols, no numbers) float around his head. Background is a soft pastel yellow. Upper third is a plain pale yellow background."},
+    {"id": "p3", "stock": "pika-intro-b"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A bright simple scene on a big wooden table: a large round golden pie is cut into many equal slices, and in front of it stands a long row of small, simple, faceless wooden toy figures, each figure getting one equal slice. Pika floats in the lower left pointing at the pie and explaining with a cheerful face; Ryan in the lower right looks at the slices with a thoughtful, nodding face, hand on chin. No text, no numbers. Upper third is a plain cream-colored wall."},
+    {"id": "p5", "size": "normal", "chars": ["ryan"],
+     "prompt": "Old-times scene with a soft sepia, old-photograph color tone: a poor, quiet Korean village street in the 1950s with small low houses with thatched and tiled roofs, dirt road, a few people seen far away from behind carrying bundles, their faces tiny and not detailed, nothing scary, no soldiers, no damage. Ryan stands in the lower right foreground in normal bright colors, looking back at the viewer with wide shocked eyes and an open mouth. No text, no signs. Upper third is a plain pale sepia sky."},
+    {"id": "p6", "size": "normal", "chars": ["pika", "aiden"],
+     "prompt": "A bright imaginary scene of three giant stone stair steps rising from left to right, each step clearly taller than the one before, under a blue sky. On the top step on the right shines a large glowing green computer chip (a square semiconductor chip with small metal legs, no letters). Aiden climbs onto the middle step reaching toward the top step with a determined smile; Pika floats near the lower left cheering with sparkles. The steps go UP from left to right. No text, no numbers. Upper third is plain blue sky."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "A friendly bank counter scene. In the center on the counter stands a large old-fashioned balance scale: on the LEFT pan is a tall stack of plain pale-blue paper bills, on the RIGHT pan is a much smaller stack of plain green paper bills, and the scale beam is perfectly level and balanced; the bills have no letters, no numbers and no faces. Pika in the lower left points at the scale explaining; Ryan in the lower right tilts his head with a curious face and a question-mark-like gesture of his hand. No text, no signs, no logos. Upper third is a plain light-blue wall."},
+    {"id": "p8", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Sunny youth baseball field seen from the dugout. In the background, a teammate (a generic kid in a plain grey uniform, seen from behind, face not visible) has just hit a huge home run, the ball flying high into the sky with a sparkle trail. In the foreground dugout, Aiden on the left sits calmly and explains with one finger raised and a gentle smile; Ryan on the right looks at him with a surprised 'aha!' face. No text, no logos, no numbers, no scoreboard. Upper third is plain blue sky."},
+    {"id": "p9", "stock": "ending-b"}
+  ]
+}
