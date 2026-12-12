@@ -62,12 +62,20 @@ CHAR_DESC = {
     "pika": "PIKA: small round yellow electric creature mascot with a lightning-bolt antenna on top, round ears with pink insides, pink cheeks, cream belly, tiny feet. Original character, NOT Pikachu. (see reference image 'pika')",
 }
 
+# image-generation 원칙: 캐릭터 고정 → 장면 → 구도 → 금지 사항은 맨 끝에 모아서.
+CONSISTENCY = (
+    "Character consistency: draw each character exactly as in the reference images, "
+    "with the same face shape, hair, cap color and cap number, jersey and body proportions."
+)
+LAYOUT = (
+    "Composition: one clear focal point, characters large and readable at phone size, sharp clean line art. "
+    "The upper third of the image is a simple, calm area (sky, wall or plain background) reserved for speech bubbles. "
+    "Child-friendly, gentle and cheerful mood."
+)
 RULES = (
-    "Rules: Absolutely NO text, letters, numbers (except the 4 and 6 on the caps), speech bubbles, captions or logos in the image. "
-    "Keep the upper third of the image simple (sky, wall or plain background) because speech bubbles will be placed there. "
-    "Do not depict any real, identifiable person; if a real person is mentioned, show only a generic figure from behind or far away, or leave them out. "
-    "No brand logos, no team logos. Child-friendly, no scary or violent content. "
-    "Keep each character exactly as in the reference images: same cap colors and numbers, same proportions, same faces."
+    "Hard constraints: no text, letters, numbers (except the 4 and 6 on the caps), speech bubbles, captions, "
+    "watermarks, brand logos or team logos. No real, identifiable person; if a real person is mentioned, show only "
+    "a generic figure from behind or far away, or leave them out. Nothing scary or violent."
 )
 
 
@@ -296,7 +304,9 @@ def build_prompt(spec, panel):
         "Create one panel of a Korean children's morning news webtoon.",
         "Art style: " + spec.get("style", "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes"),
         "Characters in this panel: " + ("; ".join(CHAR_DESC[c] for c in chars) if chars else "none (scene only)"),
+        *([CONSISTENCY] if chars else []),
         "Scene: " + panel["prompt"],
+        LAYOUT,
         RULES,
     ]
     refs = [REF / f"{c}.jpg" for c in chars if (REF / f"{c}.jpg").exists()]

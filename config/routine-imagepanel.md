@@ -67,6 +67,16 @@
 - `chars`에 넣은 캐릭터만 참고 그림(`docs/assets/ref/*.png`)과 설명이 함께 간다. 캐릭터 생김새는 스크립트가 알아서 붙이니, `prompt`에는 **장면만** 쓴다.
 - `prompt`는 **영어로, 구체적으로**: 장소, 누가 어디에(왼쪽/오른쪽), 자세, 표정, 소품, 빛·날씨, 카메라 거리(close-up / wide shot).
   - 예: `"Wide shot of a bright science exhibition hall. Ryan on the left points excitedly at a white humanoid robot in the center that is waving; Aiden on the right smiles. Upper third is the plain white ceiling."`
+- **프롬프트 쓰는 법 (image-generation 원칙, 올리기 전에 컷마다 점검)**
+  1. **문장으로 쓴다.** 낱말 나열(`egg, bridge, cute, 4k`)은 금지. 감독이 지시하듯 2~5문장.
+  2. **순서**: ① 카메라 거리(`Wide shot` / `Medium shot` / `Close-up`) + 장소·시간 → ② 누가 어디에(left/center/right) 무엇을 하는지, 표정 → ③ 소품 → ④ 빛·분위기(`warm morning sunlight from the left window`) → ⑤ `Upper third is plain …` (말풍선 자리).
+  3. **원하는 것을 긍정형으로**: `no people` 대신 `an empty field`, `not messy` 대신 `a tidy desk`. 장면 문장 안에 `No text` 같은 금지문을 반복하지 않는다 (글자·로고·실존 인물 금지는 스크립트가 맨 끝에 붙인다).
+  4. **한 컷에 주인공은 2~3개까지.** 그 이상이면 컷을 나누거나 뒤 배경으로 돌린다.
+  5. **빛과 분위기 한 줄은 꼭.** 빠지면 그림이 밋밋해진다.
+  6. **서로 부딪는 지시 금지** (`단순한 배경인데 구석구석 자세한` 같은 것).
+  7. 고칠 때: 구도·주제가 틀렸으면 문장을 새로 쓴다(덧붙여 고치지 않는다). 거의 맞으면 바꿀 것 한 가지만 쓰고 나머지는 그대로 둔다.
+  - 이 원칙은 Claude 플러그인 `image-generation` 스킬을 요약한 것이다. 클라우드 예약 작업에는 그 스킬이 없으니 여기 적힌 대로 따른다.
+- **Canva는 이미지개선편에 쓰지 않는다** (2026-12-12 시험): Canva 그림 만들기는 결과를 작은 미리보기와 Canva 파일 번호로만 돌려줘서, 페이지용 큰 그림을 받으려면 디자인 만들기→내보내기→내려받기를 컷마다 더 거쳐야 한다. 캐릭터 참고 그림도 매번 따로 올려야 해서 에이든·라이언·피카 얼굴이 회차마다 달라진다. 지금의 나노바나나(참고 그림 포함, GitHub Actions)가 품질·일관성·자동화 모두 낫다.
 - **그림 사실 검수(5-5)를 프롬프트에서 먼저 지킨다**: 방향·크기·순서가 중요한 컷은 그 사실을 문장으로 분명히 쓴다.
   - 예: `"seen from behind home plate: first base on the right, third base on the left; a left-handed batter stands on the RIGHT side of home plate; the curveball from the left-handed pitcher breaks toward the LEFT (third-base side), away from the batter."`
 - **반복 컷은 stock으로 (토큰 절약)**: 피카 등장 반 컷(3컷)과 도감 엔딩(마지막 컷)은 그리지 않고 돌려 쓴다.
@@ -91,6 +101,7 @@
   - 그림에 글자·로고가 생기지 않았는가? 실제 인물 얼굴이 그려지지 않았는가?
   - 말풍선이 그림 속 얼굴을 가리지 않는가? 가리면 말풍선 위치를 옮긴다.
 - 틀린 컷은 그 컷의 `prompt`를 고쳐 다시 올린다. **프롬프트가 바뀐 컷만** 다시 그려진다. 같은 프롬프트로 다시 그리고 싶으면 문장 끝에 `(v2)`처럼 덧붙인다.
+- 수동 Run workflow는 **slug를 꼭 넣는다.** 2026-12-12에 그림 공통 문장을 바꿔서, slug를 비우고 돌리면 지난 회차 그림까지 다시 그리려 한다(상한에서 멈추지만 크레딧 낭비).
 - 두 번 고쳐도 안 되는 컷은 그 컷만 기존 SVG 그림으로 바꾼다.
 
 ## 토큰 절약 규칙 (자동 적용, config/settings.json)
