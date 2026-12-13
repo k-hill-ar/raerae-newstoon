@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-14-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a family backyard on a clear winter night, with a small white telescope on a tripod standing in the center of the grass. Aiden on the left wears a warm jacket over his uniform and holds a glowing tablet, looking up with an amazed, excited face. Ryan on the right stands next to the telescope with his hands on his hips and a doubtful, squinting face. Soft blue moonlight and the warm glow of the tablet light their faces. Upper third is a plain dark navy night sky with a few tiny stars."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders. He rests his chin on one hand and tilts his head with a puzzled, wondering face, eyebrows raised, eyes looking up toward the sky. Two small glowing stars, one golden and one pale blue, circle each other in a dreamy thought-cloud beside his head. Soft lavender evening light gives a calm, curious mood. Upper third is a plain pale lavender background."},
+    {"id": "p3", "stock": "pika-intro-a"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot of a dreamy outer-space scene. In the center, a large golden star and a smaller pale blue star circle each other along one shared glowing oval orbit path, joined by a soft shimmering ribbon of light between them, like two friends holding hands while spinning. Pika floats in the lower left pointing at the two stars with a cheerful explaining face; Ryan in the lower right spins in place with his arms out and a delighted grin. Gentle purple and deep-blue space glow with soft starlight. Upper third is a plain deep-indigo starry sky."},
+    {"id": "p5", "size": "normal", "chars": ["aiden", "ryan"],
+     "prompt": "Medium shot inside a bright school science room with a big hanging model of the solar system in the center: a yellow sun ball with three small planet balls on rings around it, the closest planet on a short ring and the farthest planet on a long wide ring. Aiden on the left points calmly from the close planet to the far planet with a confident teaching smile. Ryan on the right holds his chin and thinks with a curious face. Warm afternoon sunlight comes through a window on the left. Upper third is a plain pale blue classroom wall."},
+    {"id": "p6", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot of a dramatic outer-space scene. In the center, two stars far apart, one golden and one blue, race around a wide glowing oval orbit, with bright speed streaks trailing behind each star to show they are moving surprisingly fast. Pika floats in the lower left with wide eyes and a surprised open mouth, sparks crackling from its antenna. Ryan in the lower right jumps back with a shocked face and both hands up. Bright cosmic glow and comic energy lines radiate from the center. Upper third is a plain deep-indigo starry sky."},
+    {"id": "p7", "size": "normal", "chars": ["aiden", "pika"],
+     "prompt": "Medium shot of a quiet backyard at night, seen from slightly behind. Aiden on the left sits on a wooden step holding an open science book on his lap, looking up at the starry sky with a calm, thoughtful face. Pika floats in the lower right with a gentle smile, its antenna softly glowing. A small telescope stands between them on the grass. Cool moonlight and a warm porch light give a peaceful, wondering mood. Upper third is a plain dark blue night sky with a few faint stars."},
+    {"id": "p8", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a sunny youth baseball field seen from the open wooden bench along the first-base line. Aiden on the left sits on the bench and points up toward the outfield with an explaining smile. Ryan on the right leans forward, shading his eyes with one hand, with a wide amazed face. Far away in the outfield, a small outfielder seen from behind runs back toward the wall while a white baseball flies high over his head, and soft curved wind swirls drift across the outfield in the same direction as the ball. Bright afternoon sunlight and a breezy, exciting mood. Upper third is plain blue sky."},
+    {"id": "p9", "stock": "ending-a"}
+  ]
+}
