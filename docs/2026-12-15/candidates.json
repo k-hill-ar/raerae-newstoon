@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-15",
+  "candidates": [
+    {"emoji": "🦋", "group": "동물·식물", "title": "나방의 나침반은 지구 자기장!", "summary": "호주 보공나방은 봄마다 최대 1,000km를 날아 알프스 동굴로 간다. 연구진이 이 나방이 별뿐 아니라 지구 자기장의 기울기로도 방향을 잡는다는 것을 실험으로 확인해 네이처에 실었다.", "hook": "쌀알보다 작은 뇌로 부모 없이도 같은 동굴을 찾아가는 나방! 라이언의 몬스터 도감 같은 신비한 능력이에요.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/248?nscvrgSn=262800", "https://news.nate.com/view/20261119n01352"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "LG 떠난 함덕주, 키움에서 새 출발", "summary": "좌완 함덕주가 LG와의 계약을 옵트아웃으로 끝내고 키움과 2년 최대 12억 원에 계약했다. FA 이적이 아니라서 키움은 LG에 보상금·보상선수를 주지 않는다.", "hook": "옵트아웃이 뭘까? FA와 뭐가 다를까? LG 팬 형제가 궁금해할 이적 규칙 이야기예요.", "sources": ["https://www.news1.kr/sports/baseball/6385816", "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025190"]},
+    {"emoji": "🌙", "group": "우주·천문", "title": "달 기지, 달 먼지 레고로 짓는다?", "summary": "미국 아칸소대 연구팀이 모의 달 흙을 레이저로 구워 접착제 없이 끼워 맞추는 벽돌을 만들었다. 아직 강도가 약하고 달의 진공·약한 중력에서는 검증이 남았다.", "hook": "달에서 흙으로 집을 짓는다니! 지구에서 벽돌을 실어 나르지 않아도 되는 아이디어예요.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/252?nscvrgSn=262780", "https://zdnet.co.kr/view/?no=20261120195933"]},
+    {"emoji": "🪸", "group": "환경", "title": "바다의 폭염, 산호초를 위해 미리 예측!", "summary": "IBS 기후물리연구단 등 국제 연구팀이 세계 산호초 12곳의 '바다 폭염'(해양열파)을 수개월~수년 앞서 예측할 수 있음을 슈퍼컴퓨터로 보였다. 12월 7일 네이처 커뮤니케이션스에 실렸다.", "hook": "한국 연구팀이 슈퍼컴퓨터 '알레프'로 해낸 일! 산호초를 지킬 시간을 벌어 줘요.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/248?nscvrgSn=262804", "https://biz.heraldcorp.com/article/10965114"]},
+    {"emoji": "❄️", "group": "날씨·계절", "title": "강원 산간 1m 눈! 서울은 비, 그 뒤엔 영하", "summary": "강원 산간에 사흘째 폭설로 1m 넘게 쌓였다. 16일 오후~17일 오전 전국에 비나 눈이 온 뒤 찬 공기가 들어와 영하권 추위가 올 전망이다.", "hook": "같은 날 한쪽은 눈 1m, 한쪽은 비! 무거운 '습설'이 위험한 이유도 알아봐요.", "sources": ["https://www.ytn.co.kr/_ln/0108_202612150644022796", "https://www.segye.com/newsView/20261211512587"]}
+  ]
+}
