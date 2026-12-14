@@ -1,0 +1,42 @@
+{
+ "p1": {
+  "hash": "68c4a904bd686e3a",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "16:9"
+ },
+ "p2": {
+  "hash": "586b1c6d0c1f3308",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "2:3"
+ },
+ "p3": {
+  "hash": "stock:pika-intro-b",
+  "model": "stock",
+  "stock": "pika-intro-b"
+ },
+ "p4": {
+  "hash": "25973e283adbe358",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "4:3"
+ },
+ "p5": {
+  "hash": "6008d819ea8423ef",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "4:3"
+ },
+ "p6": {
+  "hash": "d42dd39bd9c263e3",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "4:3"
+ },
+ "p8": {
+  "hash": "498613fff6247543",
+  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "ratio": "5:4"
+ },
+ "p9": {
+  "hash": "stock:ending-b",
+  "model": "stock",
+  "stock": "ending-b"
+ }
+}
