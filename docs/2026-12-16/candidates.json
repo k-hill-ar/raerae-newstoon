@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-16",
+  "candidates": [
+    {"emoji": "🎄", "group": "문화·세계", "title": "세계 4개국의 크리스마스 풍습 여행", "summary": "경기 양주 조명박물관이 우크라이나·필리핀·아이슬란드·멕시코의 크리스마스 풍습을 음악과 무용으로 보여 주는 가족 공연 '크리스마스 여행'을 2027년 1월 31일까지 연다.", "hook": "나라마다 크리스마스를 이렇게 다르게 보내다니! 멕시코 피냐타, 우크라이나 거미줄 트리처럼 신기한 풍습을 만나요.", "sources": ["https://m.news.nate.com/view/20261209n17407", "http://www.newsin.co.kr/news/articleView.html?idxno=135505"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "홍창기 보상선수, LG는 누구를 고를까?", "summary": "홍창기가 KIA로 FA 이적하면서 LG는 15일 KIA의 20인 보호선수 명단을 받았다. 18일까지 명단 밖 1명과 보상금 10억 4천만 원을 받거나, 선수 없이 보상금 15억 6천만 원만 받을 수 있다.", "hook": "FA 보상선수 제도가 뭘까? LG 팬 형제가 궁금해할 '선택의 갈림길' 이야기예요.", "sources": ["https://www.spotvnews.co.kr/news/articleView.html?idxno=1024582", "https://www.osen.co.kr/article/G1112923152"]},
+    {"emoji": "🌌", "group": "우주·천문", "title": "제임스웹이 찾은 '외계 달' 후보 3개!", "summary": "제임스웹 망원경이 지구에서 약 1,500광년 떨어진 오리온성운의 목성보다 큰 행성 STORM 58 주위에서 외계 위성으로 보이는 천체 3개의 흔적을 포착했다. 아직 확정은 아닌 후보 단계다.", "hook": "태양계 밖에서 처음으로 '달'이 확인될지도 몰라요! 갓 태어난 100만 살짜리 달이래요.", "sources": ["https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system", "https://www.widedaily.com/news/articleView.html?idxno=306228"]},
+    {"emoji": "🦖", "group": "동물·식물", "title": "앞다리가 짧은 새 친척 공룡 발견!", "summary": "몽골 화석에서 찾은 신종 공룡 '비비다베나트릭스'는 몸무게 약 45.5kg의 어른 공룡이고, 앞다리가 뒷다리의 약 36%밖에 안 된다. 연구팀은 공룡마다 팔다리가 다른 방향으로 진화했다고 설명했다(PNAS 발표).", "hook": "새와 가까운 공룡인데 팔이 짧다고? 티라노사우루스처럼 짧은 팔의 비밀을 알아봐요.", "sources": ["https://www.newstong.co.kr/view3.aspx?seq=14882073", "https://www.pnas.org/doi/full/10.1073/pnas.2614965123"]},
+    {"emoji": "❄️", "group": "날씨·계절", "title": "눈 1m 쌓인 강원 산지에 또 폭설!", "summary": "16일 전국에 비나 눈이 오고 이미 1m 넘게 눈이 쌓인 강원 산지에는 시간당 1~3cm씩 습하고 무거운 눈이 더 내린다. 강수는 17일 오전에 대부분 그치고 18일 아침엔 기온이 더 내려간다.", "hook": "같은 날 어디는 비, 어디는 눈! 눈이 무거워지는 '습설'의 비밀을 알아봐요.", "sources": ["https://www.hankyung.com/article/2026121623617", "https://www.news1.kr/society/weather-disaster/6388038"]}
+  ]
+}
