@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-16-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a cozy family living room on a December evening, with a decorated green Christmas tree glowing with small golden lights in the center. Aiden on the left holds a tablet and points at it with a bright, excited explaining smile. Ryan on the right holds a red ornament ball and tilts his head with a puzzled, curious face. A few wrapped gift boxes sit under the tree. Warm golden lamplight fills the room with a cozy holiday mood. Upper third is a plain cream-colored wall."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders. He rests his chin on one hand and looks up and to the side with a thoughtful, puzzled face, a small red Christmas ornament in his other hand. Soft blurry golden tree lights twinkle in the background. Warm, gentle evening light with a dreamy wondering mood. Upper third is a plain soft cream background."},
+    {"id": "p3", "stock": "pika-intro-c"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot inside a simple wooden cottage room on a winter morning, with a small Christmas tree in the center decorated with delicate silver spider-web ornaments made of shiny wire and beads, each with a tiny cute round spider charm. Pika floats in the lower left pointing at the web ornaments with a cheerful explaining face; Ryan stands in the lower right with wide surprised eyes and both hands raised in amazement. Bright morning sunlight streams in from a window on the right and makes the webs sparkle like silver. Upper third is a plain pale wooden wall."},
+    {"id": "p5", "size": "normal", "chars": ["pika", "aiden"],
+     "prompt": "Wide shot of a warm tropical village street at night in the Philippines, with palm trees and small houses, where large glowing five-pointed star lanterns in red, yellow and blue hang from every window and across the street. Pika floats in the lower left gazing up at the biggest star lantern with a happy explaining face; Aiden stands in the lower right with his face lit by the lantern glow, smiling in wonder. Colorful warm lantern light against a deep blue night for a festive, magical mood. Upper third is a plain deep-blue night sky."},
+    {"id": "p6", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot of a snowy Icelandic village at night with small houses with glowing windows. Behind the rooftops in the center peeks a giant fluffy black cat with big round friendly yellow eyes, more mysterious than scary, like a storybook character. Pika floats in the lower left with a playful storytelling face, one paw raised; Ryan stands in the lower right pulling on a bright new knitted red sweater, with a startled, sweating face. Soft blue snowy moonlight with warm window glow for a cozy, slightly spooky storybook mood. Upper third is a plain dark navy sky with gently falling snow."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot of a sunny Mexican courtyard decorated with colorful paper banners, where a round star-shaped piñata with seven bright cone points hangs from a rope in the center. Ryan in the lower right wears a soft blindfold and swings a long wooden stick toward the piñata with a big excited grin; Pika floats in the lower left cheering with a happy explaining face. Warm golden late-afternoon light and a lively, joyful party mood. Upper third is a plain warm orange sky."},
+    {"id": "p8", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a lively baseball stadium at night seen from the crowded stands, with the bright green field and glowing light towers in the distance. Aiden on the left raises both arms and sings with a cheerful open-mouthed smile; Ryan on the right sways with a long cheering balloon stick in each hand and a big happy grin. Distant fans in the stands behind them wave and sway together as small background figures. Bright stadium floodlights and warm festive energy. Upper third is a plain dark blue night sky above the stadium lights."},
+    {"id": "p9", "stock": "ending-c"}
+  ]
+}
