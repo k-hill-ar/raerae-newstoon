@@ -27,6 +27,18 @@ python scripts/discord_bot.py choice DATE
   - 정규 모드: **1번**으로 만들고, 마지막 링크 알림 전에 아래 알림을 보낸다.
     `python scripts/discord_bot.py notify "선택이 없어서 1번으로 만들었어요."`
   - 특별편 모드: 특별편을 원하지 않은 것이다. 만들지 말고 7단계에서 정규 만화 링크만 보낸다.
+- **이미지개선편과 같은 번호면 일반편은 만들지 않는다** (같은 뉴스가 두 번 올라가지 않게):
+  ```
+  python scripts/discord_bot.py choice-img DATE
+  ```
+  - "이미지개선편: K"가 나오고 K가 위에서 고른 번호와 같으면, 그 번호의 일반편(또는 특별편)은 **만들지 않는다**. 그 뉴스는 08:37 예약 작업 ③이 이미지개선편으로만 만든다.
+    - N(일반편 번호)이 K와 같고 "특별편: M"(M≠K)이 있으면 → M번을 **일반편**(SLUG=`DATE`)으로 만들고 특별편은 만들지 않는다.
+    - N이 K와 같고 다른 번호가 없으면 → 아무 만화도 만들지 않는다. 7단계 링크도 보내지 않고 아래 알림만 보낸다.
+    - M(특별편 번호)만 K와 같으면 → N번 일반편만 만들고 특별편은 만들지 않는다.
+    - 건너뛸 때 알림: `python scripts/discord_bot.py notify "K번은 이미지개선편으로만 만들어요 (08:37 이후 올라가요)."`
+  - 선택 없음(종료코드 2)이나 메시지 없음(종료코드 3)이면 그냥 위 선택대로 만든다.
+  - 정규 모드에서 위 "선택이 없어서 1번" 규칙으로 1번을 쓰게 된 경우에도, 이미지개선편이 1번이면 같은 방법으로 건너뛴다.
+- `docs/SLUG/meta.json`에는 고른 후보 번호를 `"candidate": N`으로 함께 적는다 (이미지개선편 작업이 같은 뉴스인지 확인할 때 쓴다).
 - `docs/SLUG/meta.json`이 이미 있으면 이미 만든 것이니 7단계(링크 전송)로 간다.
 
 ## 3. 취재
@@ -49,7 +61,7 @@ python scripts/discord_bot.py choice DATE
 - 그림 도구: `aiden()`, `ryan()`, `pika()`, `friend('chan'|'jayden'|'julia'|'heart'|'sophia', {...})`, `space()`, `sky()`, `stars()`, `earth()`, `moon()`, `planet()`, `meteor()`, `baseball()`, `voyager()`, `fx()`. 필요한 소품이 없으면 그 회차 `<script>` 안에 간단한 SVG로 직접 그린다.
 - 컷 배치 규칙: SVG 좌표는 가로 400 × 세로 300. 인물 머리는 컷 아래쪽 절반에, 말풍선은 위쪽에 두어 **말풍선이 얼굴을 가리지 않게** 한다. 말풍선 위치는 % 단위.
 - 야구 비유를 최소 1컷, 몬스터 도감 형식의 "뉴스 도감"을 1~2개 넣는다. 도감 번호는 `docs/*/index.html`에 있는 가장 큰 `No.###` 다음 번호부터.
-- `docs/SLUG/meta.json` 작성: `{"date": "DATE", "title": "제목", "category": "🚀 우주", "group": "우주·천문"}` — 특별편이면 `"special": true`도 넣는다. `group`은 `config/rules.md` 2장의 주제 묶음 8개 중 하나.
+- `docs/SLUG/meta.json` 작성: `{"date": "DATE", "title": "제목", "category": "🚀 우주", "group": "우주·천문", "candidate": N}` — 특별편이면 `"special": true`도 넣는다. `group`은 `config/rules.md` 2장의 주제 묶음 8개 중 하나.
 - **목록 갱신**: `python scripts/build_archive.py` 를 실행한다. `meta.json`을 읽어 `group`(주제 묶음)·`kind`를 채우고, `docs/archive.json`(지난 뉴스 모아보기)과 메인 화면 `docs/index.html`의 '최근 7일' 목록을 다시 만든다. **`docs/index.html` 목록은 손으로 고치지 않는다.** (📌 영재원 고정 항목과 표시줄 `<!-- 새 뉴스는 … -->`·`<!-- 목록 끝 -->`도 건드리지 않는다)
   - `group`이 어색하게 정해졌으면 `meta.json`에 `"group"`을 8개 묶음(`config/rules.md` 2장) 중 하나로 직접 적고 스크립트를 다시 돌린다.
 

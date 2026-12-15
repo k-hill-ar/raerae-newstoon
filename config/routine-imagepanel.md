@@ -12,6 +12,12 @@
    - "이미지개선편: N" → N번 후보로 아래 1~5단계를 진행한다.
 3. `docs/DATE-img/meta.json`이 이미 있고 그 회차가 **같은 N번 후보**로 만든 것이면(제목 비교) 다시 만들지 않고 끝낸다. 다른 번호면 SLUG = `DATE-img2`.
 4. 다 만들면 `python scripts/discord_bot.py notify "🎨 이미지개선편 원고를 올렸어요. 그림은 2~5분 뒤 완성돼요."` (그림 완성 링크는 Actions가 보낸다)
+4-1. **같은 뉴스의 일반편이 이미 올라가 있으면 지운다** (이미지개선편만 남긴다). 이미지개선편을 main에 올린 **뒤에** 한다.
+   - 대상: `docs/DATE/`와 `docs/DATE-special/` 중 `meta.json`이 있는 것.
+   - 같은 뉴스로 보는 기준: 그 `meta.json`의 `"candidate"`가 N이거나, `"candidate"`가 없을 때 `"title"`이 이번 이미지개선편 제목과 같을 때.
+   - 지우기: `git rm -r docs/그폴더` → `python scripts/build_archive.py` → 커밋(`"DATE 일반편 정리: 같은 뉴스는 이미지개선편만 남김"`) → `git pull --rebase origin main` → push.
+   - 알림: `python scripts/discord_bot.py notify "📌 같은 뉴스라 일반편(DATE)은 내리고 이미지개선편만 남겼어요."`
+   - 다른 뉴스(번호·제목이 다름)면 지우지 않는다. 일반편 폴더 말고 다른 날짜·다른 폴더는 건드리지 않는다.
 5. 실패하면 `python scripts/discord_bot.py notify "⚠️ DATE 이미지개선편 만들기 실패: 원인"`.
 - push 전에는 `git pull --rebase origin main` 으로 08:07 일반 만화 작업과 겹치지 않게 한다.
 
