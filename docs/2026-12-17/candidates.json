@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-17",
+  "candidates": [
+    {"emoji": "💳", "group": "경제·생활", "title": "12월은 카드를 가장 많이 긋는 달!", "summary": "NH농협카드 분석 결과 12월 카드 소비가 3년 연속 연중 최대였다. 지난해 12월 스키장 이용액은 전달보다 414%, 영화관은 119% 늘었다.", "hook": "왜 12월에 돈을 가장 많이 쓸까? 선물·스키장·영화관 숫자로 알아보는 연말 소비", "sources": ["https://m.news.nate.com/view/20261216n03194", "https://www.newstong.co.kr/view3.aspx?seq=14885061", "https://www.sentv.co.kr/article/view/sentv202612160027"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "잠실야구장에 비닐하우스? LG 투수들의 겨울나기", "summary": "LG가 비 오는 겨울에도 던질 수 있도록 잠실야구장 3루 불펜에 비닐하우스를 설치했다. 스프링캠프 전 어깨 부상을 막으려고 투구 강도를 천천히 올리려는 목적이다.", "hook": "LG 팬 형제가 궁금한 '투수 부상 막는 비밀 훈련장'", "sources": ["https://www.news1.kr/sports/baseball/6389221", "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025455", "https://www.mksports.co.kr/news/sports/12236062"]},
+    {"emoji": "🌌", "group": "우주·천문", "title": "중력파 100건 추가! 태양 100배 블랙홀도", "summary": "LIGO·Virgo·KAGRA 공동연구단이 새 중력파 100건을 공개해 2015년 이후 누적 490건이 됐다. 이 중 7건에서 태양 질량 100배 이상 블랙홀이 확인됐고, 한국 연구자 26명도 참여했다.", "hook": "우주가 '출렁'이는 소리를 듣는다고? 블랙홀 충돌 이야기", "sources": ["https://m.news.nate.com/view/20261216n34671", "https://www.newstong.co.kr/view3.aspx?seq=14887633", "https://www.ifae.es/news/2026/12/16/100-new-gravitational-wave-signals-from-ligo-virgo-and-kagra-challenge-our-understanding-of-the-universe/"]},
+    {"emoji": "🦀", "group": "동물·식물", "title": "모래 속으로 쏙! 제주서 두더지게 국내 첫 발견", "summary": "국립생물자원관이 제주 서귀포 해안에서 국내 미기록종 '두더지게'(가칭)를 처음 확인했다. 집게 없이 납작한 다리로 모래를 파고들고, 알 품은 암컷도 발견됐다.", "hook": "파도가 오면 모래 속으로 쏙! 따뜻해지는 바다에 새 손님", "sources": ["https://m.news.nate.com/view/20261217n02011", "https://www.kyeonggi.com/article/20261217580005", "https://supple.kr/news/cmxqmjfwoai8zd36ilka3ib9s"]},
+    {"emoji": "🐼", "group": "동물·식물", "title": "쌍둥이 판다 루이·후이바오, 중국으로 떠났다", "summary": "에버랜드 쌍둥이 판다가 15일 환송식을 마치고 1258일 만에 중국으로 떠났다. 국제 협약에 따라 만 4세 이전에 이동하며, 부모 판다와 막내 슈바오는 에버랜드에 남는다.", "hook": "푸바오에 이은 두 번째 이별! 판다는 왜 중국으로 돌아갈까?", "sources": ["https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550050.html", "https://seoul.co.kr/news/economy/2026/12/16/20261216032003", "https://m.news.nate.com/view/20261215n12126"]}
+  ]
+}
