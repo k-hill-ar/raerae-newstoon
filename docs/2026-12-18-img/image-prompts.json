@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-18-img",
+  "style": "bright, clean digital webtoon illustration for kids, soft cel shading, bold dark outlines, warm cheerful colors, simple readable shapes",
+  "panels": [
+    {"id": "p1", "size": "wide", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot inside a bright public aquarium, facing a large glass tank where a few tiny round baby squids with big eyes swim among soft blue water and gentle bubbles. Aiden stands on the left side of the tank, pointing at a baby squid with an excited explaining smile; Ryan stands on the right with his hands pressed near the glass, eyes wide and mouth open in surprise. Cool blue light shimmers from the water onto the floor for a calm, wondrous mood. Upper third is a plain deep blue aquarium wall."},
+    {"id": "p2", "size": "half", "chars": ["ryan"],
+     "prompt": "Vertical close-up of Ryan's face and shoulders. He taps the side of his own head with one finger and looks upward with a puzzled, curious face, one eyebrow raised. Soft pastel lavender background with a few small floating bubbles. Gentle warm light from the front gives a thoughtful, playful mood. Upper third is a plain soft lavender background."},
+    {"id": "p3", "stock": "pika-intro-b"},
+    {"id": "p4", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot underwater in a sunny shallow sea with a sandy floor and swaying green seagrass. In the center, three small cute bobtail squids swim in a row, growing from a tiny one on the left to a much bigger one on the right. Pika floats in the lower left in a little diving mask, pointing at the biggest squid with a cheerful explaining face; Ryan in the lower right wears a snorkel mask and stares with wide amazed eyes. Bright sunbeams slant down through the clear turquoise water for a lively, magical mood. Upper third is plain bright turquoise water."},
+    {"id": "p5", "size": "normal", "chars": ["pika", "aiden"],
+     "prompt": "Close-up view of a giant friendly cartoon model of a baby squid's head in the center, shown like a soft museum model, with two big round eyes and a small glowing golden spot right beside each eye. Pika floats in the lower left, pointing a paw at the glowing spot next to the left eye with a proud explaining face; Aiden stands in the lower right, hand on his chin, with a focused, thoughtful face. Warm spotlight from above makes the golden spots sparkle for a mysterious discovery mood. Upper third is a plain warm cream wall."},
+    {"id": "p6", "size": "normal", "chars": ["pika", "ryan"],
+     "prompt": "Medium shot in a tidy, bright science lab with a large microscope on a white desk and a big screen beside it showing many tiny glowing green dots gathered in one cluster. Ryan in the lower right leans toward the screen with a shocked, delighted face and both hands raised; Pika floats in the lower left holding a tiny glowing green dot in its paw like a sticker, with a cheerful explaining face. Soft cool lab light mixed with the green glow of the screen creates an exciting experiment mood. Upper third is a plain light gray lab wall."},
+    {"id": "p7", "size": "normal", "chars": ["pika", "aiden"],
+     "prompt": "Medium shot of a dreamy, simple inside-the-body world with soft pink rounded shapes, where two glowing paths of tiny light dots flow like little rivers from the lower left and lower right toward a soft rounded pink brain shape in the center: one path glows golden yellow and the other glows mint green. Pika floats in the lower left, following the golden path with an excited explaining face; Aiden stands in the lower right with a bright understanding smile, one finger raised. Gentle glowing light along the paths creates a magical, calm mood. Upper third is a plain soft pink background."},
+    {"id": "p8", "size": "big", "chars": ["aiden", "ryan"],
+     "prompt": "Wide shot of a sunny baseball training ground for young players, with a green practice field and batting cages on the left and a big shiny team bus parked on the right with its door open, ready to drive to the main stadium seen small and far in the background. Aiden stands on the left holding a baseball glove and talks with a bright, knowing smile, pointing toward the bus; Ryan stands on the right holding a bat over his shoulder and cheering with a big excited grin. Warm golden afternoon sunlight and a hopeful, energetic mood. Upper third is a plain clear blue sky."},
+    {"id": "p9", "stock": "ending-b"}
+  ]
+}
