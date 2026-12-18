@@ -346,6 +346,8 @@ def run(slug, force=False, dry=False, usage=None):
     for panel in spec["panels"]:
         pid = panel["id"]
         out = img_dir / f"{pid}.jpg"
+        if stopped and not (panel.get("stock") and (STOCK / f"{panel['stock']}.jpg").exists()):
+            continue  # 한도에 걸린 뒤에는 API를 부르지 않고, 저장된 stock 컷 복사만 마저 한다
         try:
             if panel.get("stock"):  # 돌려 쓰는 그림: 복사만 (없으면 딱 한 번 그려 둔다)
                 name = panel["stock"]
@@ -376,7 +378,6 @@ def run(slug, force=False, dry=False, usage=None):
             stopped = str(e)
             failed.append(f"{pid}: {e}")
             print(f"⛔ 멈춤: {e}", flush=True)
-            break
         except Exception as e:  # noqa: BLE001
             failed.append(f"{pid}: {e}")
             print(f"⚠️ {pid} 실패: {e}", flush=True)
