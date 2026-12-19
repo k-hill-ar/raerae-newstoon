@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-20",
+  "candidates": [
+    {"emoji": "🌕", "group": "우주·천문", "title": "크리스마스이브엔 올해 가장 큰 슈퍼문!", "summary": "12월 24일 크리스마스이브에 뜨는 보름달이 올해 가장 크고 밝은 슈퍼문이 될 전망이다. 11월 24일, 12월 24일, 내년 1월 22일까지 석 달 연속 슈퍼문이 뜬다.", "hook": "달이 지구와 가까워지면 왜 커 보일까? 크리스마스이브에 가족과 함께 달 구경을 해 볼 수 있어요.", "sources": ["https://www.news1.kr/local/daegu-gyeongbuk/6391368", "https://www.newsis.com/view/NISX20261125_0003882059"]},
+    {"emoji": "🏀", "group": "야구·스포츠", "title": "워니 역대 최다 10번째 트리플더블!", "summary": "프로농구 SK의 워니가 12월 19일 DB전에서 26점·15리바운드·10어시스트를 기록해 통산 10번째 트리플더블로 화이트와 역대 최다 타이를 이뤘다. SK는 4쿼터 12점 차를 뒤집고 연장 끝에 85-83으로 이겼다.", "hook": "한 경기에서 득점·리바운드·어시스트가 모두 두 자릿수! 야구로 치면 어떤 기록일까?", "sources": ["https://www.news1.kr/sports/basketball/6392464", "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900955"]},
+    {"emoji": "🌋", "group": "과학·기술", "title": "바다 가장 깊은 곳에서 화산 폭발 흔적 발견", "summary": "미국 텍사스대 연구진이 마리아나 해구 수심 약 6,148m에서 폭발적 화산 분출로 생긴 암석을 찾았다. 물속에서 확인된 가장 깊은 폭발 증거로 소개됐다.", "hook": "물속 6km 아래에서도 화산이 '펑' 터질 수 있다니! 탐사 로봇 잠수정이 찾아냈어요.", "sources": ["https://www.sciencetimes.co.kr/nscvrg/view/menu/248?searchCategory=220&nscvrgSn=262816", "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"]},
+    {"emoji": "🥣", "group": "날씨·계절", "title": "곧 동지! 1년 중 밤이 가장 긴 날", "summary": "동지는 1년 중 낮이 가장 짧고 밤이 가장 긴 절기로 12월 22~23일 무렵이다. 붉은 팥으로 나쁜 기운을 물리친다며 팥죽을 먹는 풍습이 있다. (정확한 올해 날짜는 한국천문연구원 자료로 확인 필요)", "hook": "왜 하필 팥죽일까? 새알심은 나이만큼 먹는다는데, 이날 이후 낮이 다시 길어진다고 해요.", "sources": ["https://news.sbs.co.kr/news/endPage.do?news_id=N1002146046", "https://www.hankookilbo.com/news/article/201812191022774196"]},
+    {"emoji": "♻️", "group": "환경", "title": "폐전자제품에서 희토류를 꺼내는 기술 개발", "summary": "한국환경산업기술원이 내년 환경기술개발 신규과제 40개에 442억 원을 투입한다. 순환경제에 175억 원, 탄소중립에 173억 원이며 폐전자제품에서 희토류를 회수하는 기술도 포함된다. 한중일 환경산업 원탁회의에서는 폐배터리 자원순환 기술도 소개됐다.", "hook": "못 쓰는 휴대폰 속에서 귀한 금속을 되찾는다면? 쓰레기가 보물이 되는 이야기예요.", "sources": ["https://www.news1.kr/economy/trend/6390672", "https://www.news1.kr/economy/env-policy/6389582"]}
+  ]
+}
