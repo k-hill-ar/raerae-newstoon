@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-21",
+  "candidates": [
+    {"emoji": "🌍", "group": "환경", "title": "2040년까지 온실가스 69~80% 줄인다!", "summary": "정부가 12월 15일 국무회의에서 제5차 국가환경종합계획 수정계획을 의결했다. 2040년까지 온실가스를 2018년 대비 69~80% 줄이는 것이 목표다.", "hook": "지구를 지키려면 얼마나 줄여야 할까? 2018년을 100이라고 하면 2040년엔 20~31만 남기는 셈이에요.", "sources": ["https://www.news1.kr/economy/env-policy/6387279", "https://www.khan.co.kr/article/202612151429001/"]},
+    {"emoji": "🦖", "group": "동물·식물", "title": "티라노처럼 팔이 짧은 말만 한 공룡 발견!", "summary": "몽골에서 발견된 신종 공룡 '비비다베나트릭스'는 새와 가까운 트로오돈과인데도 팔이 짧았다. 이 무리는 몸집이 클수록 몸에 비해 팔이 짧아지는 경향이 있었다.", "hook": "새를 닮은 공룡이 티라노처럼 짧은 팔? 라이언이 좋아할 공룡 도감 이야기예요.", "sources": ["https://www.news1.kr/world/general-world/6390178", "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw"]},
+    {"emoji": "🐻", "group": "과학·기술", "title": "곰벌레, 화성에서 1,000년 버틸 수 있다?", "summary": "미국 펜스테이트대 연구진은 말린 곰벌레 약 6,000마리를 28일간 자외선과 화성 모의 대기에 노출했다. 자외선만 막아 주면 화성에서 1,000년 넘게 견딜 수 있다고 추정했다.", "hook": "지구에서 가장 튼튼한 동물! 우주 여행 동물 도감에 딱 맞는 주인공이에요.", "sources": ["https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say", "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"]},
+    {"emoji": "⚾", "group": "야구·스포츠", "title": "김호령, KIA 떠나 키움으로! 4년 55억", "summary": "외야수 김호령이 12월 20일 키움과 4년 총액 55억 원(계약금 15억, 연봉 20억, 옵션 20억)에 FA 계약했다. 2015년 KIA에서 데뷔해 올해까지 KIA에서만 뛰었다.", "hook": "수비 잘하는 중견수의 이적! 올해는 홈런·타점·득점에서 개인 최고 기록도 세웠어요.", "sources": ["https://www.newsis.com/view/NISX20261220_0003916243", "https://www.osen.co.kr/article/G1112925462"]},
+    {"emoji": "🧢", "group": "야구·스포츠", "title": "정수빈, 두산 남는다! 4년 44억 재계약", "summary": "두산 외야수 정수빈이 12월 18일 두산과 4년 총액 44억 원(계약금 20억, 연봉 12억, 인센티브 12억)에 FA 재계약했다. 2009년 두산에서 시작해 2020년 첫 FA 때는 6년 56억 원에 계약했다.", "hook": "17년째 한 팀! 첫 FA 56억, 두 번째 FA 44억, 두 계약을 비교해 볼까요?", "sources": ["https://www.news1.kr/sports/baseball/6391598", "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025866"]}
+  ]
+}
