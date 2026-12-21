@@ -128,6 +128,22 @@
    "chars": 192,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/general-society/6394135",
+   "fetched_at": "2026-12-22T08:38:32+09:00",
+   "sha256": "e15fa71077c66af862ce1577817abaa73012c07507cbb4d76e01b22aa5b2fad7",
+   "chars": 295,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6394207",
+   "fetched_at": "2026-12-22T08:38:32+09:00",
+   "sha256": "3153cac3858521ede4d011bef3b073825e54a7a2e67081091774b7930c616cd2",
+   "chars": 193,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
