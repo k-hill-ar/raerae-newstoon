@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-22",
+ "sources": [
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6391889",
+   "fetched_at": "2026-12-22T07:39:59+09:00",
+   "sha256": "0a85c8c052eda6fecb34e4148b579295f04337ba45048936f7571b47fa89b6c9",
+   "chars": 64,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612162117005/",
+   "fetched_at": "2026-12-22T07:39:59+09:00",
+   "sha256": "b31c185f504c2cd24e1d9cc4e06f36631f2df8d6f759df9c5f782ff6be6653bd",
+   "chars": 67,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/mission/bepicolombo/",
+   "fetched_at": "2026-12-22T07:39:59+09:00",
+   "sha256": "d48c9cdd585fe35ac4fdecb205f07af009ab3198a36222e617d840cbf79ccee2",
+   "chars": 70,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "847815eee715b795c58cd3df060ee67849368682666c2d24c5b89f0b1f378e09",
+   "chars": 94,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6393833",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "14fe764eb1baf282611d084ec48098dab84f848eac605c217d3aacb439093819",
+   "chars": 58,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903424",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "5f861d7c16853a21699711703693c1f373c933f5d718b709fd91264767515cdc",
+   "chars": 47,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/general-society/6394135",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "7ecab4f281ff701970e4d2264ca6bb5020a227b0bf39e7df388870138313c685",
+   "chars": 42,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6394207",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "43d471a063e8a98bb21c545bf468bf9783ffa4e1eecbbd3b7244ad4d250dc9f6",
+   "chars": 37,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/gwangju-jeonnam/6385218",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "0d9b415e7e4f018bfbdb375980a4755d247544debdb765375a865d5962a1f3d7",
+   "chars": 64,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/busan-gyeongnam/6330387",
+   "fetched_at": "2026-12-22T07:40:00+09:00",
+   "sha256": "f425644e5d1d4c17ed24c3058838ca866b19cc6c7692f77ab803240b28c1a2b7",
+   "chars": 29,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}

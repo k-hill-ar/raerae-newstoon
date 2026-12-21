@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "candidates": [
+    {
+      "emoji": "🏭",
+      "group": "환경",
+      "title": "석탄발전소 60기, 2040년까지 모두 문 닫는다",
+      "summary": "정부가 석탄발전소를 2040년까지 차례로 없애는 계획을 발표했어요. 폐지 대상은 39기에서 60기로 늘었고, 비상용으로 9기는 남겨 둬요.",
+      "hook": "전기를 어떻게 만들지 바뀌면 우리 생활도 달라져요. 야구장 조명 전기는 어디서 올까?",
+      "sources": [
+        "https://www.news1.kr/industry/general-industry/6391889",
+        "https://www.khan.co.kr/article/202612162117005/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🪐",
+      "group": "우주·천문",
+      "title": "수성에 탐사선 2대 도착! 따로따로 돌기 시작",
+      "summary": "유럽과 일본이 함께 보낸 베피콜롬보가 수성 궤도에 들어갔어요. 12월 9일 두 탐사선이 분리돼 각자 수성을 돌아요.",
+      "hook": "발사한 지 8년 만의 도착! 수성은 낮에 아주 뜨거운 행성이에요.",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+        "https://science.nasa.gov/mission/bepicolombo/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "LG 포수 박동원, 두산으로! 4년 최대 50억",
+      "summary": "LG에서 4년간 주전 포수였던 박동원이 FA로 두산과 4년 최대 50억 원에 계약했어요. 두산은 양의지와 함께 강한 포수진을 갖췄어요.",
+      "hook": "LG 팬 에이든과 라이언은 속상하지만, LG는 이제 어떤 포수로 빈자리를 채울까?",
+      "sources": [
+        "https://www.news1.kr/sports/baseball/6393833",
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903424"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🥣",
+      "group": "날씨·계절",
+      "title": "오늘은 동지! 1년 중 낮이 가장 짧은 날",
+      "summary": "12월 22일은 밤이 가장 길고 낮이 가장 짧은 동지예요. 사찰마다 새알심을 빚어 팥죽을 나눠요.",
+      "hook": "팥죽의 붉은색이 나쁜 기운을 쫓는다고 믿었대요. 이날 이후 낮이 다시 길어져요!",
+      "sources": [
+        "https://www.news1.kr/society/general-society/6394135",
+        "https://www.news1.kr/local/daegu-gyeongbuk/6394207"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🦢",
+      "group": "동물·식물",
+      "title": "영산강에 노랑부리저어새가 서너 마리나!",
+      "summary": "광주 영산강변에서 천연기념물 노랑부리저어새 3~4마리가 고니 무리와 함께 발견됐어요. 겨울에 우리나라를 찾는 개체는 약 200마리뿐이에요.",
+      "hook": "주걱 모양 부리로 물속을 휘휘 저으며 먹이를 찾아요!",
+      "sources": [
+        "https://www.news1.kr/local/gwangju-jeonnam/6385218",
+        "https://www.news1.kr/local/busan-gyeongnam/6330387"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}
