@@ -30,6 +30,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import guard  # noqa: E402  외부 텍스트 검증 (게시 단계는 검증된 데이터만)
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 STATE = ROOT / "state"
@@ -57,6 +60,8 @@ CFG = None
 
 def api(method, path, body=None):
     url = API + path
+    if isinstance(body, dict) and method == "POST":
+        body = {**body, "allowed_mentions": {"parse": []}}  # @everyone·사용자 멘션이 글에 섞여도 울리지 않게
     data = json.dumps(body).encode("utf-8") if body is not None else None
     headers = {"Content-Type": "application/json", "User-Agent": UA}
     if CFG["token"]:
@@ -147,7 +152,10 @@ def cmd_test():
 
 def cmd_candidates(date, *flags):
     special = "--special" in flags
-    items = json.loads((DOCS / date / "candidates.json").read_text(encoding="utf-8"))["candidates"]
+    try:  # 파일에 적힌 검사 결과를 믿지 않고 보내기 직전에 다시 검사한다
+        items = guard.load_checked_candidates(date)["candidates"]
+    except guard.GuardError as e:
+        sys.exit(f"⛔ 후보 파일 형식 오류라 보내지 않습니다: {e}")
     if find_candidates_message(date):
         print(f"{date} 후보는 이미 보냈습니다. 다시 보내지 않습니다.")
     else:
@@ -158,10 +166,19 @@ def cmd_candidates(date, *flags):
         send_img_candidates(date, items)
 
 
+def shown(c):
+    """디스코드에 보여 줄 (제목, 설명). 지시문이 의심되는 후보는 내용을 숨긴다."""
+    g = c.get("guard", {})
+    if g.get("status") == "blocked":
+        return "⛔ 확인 필요 (자동 검사에서 걸림)", "AI를 겨냥한 지시문이 의심돼 내용을 숨겼어요. 이 번호는 자동으로 만들지 않아요."
+    tag = " ⚠️출처 확인" if g.get("status") == "review" else ""
+    return f"{c['emoji']} {c['title']}{tag}", f"{c['summary']}\n└ 흥미 포인트: {c['hook']}"
+
+
 def send_main_candidates(date, items, special):
     fields = [{
-        "name": f"{NUM_EMOJI[i]} {c['emoji']} {c['title']}",
-        "value": f"{c['summary']}\n└ 흥미 포인트: {c['hook']}",
+        "name": f"{NUM_EMOJI[i]} {shown(c)[0]}",
+        "value": shown(c)[1],
         "inline": False,
     } for i, c in enumerate(items[:5])]
     guide = ("\n⭐ 오늘 만화는 이미 준비되어 있어요. **특별편**을 원하면 번호를 눌러 주세요! "
@@ -182,7 +199,7 @@ def send_main_candidates(date, items, special):
 
 def send_img_candidates(date, items):
     """🎨 이미지개선편은 따로 고르는 두 번째 메시지 (같은 후보 5개, 번호만 누르면 된다)"""
-    lines = "\n".join(f"{NUM_EMOJI[i]} {c['emoji']} {c['title']}" for i, c in enumerate(items[:5]))
+    lines = "\n".join(f"{NUM_EMOJI[i]} {shown(c)[0]}" for i, c in enumerate(items[:5]))
     msg = api("POST", f"/channels/{channel()}/messages", {
         "content": img_header(date) + "\n그림을 **나노바나나 AI**가 그리는 이미지개선편으로 만들 뉴스 번호를 눌러 주세요."
                    "\n위 일반 만화와 **같은 번호를 골라도 되고, 다른 번호를 골라도 돼요.** 안 누르면 만들지 않아요. (08:57에 제작 시작)",
@@ -260,11 +277,13 @@ def wait_for_page(url, timeout=300):
 
 def cmd_link(slug):
     """slug: 날짜(2026-11-08) 또는 특별편 폴더(2026-11-08-special)"""
+    if not guard.SLUG_RE.match(slug):
+        sys.exit(f"⛔ 폴더 이름 형식 오류: {slug}")
     meta_path = DOCS / slug / "meta.json"
     if not meta_path.exists():
         sys.exit(f"{meta_path} 가 없습니다. 만화를 먼저 만들어 주세요.")
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
-    title = f"{meta.get('category', '')} {meta.get('title', '오늘의 뉴스툰')}".strip()
+    title = guard.clean_discord_text(f"{meta.get('category', '')} {meta.get('title', '오늘의 뉴스툰')}".strip())[:120]
     head = "⭐ **특별편 완성!**" if meta.get("special") else "🎉 **오늘의 만화 완성!**"
     url = f"{CFG['site_base_url'].rstrip('/')}/{slug}/"
     ok = wait_for_page(url)
@@ -294,7 +313,7 @@ def cmd_choice_img(date):
 
 
 def cmd_notify(text):
-    api("POST", f"/channels/{channel()}/messages", {"content": text[:1900]})
+    api("POST", f"/channels/{channel()}/messages", {"content": guard.clean_discord_text(text)})
     print("알림 전송 완료")
 
 

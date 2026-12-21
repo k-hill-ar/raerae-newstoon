@@ -1,0 +1,27 @@
+{
+  "_설명": "scripts/guard.py 가 쓰는 허용 목록. 뉴스 출처 도메인은 config/news-sites.md 를 그대로 쓰고, 여기에는 그 밖에 허용할 것만 적는다.",
+  "page_link_extra_domains": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "wikipedia.org",
+    "britannica.com",
+    "nature.com",
+    "esa.int",
+    "jpl.nasa.gov",
+    "kbo.or.kr",
+    "mlb.com",
+    "milb.com",
+    "aks.ac.kr",
+    "archives.go.kr",
+    "guinnessworldrecords.com"
+  ],
+  "page_link_extra_suffixes": [".go.kr", ".ac.kr", ".gov", ".edu"],
+  "script_src_allowed": [
+    "../assets/newstoon.js",
+    "../assets/imgpanel.js",
+    "../assets/gifted.js",
+    "https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"
+  ],
+  "discord_allowed_link_hosts": ["k-hill-ar.github.io"],
+  "min_allowed_sources": 2
+}

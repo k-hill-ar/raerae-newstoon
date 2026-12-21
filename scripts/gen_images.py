@@ -41,6 +41,9 @@ DOCS = ROOT / "docs"
 REF = DOCS / "assets" / "ref" / "small"
 STOCK = DOCS / "assets" / "stock"
 USAGE = ROOT / "config" / "image_usage.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import guard  # noqa: E402
+
 CFG = json.loads((ROOT / "config" / "settings.json").read_text(encoding="utf-8"))
 MODEL = os.environ.get("IMAGE_MODEL") or CFG.get("image_model", "gemini-nano-banana-2.1")
 FALLBACK_MODELS = CFG.get("image_model_fallbacks", ["gemini-3.1-flash-image", "gemini-2.5-flash-image"])
@@ -337,6 +340,9 @@ def run(slug, force=False, dry=False, usage=None):
     usage = usage or Usage()
     spec_path = DOCS / slug / "image-prompts.json"
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    problems = guard.validate_prompts(spec, slug)  # 형식·허용 칸 밖이거나 지시문이 의심되면 API를 부르지 않는다
+    if problems:
+        return [f"{slug}: 그림 설명서 검사 실패 — {p}" for p in problems]
     img_dir = DOCS / slug / "img"
     img_dir.mkdir(exist_ok=True)
     man_path = img_dir / "manifest.json"
