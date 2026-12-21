@@ -80,6 +80,54 @@
    "chars": 29,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6391889",
+   "fetched_at": "2026-12-22T08:09:02+09:00",
+   "sha256": "854c06cd2eaaa49c0f1c026cf71739fab6b2e39dc7b03cd712f1ec57628058c1",
+   "chars": 183,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612162117005/",
+   "fetched_at": "2026-12-22T08:09:02+09:00",
+   "sha256": "1f7dd7fb5a21e131d92b7c41e6d89207d0d8f774f0000a01cddaa518632cd7c6",
+   "chars": 377,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20241001_0002905402",
+   "fetched_at": "2026-12-22T08:09:57+09:00",
+   "sha256": "023a5477c01493befafa3333d071f46ba384ab645881af59d9166683af6118ff",
+   "chars": 222,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/A2024100114090003437",
+   "fetched_at": "2026-12-22T08:09:57+09:00",
+   "sha256": "69777841f75f82c369cc74417b08bc094ec847c60409d3c12864352a732f0a58",
+   "chars": 191,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202505112028025",
+   "fetched_at": "2026-12-22T08:10:20+09:00",
+   "sha256": "7b648139344928550df81b859284bb3e551ff1789fe5d685ae500e874b927486",
+   "chars": 169,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/A2025051021150002957",
+   "fetched_at": "2026-12-22T08:10:20+09:00",
+   "sha256": "e7093f5ab09ac1b525c6a08d0915a5a50ca8c7c6672423fb63ee50c986c97917",
+   "chars": 192,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
