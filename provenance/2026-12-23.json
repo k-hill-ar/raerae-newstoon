@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://www.koreaherald.com/article/10977644",
+   "fetched_at": "2026-12-23T07:39:39+09:00",
+   "sha256": "2ec7e32353ab11f50e7b1e62b8cc9a422fadcbf51b32ebee2a561a19dfd003ba",
+   "chars": 257,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "fetched_at": "2026-12-23T07:39:39+09:00",
+   "sha256": "99017a8221531ce512c2446b57f179223cf49a147be3e8fcbed54b84b13ac5bf",
+   "chars": 243,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+   "fetched_at": "2026-12-23T07:39:39+09:00",
+   "sha256": "049e529cd12071d0663d9fa0eec68a9335a06b31854da8b2f3ce373034b77eec",
+   "chars": 143,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}

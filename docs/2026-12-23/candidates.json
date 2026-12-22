@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-23",
+  "candidates": [
+    {
+      "emoji": "🌍",
+      "group": "문화·세계",
+      "title": "세계 36개국 물건 400점! 민속박물관 새 전시",
+      "summary": "국립민속박물관이 세계 36개국의 물건 400여 점을 모은 첫 세계민속 상설전시 '세계의 얼굴들'을 12월 22일 열었다. 입장료는 무료다.",
+      "hook": "다른 나라 친구들은 어떤 물건을 쓰고 어떻게 노는지 구경할 수 있어요!",
+      "sources": [
+        "https://www.koreaherald.com/article/10977644",
+        "https://www.newsis.com/view/NISX20260424_0003605677"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "KBO FA 22명 중 15명 계약, 남은 선수는?",
+      "summary": "올해 FA 22명 가운데 15명이 계약했다. 김호령은 키움과 4년 최대 55억 원, 정수빈은 두산과 4년 최대 44억 원에 계약했다.",
+      "hook": "FA가 뭔지, 크리스마스 전에 누가 어느 팀으로 갈지 궁금해요!",
+      "sources": [
+        "https://www.koreatimes.co.kr/sports/20261221/9-free-agents-remain-unsigned-in-kbo-as-christmas-nears",
+        "https://www.koreatimes.co.kr/sports/20261220/heroes-sign-free-agent-outfielder-kim-ho-ryung"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🐿️",
+      "group": "동물·식물",
+      "title": "산불 난 숲, 하늘다람쥐가 나무집에서 살아요",
+      "summary": "2025년 산불로 숲이 탄 경북 영양에서 멸종위기 하늘다람쥐가 사람이 달아 준 나무 상자 집에서 살고 새끼도 키운 것이 확인됐다.",
+      "hook": "다람쥐가 날아다니는 집을 찾았다니 신기해요!",
+      "sources": [
+        "https://www.koreatimes.co.kr/southkorea/environment-animals/20261120/flying-squirrels-find-refuge-in-wooden-boxes-in-charred-korean-forest"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    },
+    {
+      "emoji": "🤖",
+      "group": "과학·기술",
+      "title": "움직이면 반짝! 빛나는 섬유 로봇 피부",
+      "summary": "DGIST 연구팀이 늘리거나 구부리면 초록빛이 나는 섬유를 만들었다. 두 배 늘려도, 1,000번 넘게 당겨도 빛이 났다.",
+      "hook": "배터리 없이 로봇이 움직일 때마다 몸이 반짝여요!",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    },
+    {
+      "emoji": "🌌",
+      "group": "우주·천문",
+      "title": "하루도 안 걸려 별 3억 개를 찍었다!",
+      "summary": "NASA 로만 우주망원경이 우리은하 중심부를 하루가 안 되는 시간에 찍어 별 3억 개가 담긴 100억 화소 사진을 만들었다.",
+      "hook": "별이 3억 개나 들어 있는 사진, 얼마나 큰지 상상해 봐요!",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+        "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}
