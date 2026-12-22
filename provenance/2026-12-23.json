@@ -24,6 +24,70 @@
    "chars": 143,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10977644",
+   "fetched_at": "2026-12-23T08:09:02+09:00",
+   "sha256": "aa96a687d54b86f1e62cea70ae3c579d3420a8f40a785f5a44c10d469c508ce9",
+   "chars": 555,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20260424_0003605677",
+   "fetched_at": "2026-12-23T08:09:02+09:00",
+   "sha256": "c7dfecfb302ee4f79b47e61b3a595ca150a803eb8e7c462f7f0f12be44b2538b",
+   "chars": 136,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261222001063",
+   "fetched_at": "2026-12-23T08:10:04+09:00",
+   "sha256": "dcb40404351f2d30bec84d8a0874fea4ca4162164190fdb16ed1f9899cf74181",
+   "chars": 202,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://m.sedaily.com/article/20129897",
+   "fetched_at": "2026-12-23T08:10:04+09:00",
+   "sha256": "fc5c9774962cc13e5eaff46e6bfe559ca98234301f28a2cfb6bea6f3f5ee3e9c",
+   "chars": 229,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20260112_0003474199",
+   "fetched_at": "2026-12-23T08:10:47+09:00",
+   "sha256": "e46bdd34d14e0e1051f3b3400cb5b8c5acc00609150e9cecd2d5ac303c42a1da",
+   "chars": 98,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0531_202602071925520186",
+   "fetched_at": "2026-12-23T08:10:47+09:00",
+   "sha256": "e00040fad8add9d3de7637f44dcfbde1ccc57688b894f9d8604b8c1bef3c3828",
+   "chars": 50,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20221201000568",
+   "fetched_at": "2026-12-23T08:10:47+09:00",
+   "sha256": "e7c077c886bdbfc5a707b15ec927cd9b8f5d8d13bd62c28a07f7128a466bb0e6",
+   "chars": 82,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/lifestyle/trends/20221130/talchum-listed-as-unesco-intangible-cultural-heritage",
+   "fetched_at": "2026-12-23T08:10:47+09:00",
+   "sha256": "2921f5734793c6a96117382f58dc3e8d4d4ba95f0824e5f9e754f27cd9fc7863",
+   "chars": 173,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
