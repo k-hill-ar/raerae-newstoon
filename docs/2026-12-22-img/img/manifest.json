@@ -1,12 +1,12 @@
 {
  "p1": {
   "hash": "f583afb94fe838fb",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "16:9"
  },
  "p2": {
   "hash": "81892ed109b3922e",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "2:3"
  },
  "p3": {
@@ -16,27 +16,27 @@
  },
  "p4": {
   "hash": "4fd3cf23007c1076",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "4:3"
  },
  "p5": {
   "hash": "2dccc982cc8efd2d",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "4:3"
  },
  "p6": {
   "hash": "869548c1331952aa",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "4:3"
  },
  "p7": {
   "hash": "6d05850d27347243",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "4:3"
  },
  "p8": {
   "hash": "01b1083d507f9b53",
-  "model": "vertex:gemini-nano-banana-2.1@1K",
+  "model": "codex",
   "ratio": "5:4"
  },
  "p9": {
