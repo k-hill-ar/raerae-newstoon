@@ -12,6 +12,7 @@ PC에서도, Claude 클라우드 예약 작업에서도 똑같이 동작합니�
   python scripts/discord_bot.py choice-img 2026-11-07    # 🎨 이미지개선편 메시지에서 누른 번호 확인 (없으면 종료코드 2)
   python scripts/discord_bot.py link 2026-11-07          # 웹페이지 반영을 기다린 뒤 링크 보내기
   python scripts/discord_bot.py link 2026-11-07-special  # 특별편 링크 보내기
+  python scripts/discord_bot.py codex-request 2026-11-07-img   # 이미지개선편 원고 완성: Codex에 붙여 넣을 문구 보내기
   python scripts/discord_bot.py notify "메시지"           # 알림 보내기 (실패 알림 등)
 
 설정:
@@ -201,8 +202,8 @@ def send_img_candidates(date, items):
     """🎨 이미지개선편은 따로 고르는 두 번째 메시지 (같은 후보 5개, 번호만 누르면 된다)"""
     lines = "\n".join(f"{NUM_EMOJI[i]} {shown(c)[0]}" for i, c in enumerate(items[:5]))
     msg = api("POST", f"/channels/{channel()}/messages", {
-        "content": img_header(date) + "\n그림을 **나노바나나 AI**가 그리는 이미지개선편으로 만들 뉴스 번호를 눌러 주세요."
-                   "\n위 일반 만화와 **같은 번호를 골라도 되고, 다른 번호를 골라도 돼요.** 안 누르면 만들지 않아요. (08:57에 제작 시작)",
+        "content": img_header(date) + "\n그림을 **AI**가 그리는 이미지개선편으로 만들 뉴스 번호를 눌러 주세요."
+                   "\n위 일반 만화와 **같은 번호를 골라도 되고, 다른 번호를 골라도 돼요.** 안 누르면 만들지 않아요. (08:37에 원고 제작 → Codex에 붙여 넣을 문구를 보내 드려요)",
         "embeds": [{"color": 0x7B4FD6, "description": lines}],
     })
     for e in NUM_EMOJI[:min(5, len(items))]:
@@ -312,6 +313,21 @@ def cmd_choice_img(date):
         print(f"참고: {len(picked)}개가 눌려 있어 앞 번호({picked[0]})만 씁니다.")
 
 
+def cmd_codex_request(slug):
+    """이미지개선편 원고가 올라간 뒤, 그림을 그려 달라고 Codex에 붙여 넣을 문구를 보낸다."""
+    if not guard.SLUG_RE.match(slug):
+        sys.exit(f"⛔ 폴더 이름 형식 오류: {slug}")
+    meta = json.loads((DOCS / slug / "meta.json").read_text(encoding="utf-8"))
+    title = guard.clean_discord_text(meta.get("title", ""))[:120]
+    url = f"{CFG['site_base_url'].rstrip('/')}/{slug}/"
+    api("POST", f"/channels/{channel()}/messages", {
+        "content": f"🎨 **이미지개선편 원고 완성, 그림을 기다리고 있어요**\n{title}\n{url}\n"
+                   "(지금은 기본 그림으로 보여요)\n\n편할 때 아래 문구를 Codex에 붙여 넣어 주세요. 그림이 올라오면 완성 링크를 보내 드려요."
+                   f"\n```\nk-hill-ar/raerae-newstoon 저장소의 최신 main에서 config/codex-images.md를 읽고, 그대로 {slug} 회차의 그림을 그려서 올려줘.\n```",
+    })
+    print(f"Codex 요청 문구 전송 완료: {slug}")
+
+
 def cmd_notify(text):
     api("POST", f"/channels/{channel()}/messages", {"content": guard.clean_discord_text(text)})
     print("알림 전송 완료")
@@ -330,8 +346,8 @@ def main():
         cmd_test()
     elif cmd == "candidates" and args:
         cmd_candidates(args[0], *args[1:])
-    elif cmd in ("choice", "choice-img", "link", "notify") and args:
-        {"choice": cmd_choice, "choice-img": cmd_choice_img, "link": cmd_link, "notify": cmd_notify}[cmd](args[0])
+    elif cmd in ("choice", "choice-img", "link", "codex-request", "notify") and args:
+        {"choice": cmd_choice, "choice-img": cmd_choice_img, "link": cmd_link, "codex-request": cmd_codex_request, "notify": cmd_notify}[cmd](args[0])
     else:
         sys.exit(__doc__)
 
