@@ -24,5 +24,7 @@
 8. `codex-out/SLUG/`만 커밋하고 `codex-img/SLUG` 브랜치를 푸시한다. PR은 만들지 않는다.
    그러면 GitHub Actions가 검사해서 사이트에 넣고, 디스코드로 링크를 보내고, 브랜치를 지운다.
 
+9. 1~3분 뒤 `git fetch --prune`으로 확인한다. `main`에 "SLUG 그림 넣기 (Codex)" 커밋이 생기고 브랜치가 사라졌으면 성공이다. 그대로 남아 있으면 GitHub Actions 'Codex 그림 넣기' 기록에서 이유를 찾아 그 컷만 고쳐 다시 푸시한다(최대 2번).
+
 ## 마지막 보고
-컷별 결과(성공 / 다시 그림 / 문제 남음)와 그림 생성 횟수를 짧게 알린다.
+완성된 페이지 주소(`https://k-hill-ar.github.io/raerae-newstoon/SLUG/`), 컷별 결과(성공 / 다시 그림 / 문제 남음)와 그림 생성 횟수를 짧게 알린다.
