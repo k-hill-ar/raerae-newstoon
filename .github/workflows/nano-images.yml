@@ -119,6 +119,7 @@ jobs:
         if: steps.commit.outputs.changed == 'true'
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          if [ -z "$DISCORD_BOT_TOKEN" ] || [ ! -f "${{ runner.temp }}/new_slugs.txt" ]; then exit 0; fi
+          if [ -z "$DISCORD_BOT_TOKEN$DISCORD_WEBHOOK_URL" ] || [ ! -f "${{ runner.temp }}/new_slugs.txt" ]; then exit 0; fi
           while read -r slug; do python scripts/discord_bot.py link "$slug" || true; done < "${{ runner.temp }}/new_slugs.txt"

@@ -24,6 +24,7 @@ PC에서도, Claude 클라우드 예약 작업에서도 똑같이 동작합니�
 import datetime
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -54,11 +55,21 @@ def load_config():
                 token = line.split("=", 1)[1].strip().strip('"')
     # 붙여 넣을 때 흔한 실수(이름·Bot·따옴표까지 복사)를 걷어 낸다
     token = token.removeprefix("DISCORD_BOT_TOKEN=").strip().strip("\"'").removeprefix("Bot ").strip()
+    # 웹훅 주소(보내기 전용)를 DISCORD_WEBHOOK_URL 또는 토큰 자리에 넣어도 된다
+    hook = os.environ.get("DISCORD_WEBHOOK_URL", "").strip().strip("\"'")
+    if not hook and token.startswith("http"):
+        hook, token = token, ""
+    if hook and not WEBHOOK_RE.match(hook):
+        sys.exit("⛔ 웹훅 주소 형식이 아닙니다 (https://discord.com/api/webhooks/숫자/글자 모양이어야 함).")
+    cfg["webhook"] = hook
     cfg["token"] = token  # 비어 있으면 클라우드 프록시가 붙여 준다고 가정
     return cfg
 
 
 CFG = None
+# 웹훅 주소는 비밀값이다: 화면·로그에 출력하지 않는다
+WEBHOOK_RE = re.compile(r"^https://(?:(?:ptb|canary)\.)?discord(?:app)?\.com/api(?:/v\d+)?/webhooks/\d+/[\w-]+$")
+WEBHOOK_CMDS = {"link", "codex-request", "notify"}  # 보내기만 하는 명령 (번호 반응은 봇만 할 수 있다)
 
 
 def api(method, path, body=None):
@@ -67,7 +78,9 @@ def api(method, path, body=None):
         body = {**body, "allowed_mentions": {"parse": []}}  # @everyone·사용자 멘션이 글에 섞여도 울리지 않게
     data = json.dumps(body).encode("utf-8") if body is not None else None
     headers = {"Content-Type": "application/json", "User-Agent": UA}
-    if CFG["token"]:
+    if CFG.get("use_webhook"):
+        url = CFG["webhook"] + "?wait=true"
+    elif CFG["token"]:
         headers["Authorization"] = f"Bot {CFG['token']}"
     for _ in range(5):
         req = urllib.request.Request(url, data=data, method=method, headers=headers)
@@ -84,6 +97,8 @@ def api(method, path, body=None):
             # 토큰 값은 절대 출력하지 않고 모양만 알려 준다 (봇 토큰은 점 2개로 나뉜 세 부분)
             shape = ("" if not CFG["token"] else " 모양은 봇 토큰이 맞음: 재발급되어 끊긴 옛 토큰이거나 일부가 잘렸을 수 있음."
                      if CFG["token"].count(".") == 2 else " 봇 토큰 모양이 아님: 다른 값(Application ID, Public Key, Client Secret 등)을 넣은 듯함.")
+            if CFG.get("use_webhook"):
+                sys.exit(f"디스코드 웹훅 오류 {e.code}: 웹훅이 지워졌거나 주소가 틀렸을 수 있습니다.")
             hint = {401: "봇 토큰이 없거나 틀렸습니다 (클라우드라면 네트워크 시크릿 확인)." + shape,
                     403: "봇에게 이 채널 권한이 없습니다.",
                     404: "채널 ID가 틀렸습니다."}.get(e.code, "")
@@ -347,6 +362,7 @@ def main():
     if cmd == "today":
         return cmd_today()
     CFG = load_config()
+    CFG["use_webhook"] = bool(CFG["webhook"]) and cmd in WEBHOOK_CMDS
     if cmd == "test":
         cmd_test()
     elif cmd == "candidates" and args:

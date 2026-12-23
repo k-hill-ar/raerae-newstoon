@@ -72,6 +72,29 @@ class Publish(unittest.TestCase):
         self.assertIn("config/codex-images.md", sent[0])
         self.assertLess(len(sent[0]), 1900)
 
+    def test_webhook_only_for_sending(self):
+        hook = "https://discord.com/api/webhooks/123/abc-DEF_1"
+        for env in ({"DISCORD_WEBHOOK_URL": hook, "DISCORD_BOT_TOKEN": ""}, {"DISCORD_BOT_TOKEN": hook, "DISCORD_WEBHOOK_URL": ""}):
+            with mock.patch.dict("os.environ", env):
+                cfg = discord_bot.load_config()
+            self.assertEqual((cfg["webhook"], cfg["token"]), (hook, ""))
+        with mock.patch.dict("os.environ", {"DISCORD_WEBHOOK_URL": "https://evil.example/api/webhooks/1/a"}):
+            with self.assertRaises(SystemExit) as e:
+                discord_bot.load_config()
+        self.assertNotIn("evil", str(e.exception.code))
+        seen = []
+
+        class R:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b"{}"
+        with mock.patch.dict("os.environ", {"DISCORD_WEBHOOK_URL": hook}), \
+             mock.patch.object(sys, "argv", ["x", "notify", "시험"]), \
+             mock.patch.object(discord_bot.urllib.request, "urlopen", lambda r, timeout: seen.append(r) or R()):
+            discord_bot.main()
+        self.assertEqual(seen[0].full_url, hook + "?wait=true")
+        self.assertNotIn("Authorization", seen[0].headers)
+
 
 if __name__ == "__main__":
     unittest.main()
