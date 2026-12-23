@@ -52,6 +52,8 @@ def load_config():
             line = line.strip()
             if line.startswith("DISCORD_BOT_TOKEN="):
                 token = line.split("=", 1)[1].strip().strip('"')
+    # 붙여 넣을 때 흔한 실수(이름·Bot·따옴표까지 복사)를 걷어 낸다
+    token = token.removeprefix("DISCORD_BOT_TOKEN=").strip().strip("\"'").removeprefix("Bot ").strip()
     cfg["token"] = token  # 비어 있으면 클라우드 프록시가 붙여 준다고 가정
     return cfg
 
@@ -79,7 +81,10 @@ def api(method, path, body=None):
                 time.sleep(float(wait) + 0.2)
                 continue
             detail = e.read().decode("utf-8", "replace")
-            hint = {401: "봇 토큰이 없거나 틀렸습니다 (클라우드라면 네트워크 시크릿 확인).",
+            # 토큰 값은 절대 출력하지 않고 모양만 알려 준다 (봇 토큰은 점 2개로 나뉜 세 부분)
+            shape = ("" if not CFG["token"] else " 모양은 봇 토큰이 맞음: 재발급되어 끊긴 옛 토큰이거나 일부가 잘렸을 수 있음."
+                     if CFG["token"].count(".") == 2 else " 봇 토큰 모양이 아님: 다른 값(Application ID, Public Key, Client Secret 등)을 넣은 듯함.")
+            hint = {401: "봇 토큰이 없거나 틀렸습니다 (클라우드라면 네트워크 시크릿 확인)." + shape,
                     403: "봇에게 이 채널 권한이 없습니다.",
                     404: "채널 ID가 틀렸습니다."}.get(e.code, "")
             sys.exit(f"디스코드 오류 {e.code}: {hint}\n{detail}")
