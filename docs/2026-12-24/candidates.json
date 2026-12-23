@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-24",
+  "candidates": [
+    {
+      "emoji": "🐾",
+      "group": "동물·식물",
+      "title": "동전보다 가벼운 새 땃쥐, 88년 만의 발견!",
+      "summary": "미국 콜로라도 산속에서 몸길이 약 7.6cm인 새로운 땃쥐가 확인됐다. 미국에서 새 육상 포유류가 발견된 것은 1938년 이후 88년 만이며, 지금까지 두 곳에서 9마리만 찾았다.",
+      "hook": "이름은 원주민 유트족 말로 '아주 작다'는 뜻! 과학자는 작은 머리뼈와 이빨, DNA를 보고 새로운 종인 걸 알아냈다.",
+      "sources": [
+        "https://www.hankyung.com/article/202612175690i",
+        "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🚀",
+      "group": "우주·천문",
+      "title": "크리스마스이브, 우주정거장 고치러 출동!",
+      "summary": "12월 21일 국제우주정거장의 냉각 장치 2개 중 1개가 갑자기 멈췄다. 우주비행사 2명이 24일(한국 시간 밤 9시 30분쯤 예정) 우주정거장 밖으로 나가 고장 난 펌프를 바꿀 준비를 한다. 우주비행사들은 안전하다.",
+      "hook": "산타가 썰매를 타는 밤, 우주비행사는 우주복을 입고 수리 출동! 추운 우주에서 왜 냉각 장치가 필요할까?",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+        "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🎅",
+      "group": "문화·세계",
+      "title": "산타 어디쯤? 잘못 걸린 전화가 만든 전통",
+      "summary": "북미항공우주방위사령부(NORAD)가 올해도 24일 산타 위치 추적 행사를 연다. 1955년 한 어린이가 산타에게 건 전화가 군부대로 잘못 걸려 온 일에서 시작됐다.",
+      "hook": "신문 광고에 전화번호가 잘못 실리는 바람에 공군 대령이 산타 역할을 했다! 실수가 어떻게 전통이 됐을까?",
+      "sources": [
+        "https://www.news1.kr/world/usa-canada/6396706",
+        "https://www.hankyung.com/article/2026120408617"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🛷",
+      "group": "야구·스포츠",
+      "title": "0.01초 차 역전! 스켈레톤 정승기 금메달",
+      "summary": "정승기가 12월 19일 이탈리아에서 열린 스켈레톤 월드컵 4차 대회에서 1분 53초 34로 우승했다. 1차 시기 5위였지만 2차 시기에 가장 빨리 달려 2위를 0.01초 차로 제쳤다. 월드컵 두 대회 연속 우승이다.",
+      "hook": "0.01초는 눈 깜빡하는 시간보다도 짧다! 2024년 허리 수술을 이겨 내고, 올림픽 때 10위였던 바로 그 경기장에서 1등을 했다.",
+      "sources": [
+        "https://www.newspim.com/news/view/20261220000098",
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008901675"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⛄",
+      "group": "날씨·계절",
+      "title": "화이트 크리스마스, 35년 중 11번뿐!",
+      "summary": "올해 성탄절 서울에는 눈이 올 가능성이 매우 낮고, 서해안 일부 지역에는 눈이 예보됐다. 1991~2025년 35년 동안 서울에서 성탄절에 눈이 관측된 해는 11번이다. 25일 오후부터는 강추위가 온다.",
+      "hook": "서울의 화이트 크리스마스는 약 3년에 한 번꼴! 찬 공기가 따뜻한 서해를 지나면 왜 눈구름이 생길까?",
+      "sources": [
+        "https://www.newsis.com/view/NISX20261222_0003918698",
+        "https://www.khan.co.kr/article/202612211639011/",
+        "https://www.ytn.co.kr/_ln/0108_202612230943389076"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

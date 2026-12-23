@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-24",
+ "sources": [
+  {
+   "url": "https://www.hankyung.com/article/202612175690i",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "8582f223cfe7b36b01469877e685f48fd428bb829ae70ed46373f4a78de9fbd1",
+   "chars": 802,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "1836d1be1812ecbc8114e1adde5d3369ab5e6587a588e1782fefd16dc4ec3184",
+   "chars": 2076,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "57a4a315d1c9bb573b7a6684908dae492ef50ab96900436f7767f3377d918450",
+   "chars": 1927,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "57fb14a353520caceedd4a74c3fb813ffcd3b7afab952024551d887bca21ca02",
+   "chars": 1611,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/world/usa-canada/6396706",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "28a0ab01c2419112c8585a0e3c9611a0d75772a5b900b50bfbf6d809b010c6ba",
+   "chars": 482,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120408617",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "50188e8cf8ed2d8e38d30c917cb1b1efacbec59997dbfa3d9705ad456420535a",
+   "chars": 831,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612211639011/",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "d35a61505dffc02fe5c267780887d3cbacfedec14fc63757c0469e8e9cc5c519",
+   "chars": 677,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/environment/6393780",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "7ad8b52dc4f95c08f02f20bdfaf1dbcae1f2685449c9384824047960a479fbcd",
+   "chars": 459,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261222_0003918698",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "5a070ab70c2d783eb290d1f7910bc386727f1a34a767c710c2480153c1e4763d",
+   "chars": 1205,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0108_202612230943389076",
+   "fetched_at": "2026-12-24T07:40:00+09:00",
+   "sha256": "118c7f13d167d9f941adb2f7c3c00ccde2355a36fc4f38d462949e7cfd076318",
+   "chars": 749,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261220000098",
+   "fetched_at": "2026-12-24T07:40:01+09:00",
+   "sha256": "115959b27677530a532fa781fc59d9049e43380a57125bd8d3733718c3310ad9",
+   "chars": 1128,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901675",
+   "fetched_at": "2026-12-24T07:40:01+09:00",
+   "sha256": "d35fefb99ed3d14a8c97bb56c0df8b86203a5f7b701f58780fb49024c4de6f2e",
+   "chars": 1647,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6391914",
+   "fetched_at": "2026-12-24T07:40:01+09:00",
+   "sha256": "b68d4e2a1689d06621471025d3a427ef2a15ec3c48c477fe836f3c19279b31c8",
+   "chars": 450,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
