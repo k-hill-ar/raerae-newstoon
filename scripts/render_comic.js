@@ -32,7 +32,7 @@ const server = http.createServer((req, res) => {
 server.listen(0, '127.0.0.1', async () => {
   const port = server.address().port;
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 420, height: 900 }, reducedMotion: 'reduce' });
+  const page = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 420, height: 900 }, reducedMotion: 'reduce' });
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
   await page.goto(`http://127.0.0.1:${port}/${slug}/`, { waitUntil: 'load', timeout: 30000 }).catch(() => {});
