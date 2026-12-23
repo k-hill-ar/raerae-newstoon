@@ -104,6 +104,59 @@
    "chars": 450,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.space.com/24079-space-station-astronauts-christmas-eve-spacewalk.html",
+   "fetched_at": "2026-12-24T08:13:07+09:00",
+   "sha256": "d013c5f7ff1c6708641835d67aadf963eb300dd10647ba87d5d6c7621662e9af",
+   "chars": 832,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/general/spacewalkers-complete-installation-of-ammonia-pump-module",
+   "fetched_at": "2026-12-24T08:13:07+09:00",
+   "sha256": "2dc54452952257731ae330d8f24db305b571b61a790729cce87aaf2173c49b20",
+   "chars": 565,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/25-years-ago-sts-103-the-hubble-servicing-mission-3a/",
+   "fetched_at": "2026-12-24T08:13:07+09:00",
+   "sha256": "9117af09c709bd7a58bfd17582f64aa032211771143c7a7bd869f1059c5636e4",
+   "chars": 305,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+   "fetched_at": "2026-12-24T08:13:07+09:00",
+   "sha256": "ac86abef5388d10b0334a5ab9d1d02cd73b64353ef7fe3f384fef68863ae47d4",
+   "chars": 36830,
+   "allowed_domain": true,
+   "flags": [
+    {
+     "kind": "AI 호출",
+     "excerpt": "o supply makeup fluid to the system, to act as an accumulator in concert with the PM a"
+    }
+   ]
+  },
+  {
+   "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+   "fetched_at": "2026-12-24T08:13:07+09:00",
+   "sha256": "8247bc1e56f9603f7de374f2d21e75473e635dc6504eaf13b999834ed9875a0e",
+   "chars": 389,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://ntrs.nasa.gov/citations/20000032541",
+   "fetched_at": "2026-12-24T08:13:32+09:00",
+   "sha256": "9f53b10fe42ff739045199775289108367c8ab6f7c697da632a04ead3272d72f",
+   "chars": 467,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
