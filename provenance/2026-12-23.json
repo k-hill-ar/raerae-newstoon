@@ -88,6 +88,46 @@
    "chars": 173,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "fetched_at": "2026-12-23T12:36:30+09:00",
+   "sha256": "412c08a535d15241fd3349788643ab01bb31549930e6f0c441fb190ac8f4f96c",
+   "chars": 646,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://scitechdaily.com/scientists-create-robots-that-glow-as-they-move-no-batteries-required/",
+   "fetched_at": "2026-12-23T12:36:30+09:00",
+   "sha256": "6ec199f1b73c8529ec00c5327a700ff916939f38608c8048fecdc6e71fffdcf1",
+   "chars": 299,
+   "allowed_domain": false,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/253?searchCategory=225&nscvrgSn=128583",
+   "fetched_at": "2026-12-23T12:36:30+09:00",
+   "sha256": "c416eec094dd4279dc83b316a2d4c79e5f036ed86b8cf186f3d06f53eb8d0d4e",
+   "chars": 193,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.illinois.edu/ultrasound-generates-intense-mechanoluminescence-researchers-report/",
+   "fetched_at": "2026-12-23T12:36:30+09:00",
+   "sha256": "3a357167b977659c844c816d94f4cd71593e9018cefda5fda4f894354d7c8e1b",
+   "chars": 130,
+   "allowed_domain": false,
+   "flags": []
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Triboluminescence",
+   "fetched_at": "2026-12-23T12:36:30+09:00",
+   "sha256": "1c06b2b6fa01c397e316d9c4fc0389f41a0071e1f2d3353e0ec042928615ed8a",
+   "chars": 204,
+   "allowed_domain": false,
+   "flags": []
   }
  ]
 }
