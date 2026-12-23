@@ -157,6 +157,110 @@
    "chars": 467,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120408617",
+   "fetched_at": "2026-12-24T08:42:25+09:00",
+   "sha256": "b209f7a8b20f125a888328d355143939081f8821ff95861881a0008d3073791c",
+   "chars": 1178,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/world/usa-canada/6396706",
+   "fetched_at": "2026-12-24T08:42:25+09:00",
+   "sha256": "4ef3cfd3f3a52ca78e253d7f51156e6af96fc4b402c06fa71f89ced455ecceab",
+   "chars": 728,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/world/usa-canada/6396706",
+   "fetched_at": "2026-12-24T08:42:25+09:00",
+   "sha256": "fe12b04abcb0cc63681626efcd7a648b7ed37604d2690655fa5e9d153a529609",
+   "chars": 796,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026120408617",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "b0ea26c75d12773d8f6f041b22cb8490f05f9c0ea592495cac491809ae4453c0",
+   "chars": 1102,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/amp/world/usa-canada/6015130",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "58920461f2e3e343133c4dcee94c797b3dffe9cab2012914e1398ca887af5f1c",
+   "chars": 430,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201912241480331684",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "23719d4632156995bf90a3b1119f2078d63938c9e0d121bec0bc968b1118cc88",
+   "chars": 645,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007474680",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "427df77670bbe098dec1164618e5c386926a4797ab40d02cc185c7334ca8614e",
+   "chars": 1121,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/life-culture/general-cultural/6338466",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "1029ae8bef49ac5c11dec99376ceeeb9854bf04e0ec96aeea513ba93e5f1b853",
+   "chars": 283,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202408212044025",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "80d5c74b6f9f9cc3c141cbfaf70c903d9499adf1d7ef5b8fcf58698d98f8f5e4",
+   "chars": 618,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0104_202512202213053180",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "f8d5d981ee4f18c2cb6c42b022cf653e8dbe6917ac8a254e4bc2bc7d39fd65a7",
+   "chars": 1057,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.jpl.nasa.gov/news/radar-love-asteroid-detection-and-science/",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "1027eb129599d8e2f27ff91f6f70b1ac0666df81320cc1392b4fb418ed8a2574",
+   "chars": 1610,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/201212261203001",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "fd6e9a8033441e4ec2c5696b3b9e1463edb63b7d4f46846bb864f1fa3053623d",
+   "chars": 538,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/mission/cassini/spacecraft/cassini-orbiter/radio-detection-and-ranging/",
+   "fetched_at": "2026-12-24T08:42:26+09:00",
+   "sha256": "d5d9bb937c9446bf98edbbd0a41d4c3504fdf5ab69ccfc4d4292d0dd60c9e01d",
+   "chars": 2016,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
