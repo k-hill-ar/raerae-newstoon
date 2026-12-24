@@ -176,6 +176,22 @@
    "chars": 192,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "fetched_at": "2026-12-25T08:38:19+09:00",
+   "sha256": "5dbd48c467838804ee8990d5c6b3d468f56cd4097637b3fd6c34fec9dafa3a78",
+   "chars": 599,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/world/usa-canada/6398625",
+   "fetched_at": "2026-12-25T08:38:19+09:00",
+   "sha256": "14e9a0313fb1ee001a224a9072d35779e3b85c90fba900f4d3883eeada3511ab",
+   "chars": 166,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
