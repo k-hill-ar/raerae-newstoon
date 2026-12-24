@@ -96,6 +96,86 @@
    "chars": 190,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261224_0003923397",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "972ca15840491e95ca1a4a0c6bb59434a10bcbc6367e6d70be24526d6696809e",
+   "chars": 644,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "b876983b97466c2515be79d0bfcf6fbcff058fcb9c006e1fd71179bdb884cc77",
+   "chars": 252,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/overseas-baseball/6398083",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "5e3737aa2e8e1eea2577da251075256c01196bdb0462f5853dd7ff2e63f51009",
+   "chars": 109,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202209272209005",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "419d5e8ad4c3172f135a70505b68df885b781e86223701a718c621d9410faccb",
+   "chars": 80,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=551645",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "c06468732c69a61d12c779ae77579108a5242d4fa6b9a495e9086065a52e5389",
+   "chars": 114,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201607081819894079",
+   "fetched_at": "2026-12-25T08:12:13+09:00",
+   "sha256": "a595c0f2235784caf7f745b716b63d9658e71cc181431319f60ebf743df2a714",
+   "chars": 79,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201608190955863049",
+   "fetched_at": "2026-12-25T08:12:14+09:00",
+   "sha256": "92bafe2300d10c16fc8199a3363413aca6c4e707031f47ef2dd44eec44e35206",
+   "chars": 53,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201909290740739377",
+   "fetched_at": "2026-12-25T08:12:14+09:00",
+   "sha256": "4ba75ddc51497db5142231a8084f3bd77d0432a4ec459028f7e3c11646c49733",
+   "chars": 74,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/201911150959001",
+   "fetched_at": "2026-12-25T08:12:14+09:00",
+   "sha256": "8bf14c7d273147b1b1e9d43e209a015586ef9c7dc1cc2ce5e7c0069da58fa8d2",
+   "chars": 56,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2007/07/070709131254.htm",
+   "fetched_at": "2026-12-25T08:12:14+09:00",
+   "sha256": "6a9f0784ed7d513a7c94f44c3b5cf1f77f791c72450e3303ae7f3701789b9c03",
+   "chars": 192,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
