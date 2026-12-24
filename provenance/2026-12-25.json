@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-25",
+ "sources": [
+  {
+   "url": "https://www.khan.co.kr/article/202612241053001/",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "e8630d055d1fa685688a02a030c4b6820c355aaff5d7df6c56a7c1d52e48489f",
+   "chars": 394,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261223_0003921592",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "2ce7e4327c7ffeb742e01e5ed034c8fc973a1102c93da8cefb24f08c578eb3e4",
+   "chars": 308,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/world/usa-canada/6398625",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "6846e1e3a0343af51f05e614a1e457530a1a5a530cd33ed4b698e779bf455623",
+   "chars": 190,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "aa4ac6e2cdbabb7720ff7a3ef670b772a930603907106eae26fbe9cefd37d7cf",
+   "chars": 647,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261224_0003923397",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "3ed8c8200436ebd187d7d8f8a70010dbb4ac774fac148153b304df7e1a1074a8",
+   "chars": 377,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "8705f6b4c582bb498999fdd961bb411a83c07027e7b5328b8d1e77550b549a7a",
+   "chars": 246,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/overseas-baseball/6398083",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "fb275de365c897c50eb7e6862d4da39ff7e3257f8bb3c0505f5f5086efae0bfb",
+   "chars": 141,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261222001080",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "f85d984fdf84f54d0d9820ecf5cf2afcec682ebd26acd87548faa4a61743579e",
+   "chars": 286,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905081",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "a9eba6c206948f6408b62626e1f38fdc68f99973f38e07ac7c78b3500cd82d24",
+   "chars": 568,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/trend/6387965",
+   "fetched_at": "2026-12-25T07:40:50+09:00",
+   "sha256": "c600efe4dd0433244399fdd0e8d128a2534382f488903d6cebf6a2c31a387a75",
+   "chars": 188,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://en.sedaily.com/economy/2026/12/14/strawberry-prices-halve-in-a-month-as-winter-supply-swells",
+   "fetched_at": "2026-12-25T07:40:51+09:00",
+   "sha256": "522ab29cd50fe6764f88869008993a96c32f6c8d06ec5fdfab581b5afc84ecb3",
+   "chars": 402,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122263747",
+   "fetched_at": "2026-12-25T07:40:51+09:00",
+   "sha256": "370783781754db02d0fe65e3e03995edb771509d43f91a44fd4bdc51d6069008",
+   "chars": 190,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}

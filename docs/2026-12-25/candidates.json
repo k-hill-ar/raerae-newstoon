@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-25",
+  "candidates": [
+    {
+      "emoji": "🦢",
+      "group": "동물·식물",
+      "title": "길 잃은 북미 기러기, 파주에서 첫 발견!",
+      "summary": "북미에 사는 철새 작은흰기러기 1마리가 12월 11~13일 겨울 철새 조사 때 경기 파주 공릉천에서 발견됐다. 우리나라에서 확인된 것은 처음이며, 국립생물자원관은 평소 다니던 길을 벗어난 '길 잃은 새'로 보고 있다.",
+      "hook": "캐나다에서 태어나 미국·멕시코로 가는 새가 왜 한국에? 비슷하게 생긴 흰기러기와는 부리와 몸집을 비교해 구별했어요.",
+      "sources": [
+        "https://www.khan.co.kr/article/202612241053001/",
+        "https://www.newsis.com/view/NISX20261223_0003921592"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🎄",
+      "group": "우주·천문",
+      "title": "우주에 뜬 크리스마스트리! 아기 별이 반짝",
+      "summary": "미국 항공우주국(NASA)이 12월 24일 크리스마스트리를 닮은 성단 NGC 2264 사진을 소개했다. 지구에서 약 2,500광년 떨어져 있고, 트리 장식처럼 보이는 별들은 나이가 약 100만~500만 살이다.",
+      "hook": "500만 살인데 아기 별이라고요? 태양은 약 45억 살! 초록색은 진짜 색이 아니라 보기 쉽게 입힌 색이에요.",
+      "sources": [
+        "https://www.news1.kr/world/usa-canada/6398625",
+        "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "류현진, 메이저리그 평생 입장권 받았다!",
+      "summary": "한화 류현진이 메이저리그 정규시즌 경기를 평생 무료로 볼 수 있는 '골드 패스'를 받아 12월 24일 공개했다. 메이저리그 등록 기간 8년 이상을 채운 선수가 받으며, 함께 가는 1명도 무료다.",
+      "hook": "이 카드 한 장이면 메이저리그 30개 구장이 평생 무료! 하지만 포스트시즌에는 쓸 수 없고 남에게 줄 수도 없어요.",
+      "sources": [
+        "https://www.newsis.com/view/NISX20261224_0003923397",
+        "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581",
+        "https://www.news1.kr/sports/overseas-baseball/6398083"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚽",
+      "group": "야구·스포츠",
+      "title": "이강인 2년 연속 '올해의 선수'!",
+      "summary": "이강인이 12월 22일 대한축구협회 시상식에서 2년 연속 남자 올해의 선수로 뽑혔다. 연속 수상은 기성용, 손흥민에 이어 세 번째다. 여자 올해의 선수 김혜리는 만 36세로 역대 최고령 수상자가 됐다.",
+      "hook": "처음 상을 받은 36세 김혜리 선수의 끈기! 기자단과 전문가 점수를 합쳐 뽑는 방법도 재미있어요.",
+      "sources": [
+        "https://www.newspim.com/news/view/20261222001080",
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008905081"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🍓",
+      "group": "경제·생활",
+      "title": "크리스마스 딸기, 작년보다 싸진 까닭은?",
+      "summary": "12월 중순 딸기 500g 평균 소매가격이 약 1만 원으로 지난해 같은 때보다 약 17% 내렸다. 날씨가 도와 딸기가 잘 자라면서 시장에 나오는 양이 늘어난 영향이다.",
+      "hook": "딸기가 많아지면 왜 값이 내려갈까? 케이크 위 딸기로 배우는 수요와 공급 이야기예요.",
+      "sources": [
+        "https://www.news1.kr/economy/trend/6387965",
+        "https://en.sedaily.com/economy/2026/12/14/strawberry-prices-halve-in-a-month-as-winter-supply-swells",
+        "https://www.hankyung.com/article/2026122263747"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}
