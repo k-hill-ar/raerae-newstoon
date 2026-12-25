@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "candidates": [
+    {
+      "emoji": "💰",
+      "group": "경제·생활",
+      "title": "새해부터 1시간 일하면 최소 1만 700원!",
+      "summary": "2027년 1월 1일부터 최저임금이 시간당 1만 700원이 된다. 올해 1만 320원보다 380원(3.7%) 오른 금액이다.",
+      "hook": "최저임금은 왜 있을까요? 일하는 사람과 가게 주인의 마음을 둘 다 생각해 봐요!",
+      "sources": [
+        "https://www.news1.kr/economy/employment-labor/6249119",
+        "https://www.hankyung.com/article/2026071554291"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🐋",
+      "group": "동물·식물",
+      "title": "고래 1만 6천 마리, 북극 바다 맛집에 모였다!",
+      "summary": "2024년 여름 그린란드 동쪽 바다를 찾은 수염고래가 약 1만 6천 마리로 추정됐다. 바다가 따뜻해져 얼음이 줄고, 먹이 물고기인 열빙어가 옮겨 온 영향으로 연구진은 본다.",
+      "hook": "예전엔 거의 안 보이던 혹등고래가 왜 몰려왔을까요? 원래 살던 일각고래는 괜찮을까요?",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "박동원 떠난 LG, 새 안방마님은 23살 이주헌?",
+      "summary": "LG 주전 포수 박동원이 두산과 4년 최대 50억 원에 계약했다. LG에서는 23살 이주헌이 새 주전 포수 후보로 꼽히고, 베테랑 김민식도 힘을 보탠다.",
+      "hook": "포수는 왜 '안방마님'이라고 부를까요? LG 팬이라면 새 포수를 응원해요!",
+      "sources": [
+        "https://www.osen.co.kr/article/G1112927568",
+        "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026069"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🌅",
+      "group": "날씨·계절",
+      "title": "붉은 양의 해, 서울 첫 해는 아침 7시 47분!",
+      "summary": "2027년 1월 1일 서울의 첫 해는 오전 7시 47분에 뜰 것으로 예상된다. 서울의 산과 공원 15곳에서 해맞이 행사가 열린다.",
+      "hook": "양 인형 탈을 쓰고 사진도 찍고, 집에서는 게임으로 해맞이도 할 수 있어요!",
+      "sources": [
+        "https://www.khan.co.kr/article/202612221401001/",
+        "https://www.koreatimes.co.kr/lifestyle/people-events/20261222/seoul-to-host-new-years-sunrise-events-at-15-mountains-parks",
+        "https://www.news1.kr/local/seoul/6394795"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🪐",
+      "group": "우주·천문",
+      "title": "별이 자석 힘으로 행성의 공기를 빨아들인다!",
+      "summary": "허블 우주망원경이 약 140광년 떨어진 해왕성 크기 행성에서 빠져나온 수소가 별 쪽으로 흘러가는 모습을 포착했다. 연구진은 별의 자기장이 가스를 끌어간다고 설명한다.",
+      "hook": "별에도 자석 같은 힘이 있대요! 공기를 빼앗긴 행성은 어떻게 될까요?",
+      "sources": [
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    }
+  ]
+}

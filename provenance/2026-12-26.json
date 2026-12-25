@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-26",
+ "sources": [
+  {
+   "url": "https://www.news1.kr/economy/employment-labor/6249119",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "bb54d6938d6caaae77e2f2b3c5e21cccef7ad926f20975782c1c571265db0e1f",
+   "chars": 255,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026071554291",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "d82572c115aaf7ae15927e1ba12c8ba748b96e7941b051484de293c3fa43ea22",
+   "chars": 321,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "62eb1016702cc42bd59908b7375976abfd745ba3fa4e7d14db9a7e1b1a978dcd",
+   "chars": 1014,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.osen.co.kr/article/G1112927568",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "f0798ce00195c21bcff79e853e188b9ed7ffe330754be7786bc1f585659e7ef5",
+   "chars": 413,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026069",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "8b1bfcd27f95bafc3fc70c1e89d7be8dbc915be2d2aeb0a64c306d539d7f7c51",
+   "chars": 308,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612221401001/",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "59cb6d0281959512dba7f1c2d5d4bf93e65a0554f6e15fe168cac53087778302",
+   "chars": 302,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261222/seoul-to-host-new-years-sunrise-events-at-15-mountains-parks",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "7a6912a194e416aca83314965374c53a425bd56f7f5847acbeefda0fb30a3679",
+   "chars": 464,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/seoul/6394795",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "6be2738d7aa4e68eeddbd79f4d2fae567bd7f9eef9be76e8546d9f4b8c560d7f",
+   "chars": 170,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "fetched_at": "2026-12-26T07:41:16+09:00",
+   "sha256": "2b550fe6e284993e1e01d149a8200d90471b00c56fd3580a165558f8c8e652ac",
+   "chars": 719,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
