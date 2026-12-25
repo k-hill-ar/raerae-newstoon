@@ -72,6 +72,110 @@
    "chars": 719,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/employment-labor/6249119",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "6fa7db0901ab9359240f930c3b8e51b035190c189aa996216f4e38438b2da46c",
+   "chars": 196,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026071554291",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "de385a26e571ce721fae201e33d62f0611b5666f31ebe9705fb297ff861df52f",
+   "chars": 267,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202608050952001",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "119e2ecf0ef75aa76ed90e1dbb7f9ed85ce863e3efae96417416b0e6dc7584c2",
+   "chars": 204,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20160628_0014182302",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "c4f76b821bb3335fe30a08dd9b6dc790b5672cc418136ba9902de52eb771ecec",
+   "chars": 150,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/201511271606001",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "3d81d21499f9167d3b5e19e26595443807dc6bc8907db552d6df952e4a795951",
+   "chars": 125,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sedaily.com/NewsView/1RUGP1XXMB",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "dba5e8d963e8952695ce4948702d468c59b4e5b817a74e96eb4f0371439efd42",
+   "chars": 41,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0102_201512071645362608",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "bbc242dca0420f6551dba62ff36c5466b1bc9713b09c50c9938aea23003c82a0",
+   "chars": 76,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0102_202603241117013572",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "167bb1049a614c5a189e6a3025f9bf5e378cec90ce6b37742fba677c91ab5dcd",
+   "chars": 141,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/trend/6057724",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "2b146731afa7db0ef9cc8f08da394c143f186e81ec82de4cc0935e8ae74b4ad2",
+   "chars": 98,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=795852",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "f2c81fd66644f5fd11327e2aff5bb83477acb087df2cf65752dec25943288095",
+   "chars": 109,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20260129000384",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "039bd635ce897c0a76ebb2cc0222b678fd8ca8e20ef9b47b87b05fc0832acdb6",
+   "chars": 94,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026062948711",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "d422e8f929d9a63122a6470c9cf9b5abc151117187ab3b5ef5d53f7317a1af76",
+   "chars": 123,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201407032080418003",
+   "fetched_at": "2026-12-26T08:12:47+09:00",
+   "sha256": "bd711cd5d164f62a96d6e1e1945f7b6d9fbaa81fe9ed8dd7756b4e1eb3d854a8",
+   "chars": 93,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
