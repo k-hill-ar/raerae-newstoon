@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "candidates": [
+    {
+      "emoji": "🦅",
+      "group": "동물·식물",
+      "title": "독수리 오는 김해 화포천, 세계가 지킨다!",
+      "summary": "경남 김해 화포천습지가 국내 28번째 람사르습지(국제적으로 중요한 습지)로 등록됐다. 멸종위기 야생생물 25종을 포함해 생물 1,220종이 사는 곳이다.",
+      "hook": "질퍽질퍽한 땅을 왜 세계가 함께 지킬까요? 습지가 철새와 동물에게 어떤 집인지 알아봐요!",
+      "sources": [
+        "https://www.khan.co.kr/article/202612241133011/",
+        "https://www.newspim.com/news/view/20261223001152",
+        "https://www.khan.co.kr/article/202612151440001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🏸",
+      "group": "야구·스포츠",
+      "title": "배드민턴 21점이 15점으로! 안세영의 새 도전",
+      "summary": "2027년 1월 4일부터 배드민턴 국제대회의 한 게임 점수가 21점에서 15점으로 줄어든다. 2006년 뒤 약 20년 만의 변화다. 안세영은 올해 73승 2패를 기록했다.",
+      "hook": "게임이 짧아지면 누가 유리할까요? 야구가 9회가 아니라 6회까지라면 어떨지 상상해 봐요!",
+      "sources": [
+        "https://www.osen.co.kr/article/G1112927444",
+        "https://www.newspim.com/news/view/20260426000120",
+        "https://www.news1.kr/sports/general-sport/6387045",
+        "https://www.newspim.com/news/view/20261212000028"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🔭",
+      "group": "우주·천문",
+      "title": "별빛을 1,000만분의 1로! 숨은 행성 찾기",
+      "summary": "NASA는 로만 우주망원경의 별빛 가리개 장치가 별빛을 1,000만분의 1보다 더 어둡게 줄였다고 12월 22일 밝혔다. 밝은 별 옆의 어두운 행성을 직접 찍기 위한 기술이다.",
+      "hook": "눈부신 야구장 조명을 손으로 가리면 공이 보이죠? 우주망원경도 별빛을 가리고 행성을 찾아요!",
+      "sources": [
+        "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+        "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🔔",
+      "group": "문화·세계",
+      "title": "새해를 여는 종소리, 왜 33번 칠까?",
+      "summary": "12월 31일 자정 서울 보신각에서 제야의 종이 33번 울린다. 양궁 선수 김우진과 오랫동안 봉사한 시민 등 12명이 종을 치는 사람으로 뽑혔다.",
+      "hook": "10번도 100번도 아니고 왜 하필 33번일까요? 내가 종 칠 사람을 뽑는다면 누구를 뽑을까요?",
+      "sources": [
+        "https://www.news1.kr/local/moi/6397340",
+        "https://www.khan.co.kr/article/202612241115001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🥶",
+      "group": "날씨·계절",
+      "title": "서울 체감 영하 21도! 왜 더 춥게 느껴질까?",
+      "summary": "12월 26일 서울의 체감온도가 영하 20.8도까지 내려갔다. 27일 서울 아침 기온은 영하 12도로 예보됐고, 오후부터는 수도권 등 곳곳에 눈이 예보됐다.",
+      "hook": "온도계 숫자와 내 몸이 느끼는 추위는 왜 다를까요? 범인은 바로 바람이에요!",
+      "sources": [
+        "https://www.newspim.com/news/view/20261226000007",
+        "https://www.news1.kr/society/weather-disaster/6399048",
+        "https://www.khan.co.kr/article/202612262100001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

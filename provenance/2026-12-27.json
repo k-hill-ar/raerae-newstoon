@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-27",
+ "sources": [
+  {
+   "url": "https://www.khan.co.kr/article/202612241133011/",
+   "fetched_at": "2026-12-27T07:40:47+09:00",
+   "sha256": "ccfa61c8d6779832d23a40d120721acb0ab40db96b40b19796c9c0323b7f3eb1",
+   "chars": 430,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261223001152",
+   "fetched_at": "2026-12-27T07:40:47+09:00",
+   "sha256": "d8e5e6ad17920690a283dd606bee81ed98387103e2e65b39b1b886dda5bf3115",
+   "chars": 546,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/moi/6397340",
+   "fetched_at": "2026-12-27T07:40:47+09:00",
+   "sha256": "e7ec9110d64ee6795ead86308e91d69d2c53352cf1e2a168f6207158b7769f19",
+   "chars": 376,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612241115001/",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "42b7c59f31d5b962c4fc0245a78a4e8ed1ed3d5ad710c320ce79f7d328a46943",
+   "chars": 487,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "848cec5f46aefa781b6c1ad8d090f29dadadcfcd25d906c427d3f4df70208d9b",
+   "chars": 1494,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "2998232190867d691e8ebd37226d825592af8e8e7f88bbef1c7b73adad182877",
+   "chars": 1586,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.osen.co.kr/article/G1112927444",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "63e91fca2b13be76abdfa36f395dda4d3c3af05c3a344af795e474e12cea5abb",
+   "chars": 700,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261212000028",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "66511c68e548dfb9e946396b7331b8730edab0ce6e36ee4d4e855168e34fd33b",
+   "chars": 908,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20260426000120",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "90464c45309a15cf7ce5ec7ff6c2c6d1f8fa8f9f54d0a4ecbccaacd5787c489b",
+   "chars": 580,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/general-sport/6387045",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "893e75236ba754b0436ec94dc200cf204682c82ca86e73a27de2cc4ac353e67d",
+   "chars": 564,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612262100001/",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "2ddedf906c43dc6516b1af10ad4fca791ad80235cb0b2f79a57b114d18f64529",
+   "chars": 726,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/weather-disaster/6399048",
+   "fetched_at": "2026-12-27T07:40:48+09:00",
+   "sha256": "d559160f8ec66aff825478151f52b138ea64413e27bc164d00d7c3f130a5cc67",
+   "chars": 551,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261226000007",
+   "fetched_at": "2026-12-27T07:41:22+09:00",
+   "sha256": "84786bd53c420edb06c3cf2040827b33bbcc04a0bbb336140d21a83f3c89e247",
+   "chars": 1558,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "fetched_at": "2026-12-27T07:41:22+09:00",
+   "sha256": "86cf2458aa73cae3c1f691cc27c6839adaafee7de8c734d9494a761dd5cb2387",
+   "chars": 1554,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612151440001/",
+   "fetched_at": "2026-12-27T07:41:22+09:00",
+   "sha256": "48d9e2aa2eb506318ff590245c75d48f93bd64883ad333552392ac435373deaa",
+   "chars": 384,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
