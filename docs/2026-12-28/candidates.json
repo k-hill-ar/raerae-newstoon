@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-28",
+  "candidates": [
+    {
+      "emoji": "🥛",
+      "group": "환경",
+      "title": "새해부터 우유팩은 종이와 따로 버려요!",
+      "summary": "2027년 1월 1일부터 300가구 이상 등 규모가 큰 아파트에서는 우유팩·두유팩을 일반 종이와 따로 내놓아야 한다. 헹군 뒤 말리지 않고 납작하게 눌러 버리면 된다.",
+      "hook": "우유팩도 종이인데 왜 따로 버릴까요? 잘 모으면 화장지로 변신하는데, 2024년 재활용률은 약 14%뿐이었대요!",
+      "sources": [
+        "https://www.khan.co.kr/article/202612271220001/",
+        "https://www.hankyung.com/article/202612273963i"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "박동원 떠난 LG에 내야수 박지훈이 온다!",
+      "summary": "LG가 두산으로 옮긴 포수 박동원의 보상선수로 내야수 박지훈을 뽑았다고 12월 27일 발표했다. 박지훈은 올해 두산에서 114경기에 나와 타율 0.270을 기록했다.",
+      "hook": "내야도 외야도 척척! 여러 자리를 지키는 '유틸리티 선수'는 팀에 왜 소중할까요?",
+      "sources": [
+        "https://www.news1.kr/sports/baseball/6399427",
+        "https://www.newspim.com/news/view/20261227000107"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🛰️",
+      "group": "우주·천문",
+      "title": "보이저 1호, 한 달 만에 우주 소식을 보내다!",
+      "summary": "11월 14일부터 자료를 보내지 못하던 보이저 1호가 다시 과학 자료를 보내기 시작했다고 NASA가 12월 22일 밝혔다. 지구에서 약 259억 km 떨어져 있어 신호가 가는 데만 하루쯤 걸린다.",
+      "hook": "고장 난 곳이 259억 km 밖이라면 어떻게 고칠까요? 45년 전에 있었던 비슷한 고장이 힌트가 됐대요!",
+      "sources": [
+        "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+        "https://www.khan.co.kr/article/202611181916001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🪿",
+      "group": "동물·식물",
+      "title": "길 잃은 북미 기러기, 파주에서 첫 발견!",
+      "summary": "북아메리카에 사는 작은흰기러기 1마리가 경기 파주 공릉천 근처에서 국내 처음으로 확인됐다. 12월 11~13일 겨울 철새 조사 때 쇠기러기 무리와 함께 있었다.",
+      "hook": "캐나다와 미국을 오가던 새가 어쩌다 한국까지 왔을까요? 다른 기러기 무리에 섞인 한 마리를 어떻게 알아봤을까요?",
+      "sources": [
+        "https://nwww.newsis.com/view/NISX20261223_0003921592",
+        "https://www.khan.co.kr/article/202612241053001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🐑",
+      "group": "문화·세계",
+      "title": "2027년은 60년 만에 오는 '붉은 양의 해'!",
+      "summary": "2027년은 정미년, '붉은 양의 해'다. 양띠 해는 12년마다 오지만 붉은 양의 해는 60년에 한 번 온다. 서울 월드컵공원에는 억새로 만든 양 가족이 전시되고 있다.",
+      "hook": "양은 하얀데 왜 '붉은' 양일까요? 12와 60에 숨은 띠의 규칙을 찾아봐요!",
+      "sources": [
+        "https://www.newspim.com/news/view/20261221000770",
+        "https://www.khan.co.kr/article/202612271958005/",
+        "https://www.news1.kr/local/seoul/6390763"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

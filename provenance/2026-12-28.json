@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-28",
+ "sources": [
+  {
+   "url": "https://www.khan.co.kr/article/202612271220001/",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "d932bfcdf23048f5d7bd5c3944622356563cf9f0c04dad5538ec10b9e35fd142",
+   "chars": 328,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612273963i",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "2a8a8eaf9520686fb7325e8dced616dc5ba72581c905be8ab52ee4f25c01c5cb",
+   "chars": 281,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6399427",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "95a20f408fa3e532205a3b2afd38f9645913d753387529109c380060e9b1346e",
+   "chars": 174,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261227000107",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "1a9ba61b25e851d70b0adcf8815140aaf63f9a6a5c0bcee2ad6b85dae849a278",
+   "chars": 208,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "a71879107b07e736712b7ef64a0d15734e29bd6568bc3286b4228f225637def7",
+   "chars": 565,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202611181916001/",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "9b080e787bdf8aa215126750a46064c04a7a26fd454bf406a51afe7a49fe50e5",
+   "chars": 143,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://nwww.newsis.com/view/NISX20261223_0003921592",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "47fa4dbb8494e1c8fd170c4fd49b3c927071c5785772fc0f051159551fa12420",
+   "chars": 213,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612241053001/",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "26e24e012f6303ef4d5a11b904ed3b375aa341e60e47d90d90217bf447c477e2",
+   "chars": 184,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612271958005/",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "d31cb7c5094ba4fae3366bdccd7b833988c55797b62322df47fe6e3830a134f8",
+   "chars": 117,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261221000770",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "f6d0c3c9a87a795887cc9b1e1e45eecbca72199988553ebcdc30412d8773eb75",
+   "chars": 117,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/seoul/6390763",
+   "fetched_at": "2026-12-28T07:40:23+09:00",
+   "sha256": "52b0bbb158afa45029700f8ae9cd2f19c800e5b64b21893c45683078b3ceaae0",
+   "chars": 117,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
