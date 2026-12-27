@@ -184,6 +184,134 @@
    "chars": 114,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/seoul/6390763",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "ada9979057fbde5e4e0b10533df5ea36da56b5b4804869c1da7b9fe9060e4cad",
+   "chars": 440,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612271958005/",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "431b16b97c128e5bc53404d13adf631b1bcc6817f533b0df4ae8e495e46e7f50",
+   "chars": 895,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261221000770",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "3a321d94bfc57303508c080c4879c4b25ea386e26a027c8c3821816d06077db5",
+   "chars": 1239,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20110802/did-you-know-that-13",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "8a9d357cecc2d9055045b288519a595f11f4902e633a8fd1d6b435b501166d57",
+   "chars": 1693,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201412301697452875",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "17d56806d79f2f5c68822d7df242103e71dbcf4570604b8612db1b54c1c9b01d",
+   "chars": 424,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6390208",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "1b944ef0cdb664948ebd7556dde1e56a7574a87db89b3fab0440a6c94dcf001f",
+   "chars": 269,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreaherald.com/article/10980879",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "8d97389622f763af45e25b6e4604c2833d0e4a749033cfa4e8b11f313761667d",
+   "chars": 742,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sedaily.com/article/20109803",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "690c0f84eb19af07ebb460ab393a13b7faa2699aa698b7e0eeced149cec014ee",
+   "chars": 225,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/lifestyle/20141231/celebrating-the-year-of-the-sheep",
+   "fetched_at": "2026-12-28T08:41:59+09:00",
+   "sha256": "e45d2044afd87304acc9011b21ed8c4c80eb4de40e38364a21b63502fc635815",
+   "chars": 1739,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/seoul/6390763",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "7428a32ef812d66e15a442d95b36630be955dc18fb39f415484b0587c3db843b",
+   "chars": 382,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026121895121",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "d6c0ff932fb754fa88509396dd877e32f4ce9353a547e3c541699b5a650f71d3",
+   "chars": 238,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/201601152090636875",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "fd1e5780d5ba80f35b04559126c0e5d0bfefaba6172fad48573649c10dbe4b98",
+   "chars": 416,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/A2024010514140003758",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "f708bd0300bf1b604e3d40ce185d334790348bf48029002f3a3a0415b0bfc63f",
+   "chars": 502,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreaherald.com/view.php?ud=20141230000834",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "b33dac1b856a0d864d943ef7a306b2cba3cba3f4b6daecf65d685877a736c64d",
+   "chars": 2071,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/A2025012310210000583",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "340c9ec058346196f89857c0a12e46ca0aac1ff17390818d75e8e7e680c0018b",
+   "chars": 598,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20250103_0003020420",
+   "fetched_at": "2026-12-28T08:42:00+09:00",
+   "sha256": "67dbd1a41ff75d016ddcc2a1ba8672bc144d20288476e851b9755f54cb296ef8",
+   "chars": 322,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
