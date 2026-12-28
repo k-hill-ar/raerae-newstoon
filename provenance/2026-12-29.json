@@ -160,6 +160,142 @@
    "chars": 625,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201301181130795864",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "fb9285ca538317810bf24d97b71665a93d3024d1db457ec85ba5990bdddbf8ea",
+   "chars": 241,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0103_202301160817087038",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "f0611240e0b4e7e89788e9ee731078e643699384f16e88e712bc8162423179d2",
+   "chars": 965,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sedaily.com/NewsView/2H1R4CGSEF",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "4ddd956385ad12adee8a40f2b7807790416c58228a1b6af8c435d695379ac4f9",
+   "chars": 443,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://mobile.newsis.com/view/NISX20171210_0000171828",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "59729aacf038a1776b952df4881eecd3d5bd79ca01df8b5beed675e317f69a1c",
+   "chars": 709,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencetimes.co.kr/news/%EB%88%88-%EC%98%A4%EB%A9%B4-%EC%99%9C-%EC%97%BC%ED%99%94%EC%B9%BC%EC%8A%98%EC%9D%84-%EB%BF%8C%EB%A6%B4%EA%B9%8C/",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "646e9db53f827e01776c76b5b487c8db3a50eb6cbeb0bbd5680afd1560735ac3",
+   "chars": 572,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://mobile.newsis.com/view/NISX20250123_0003044623",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "add24d5af3c05b6f0388143cc2ce5690835be59dc076b74cef1fea06cab71490",
+   "chars": 729,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202001191635001",
+   "fetched_at": "2026-12-29T08:12:04+09:00",
+   "sha256": "747fd7227d30f3aa3cda1694028bd849152cbdfce6aa064d85480a4e55aaa75c",
+   "chars": 724,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2016/12/161212155959.htm",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "611a0ae885b214e75e23da56f4d91c3357eec652eb6854a3209974a0e358a10f",
+   "chars": 2053,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://mobile.newsis.com/view.html?ar_id=NISX20131230_0012626872",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "a31d042805bb134e87160c719c7f5f6bab6a49c51a4fd91802681cbf4970a76f",
+   "chars": 659,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/weather-disaster/6400981",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "72d181d412b7a4fa74a78ac85b1fb14eb5eb24960c33b3691b79c0bd7fe83e9a",
+   "chars": 323,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/environment/6399706",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "cf6f8f522450efcc761bd6561668ed2e5e4c2ac6ebd43955db622f96437641f3",
+   "chars": 448,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612280703001/",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "b12200c957f4720c1ac44ad9f81b5dcf6c37c8cd0faabb030be586eb25801b90",
+   "chars": 634,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007487372",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "f193bfdf70128e86453d57dc5bfcdb8cb40ca636d40a139d76fa406298c2756a",
+   "chars": 346,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261228000587",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "76527c681a6f7a9317b7ec45cf50c187add5cd58c79712b06a195b1a09150f80",
+   "chars": 552,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2015/12/151208132154.htm",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "1d3b4efc4ff5e972a25a9fd24d3e4c84a1ca7201ce8aa12f039bbf525d48417d",
+   "chars": 1644,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/weather-disaster/6399776",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "d218700340a6e78b52e14675d35833f753b241f76faa24a6d4c23b946e3d7055",
+   "chars": 345,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261222000298",
+   "fetched_at": "2026-12-29T08:12:05+09:00",
+   "sha256": "7b751ca32c06b341f3dbab71f900b90117613d2bc7acc1ac13841fb413f74280",
+   "chars": 762,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
