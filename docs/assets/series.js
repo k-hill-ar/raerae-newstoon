@@ -1,4 +1,4 @@
-/* 묶음 특별편(날짜 잠금) 공용: gifted.js 다음에 불러온다. 잠금·비밀번호·재생 기능은 gifted.js 것을 그대로 쓴다. */
+/* 묶음 특별편(날짜 잠금) 공용: gifted.js 다음에 불러온다. 잠금·비밀번호는 gifted.js 것을 그대로 쓰고, 만화 움직임은 쓰지 않는다. */
 function seriesGate(cfg) {
   const app = document.getElementById('app');
   function reveal(early) {
@@ -10,7 +10,6 @@ function seriesGate(cfg) {
       app.prepend(tag);
     }
     (new Function(giftedDecode('ep-js')))();
-    initPlayer();
     if (document.getElementById('saveComic')) setupSave(cfg.slug);
   }
   if (giftedIsOpen(cfg.date)) return reveal(false);

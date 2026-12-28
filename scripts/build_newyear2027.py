@@ -54,7 +54,6 @@ def page(ep, body, js, nxt):
   <section id="comic" aria-label="8컷 만화">
     <div class="comic-title">🎍 에이든 &amp; 라이언의 새해 특별편 ⚡</div>
     <div id="panels"></div>
-    <div class="replay"><button type="button" class="alt" id="replay">▶ 만화 처음부터 다시 보기</button></div>
   </section>
 </div>
 """
@@ -69,11 +68,11 @@ def page(ep, body, js, nxt):
 {FONTS}
 <link rel="stylesheet" href="../../assets/newstoon.css">
 <link rel="stylesheet" href="../../assets/gifted.css">
-<style>.nar,.b{{word-break:keep-all}}</style>
+<style>.nar,.b{{word-break:keep-all}}#capture *{{animation:none!important}}</style>
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js"></script>
 <script src="../../assets/newstoon.js"></script>
 <script src="../../assets/gifted.js"></script>
-<script src="../../assets/series.js"></script>
+<script src="../../assets/series.js?v=2"></script>
 </head>
 <body>
 <div class="wrap" id="app"><noscript>이 페이지를 보려면 자바스크립트를 켜 주세요.</noscript></div>
