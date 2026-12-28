@@ -66,6 +66,8 @@ def load():
     for meta_path in sorted(DOCS.glob("20*/meta.json")):
         slug = meta_path.parent.name
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        if slug.endswith("-ny"):  # 새해 특별편 그림 폴더: 목록에 넣지 않는다
+            continue
         changed = False
         if meta.get("group") not in GROUP_NAMES:
             meta["group"] = group_of(meta.get("category", ""))

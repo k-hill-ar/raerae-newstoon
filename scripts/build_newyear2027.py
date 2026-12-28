@@ -85,6 +85,24 @@ def page(ep, body, js, nxt):
 """
 
 
+def image_folder(ep, nn):
+    """Codex 그림 폴더(docs/SLUG): 특별편으로 보내는 페이지와 디스코드 링크용 meta. `-ny` 폴더는 build_archive.py 가 목록에 넣지 않는다."""
+    d = ROOT / "docs" / ep["img"]
+    bad = guard.validate_prompts(json.loads((d / "image-prompts.json").read_text(encoding="utf-8")), ep["img"])
+    if bad:
+        sys.exit(f"⛔ {ep['img']} 그림 설명서\n - " + "\n - ".join(bad))
+    meta = {"date": ep["date"], "title": f"{ep['title']} {ep['em']}", "category": "🎍 새해 특별편", "special": True}
+    (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False) + "\n", encoding="utf-8")
+    to = f"../newyear2027/{nn}/"
+    (d / "index.html").write_text(f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>래래 뉴스툰 2027 새해 특별편</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../assets/newstoon.css"></head>
+<!-- 만화 대사는 newyear2027-src/{nn}.js 에 있다 -->
+<body><div class="wrap"><section class="card"><h1>🎍 새해 특별편 {ep['no']}화</h1><p><a href="{to}">👉 만화 보러 가기</a></p></section></div></body></html>
+""", encoding="utf-8")
+
+
 def index(eps):
     css = re.search(r"<style>.*?</style>", (ROOT / "docs/gifted/index.html").read_text(encoding="utf-8"), re.S).group(0)
     items = "\n".join(f"""  <a class="item" href="{ep.get('link') or format(ep['no'], '02d') + '/'}" data-date="{ep['date']}" data-title="{html.escape(ep['title'] + ' ' + ep['em'])}">
@@ -130,6 +148,8 @@ def main():
         d = OUT / nn
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(ep, body, shared + "\n" + js, eps[i + 1] if i + 1 < len(eps) else None), encoding="utf-8")
+        if ep.get("img"):
+            image_folder(ep, nn)
         n += 1
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "index.html").write_text(index(eps), encoding="utf-8")

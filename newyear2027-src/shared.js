@@ -33,3 +33,6 @@ const ending = (no, name, color, line, c1 = '#ffe14d', c2 = '#fff8d6') => ({ svg
 const L = (t, w = 46, x = 1, y = 1, k = 'box t-bl') => `<div class="b ${k}" style="left:${x}%;top:${y}%;width:${w}%">${t}</div>`;
 const R = (t, w = 48, y = 1, k = 'box t-br') => `<div class="b ${k}" style="left:${99 - w}%;top:${y}%;width:${w}%">${t}</div>`;
 const nar = (t, w, x = 1, y = 1) => `<div class="nar" style="left:${x}%;top:${y}%;width:${w}%">${t}</div>`;
+/* 이미지개선편: docs/SLUG/img/pN.jpg 가 있으면 그 그림을 컷 위에 덮는다. 없으면 원래 SVG가 보인다.
+   컷의 over(글자·도감 카드 등 정확해야 하는 것)는 그림이 있을 때만 그 위에 얹는다. */
+const withImg = (slug, panels) => panels.map((p, i) => { const [w, h] = p.half ? [200, 300] : p.size === 'wide' ? [400, 200] : p.size === 'big' ? [400, 340] : [400, 300]; return Object.assign({}, p, { svg: p.svg + `<image href="../../${slug}/img/p${i + 1}.jpg" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" onerror="this.nextElementSibling.remove();this.remove()"/><g>${p.over || ''}</g>` }); });
