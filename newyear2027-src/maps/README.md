@@ -1,3 +1,6 @@
-4화 4·5컷 지도 계산. 해안선은 Natural Earth(npm `world-atlas`), 햇빛 경계는 해 고도 −0.833°(해발 0m)를 기준으로 했다.
-`sun.json`은 2027-01-01 7:26·7:31·7:47(한국 시각)에 해가 바로 위에 있는 곳의 경도·위도(PyEphem 계산).
-다시 만들기: `npm i d3-geo topojson-client world-atlas` → `node gen.mjs` → `python3 thin.py` → `consts.js` 내용을 `../04.js`에 넣는다.
+# 4화(첫 해돋이) 4·5컷 지도
+
+- 해안선은 Natural Earth(npm `world-atlas`), 햇빛 경계는 해 고도 −0.833°(해발 0m) 기준이다. 계산 도구는 `scripts/geo_paths.mjs`.
+- `../04.js`의 `LAND·KOREA·NIGHT·KR·JP·N726·N731·N747`이 계산한 선이다.
+- `p4-base.png`(1600×1200), `p5-base.png`(1250×1000): Codex가 따라 그릴 **밑그림**. 위치를 바꾸면 위에 얹는 선과 이름표가 어긋난다.
+- 페이지가 그림 위에 얹는 것: 밤 그늘, 낮밤 경계, 햇빛·자전 화살표, 해돋이 선, 점, 이름표. 그래서 밑그림과 완성 그림에는 이것들이 없어야 한다.
