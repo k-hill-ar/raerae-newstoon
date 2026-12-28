@@ -33,5 +33,15 @@
   "hash": "stock:ending-a",
   "model": "stock",
   "stock": "ending-a"
+ },
+ "p4": {
+  "hash": "dfa8f2fc2ec25a43",
+  "model": "codex",
+  "ratio": "4:3"
+ },
+ "p5": {
+  "hash": "4f8af15c87719447",
+  "model": "codex",
+  "ratio": "5:4"
  }
 }
