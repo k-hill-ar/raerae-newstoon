@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-29",
+  "candidates": [
+    {
+      "emoji": "🧊",
+      "group": "날씨·계절",
+      "title": "눈 그치자 꽁꽁! 숨은 얼음 '도로 살얼음'",
+      "summary": "12월 27~28일 곳곳에 눈이 내린 뒤, 29일 아침 최저기온이 영하 12도까지 내려갈 것으로 예보됐다. 내린 눈이 밤사이 얼어붙어 빙판길과 도로 살얼음을 조심해야 한다.",
+      "hook": "눈은 그쳤는데 왜 길은 더 미끄러워질까요? 눈에 잘 안 보이는 얼음을 찾아내는 탐정이 되어 봐요!",
+      "sources": [
+        "https://www.newspim.com/news/view/20261228000587",
+        "https://www.news1.kr/society/environment/6399706",
+        "https://www.khan.co.kr/article/202612280703001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🚀",
+      "group": "우주·천문",
+      "title": "아르테미스 3호 로켓, 거북이걸음으로 출발!",
+      "summary": "NASA가 12월 28일 아르테미스 3호 로켓의 아랫부분을 발사대로 옮기기 시작했다. 약 6.4km를 가는 데 최대 12시간이 걸리며, 1월 6일 연료 넣기 시험을 할 계획이다.",
+      "hook": "우주로 날아갈 로켓이 왜 사람 걸음보다 느리게 갈까요? 윗부분도 우주선도 없이 먼저 시험하는 까닭은 뭘까요?",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+        "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🏐",
+      "group": "야구·스포츠",
+      "title": "'기록의 여왕' 황연주, 31일 마지막 인사",
+      "summary": "여자배구 황연주의 은퇴식이 12월 31일 수원체육관에서 열린다. 황연주는 남녀 통틀어 V리그에서 처음으로 5,000득점을 넘었고, 서브 득점 461개로 여자부 역대 1위다.",
+      "hook": "22년 동안 뛰며 쌓은 서브 득점이 461개! 한 번에 되지 않는 큰 기록은 어떻게 만들어질까요?",
+      "sources": [
+        "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027256",
+        "https://www.news1.kr/sports/volleyball/6400451",
+        "https://sports.khan.co.kr/article/202612281516003/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🤖",
+      "group": "과학·기술",
+      "title": "연기 속에서도 길 찾는 로봇, 최고혁신상!",
+      "summary": "KAIST 교수가 세운 회사 밀리트랙이 세계적인 기술 전시회 CES 2027에서 최고혁신상을 받았다. 먼지나 연기로 앞이 안 보여도 전파로 로봇의 위치를 알아내는 장치다.",
+      "hook": "카메라 눈이 가려진 로봇은 어떻게 자기 자리를 알까요? 빛 대신 전파를 쓰는 비밀을 알아봐요!",
+      "sources": [
+        "https://www.hankyung.com/article/202612286832i"
+      ],
+      "rejected_sources": [
+        "https://www.mt.co.kr/future/2026/12/28/2026122808375518546"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "출처 허용 목록 밖 도메인(www.mt.co.kr) → 제외",
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    },
+    {
+      "emoji": "🌳",
+      "group": "동물·식물",
+      "title": "35살 완도수목원, 국립수목원으로 변신!",
+      "summary": "1991년 문을 연 전남 완도수목원이 12월 31일 운영을 마친다. 그 자리에 따뜻한 지역의 식물을 지키고 연구하는 국립완도난대수목원이 2031년 문을 열 예정이다.",
+      "hook": "겨울에도 잎이 푸른 숲이 우리나라에 있다고요? 동백나무와 붉가시나무가 사는 따뜻한 숲을 만나 봐요!",
+      "sources": [
+        "https://www.newspim.com/news/view/20261228000240",
+        "https://www.khan.co.kr/article/202612041456001/",
+        "https://www.news1.kr/local/gwangju-jeonnam/6373852"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

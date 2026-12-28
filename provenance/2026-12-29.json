@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-29",
+ "sources": [
+  {
+   "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "6dc6d2ac2f73bd5a22e7949a9b6bf3a223c3c64cd8097053a91998183e9a7c87",
+   "chars": 1205,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612286832i",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "4a4ed971896e71642ac45b2a893c21eaa52c08f59e671fad187838aae14140dc",
+   "chars": 769,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/environment/6399706",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "9f6ff1433266f8c0ee7ecece03dde61009c2e1e494a8749a955f097c03b0a93c",
+   "chars": 544,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261228000587",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "b08991ccbaf975b8e660c1298ed1eb13cbe6be8ce02b29095805797fee519ebc",
+   "chars": 818,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6398782",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "1a71cc361a4d562115849c1fae7bfbb9462585265e9b79afb403ead12b598b4a",
+   "chars": 555,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122741681",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "a3184b7df90772dfe20a6ce0aeb3cbde009e87cf1e610da402a1a088a4761cf1",
+   "chars": 1225,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "903d50138b7847fb390b06a42b5a3f021831c5990b70fd637f282b74d294c305",
+   "chars": 2340,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027256",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "6be3ea212876007026292e6d608c23d1ef996e5eac02b624113f169883574d43",
+   "chars": 862,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/volleyball/6400451",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "953329358e3d845ee76538f36c2939af79cfb34a01e9c89833fa4a46f57a84db",
+   "chars": 273,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "8ca237677a5ba4e88e49bff44be9e232028954f90b57c212998cccb02316e5f5",
+   "chars": 3061,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "e35a959ea37a3b637dc4988cd10fc0637de569674eba5c7d86f04c88e0f372cb",
+   "chars": 3430,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612280703001/",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "d260685fc071f08b1dbf021e3c792f8afb7ad4fc1cfa069e6d2d1bbfda81b292",
+   "chars": 408,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6386336",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "f8d5ff7579b4e0031c3ca84a6f35bf1fe23f0ee7daabb5d99f6378495d989147",
+   "chars": 149,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/article/202612281516003/",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "fb8b7fd24a1ffb33caa35700ab52ecf562d12806d23ab79e4cfad471e8355836",
+   "chars": 572,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6386336",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "c709b32fce1b0e2bb008781a07baea105138d9e1ba634ec28a82fa771e6106da",
+   "chars": 284,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261228000240",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "fc3a70bd11d541a66dad3b5c6c6fcd7947c7031a6161696c9e0238f69301afa1",
+   "chars": 684,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/gwangju-jeonnam/6373852",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "dd95890c8bc6d97c3b41b85dcd8204d55ff71771d521bd1dd2c462d9710069e8",
+   "chars": 457,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612041456001/",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "c4554adba88ef0089f426a64d5dacb3ce8d0580a0ce8f430d8909c96b23a8da5",
+   "chars": 845,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/society/weather-disaster/6399671",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "02ae3954c25efffaff1b56a4765c30e24e1d49ad91dbc545fa154b377b9345d3",
+   "chars": 292,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261227000208",
+   "fetched_at": "2026-12-29T07:41:23+09:00",
+   "sha256": "32c7df18bee6c7ecbbf716b7a0ba8a8760fd91245b19c0a75e4e237aba1d4882",
+   "chars": 625,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
