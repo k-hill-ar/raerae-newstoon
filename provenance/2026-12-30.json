@@ -120,6 +120,38 @@
    "chars": 316,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612297571i",
+   "fetched_at": "2026-12-30T08:42:22+09:00",
+   "sha256": "74f786254f13d27129853d64cec48aedc2cea5aa1f263e4af8aee32f14751217",
+   "chars": 360,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://m.sedaily.com/article/20132247",
+   "fetched_at": "2026-12-30T08:42:22+09:00",
+   "sha256": "7c77317d853752d22e7dbdd689b5dd181e67051ec21e2f50b5253c18cec87f95",
+   "chars": 284,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261229/korea-moves-to-protect-iconic-gat-hats-as-national-heritage",
+   "fetched_at": "2026-12-30T08:42:22+09:00",
+   "sha256": "65570aade9a7d6902d044d121b0c7aa2f81c9ec28b0026056d822b1df2286e41",
+   "chars": 575,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0115_202510060833482727",
+   "fetched_at": "2026-12-30T08:42:22+09:00",
+   "sha256": "4ca9a10e9531e11fc1c35cf515af57e3f6652288deff80f62342129cab00a0e2",
+   "chars": 125,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
