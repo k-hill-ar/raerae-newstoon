@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-30",
+ "sources": [
+  {
+   "url": "https://www.sciencedaily.com/",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "d1c40348adb68468419ff48646b262f222af31900dc00ad8e1ad7f8e6a5dd661",
+   "chars": 5469,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "054a60fe50fe368834cec529813ca5623590fb669908a8dd0608c23bc5a3016a",
+   "chars": 1126,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/life-culture/cultural-policy/6400996",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "91b85d1fdb94a0c2812e8e668c1640344e63a18dec2b68c35f395df3f59ede34",
+   "chars": 441,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612291155001/",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "2d0c6f954fc4107b050e23e2a1e8329d3ca01ce3bd18f0c09a37b906020409bc",
+   "chars": 1429,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261229000386",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "568d85c8914ed0cda3da830aee381b9f59dc64ce722b41f56d98eba01d7996f6",
+   "chars": 490,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/mission/msl-curiosity/",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "9102c0511558bf5f71a6a007e507b69bbb8cd235851d40b3f84db93887fd368d",
+   "chars": 940,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6401365",
+   "fetched_at": "2026-12-30T07:39:58+09:00",
+   "sha256": "b985f49558f0b41631c176a863271aa4f40fe78dba44e25b56d48f561a17b77f",
+   "chars": 538,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/article/202612290707006/",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "4e2088c01acde4494ffd74d3ae9bdc40a6ef393f5e886a2e754d40db02970c9f",
+   "chars": 1316,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "3311ddf9bafe8152c32e6f39bb5164eee602c1812dd939804c9eb0239fa84465",
+   "chars": 1919,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122973966",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "2f39dc98ec027975948c6f249cd8f164328dfade15db110d31773ce50f3a7887",
+   "chars": 945,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/article/202612292155003/",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "96ccbe0b6993f31a7f056d1a9e48f1c9d02eca8858c492c92848740bb5dd43b0",
+   "chars": 524,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6401099",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "d220e6463387a01b05b24daeafbf16eb122b4264099c4c3042ff04d2b1fe06cb",
+   "chars": 430,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/en/article/202612291008007/",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "7a07c0956cb2f8b72eb7655e500fa002ab4a7b236997d73fc04c3ebc4c77d5a0",
+   "chars": 1520,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261229001221",
+   "fetched_at": "2026-12-30T07:39:59+09:00",
+   "sha256": "cb541dc8943b2eee09531d5d6f5ab9e6dbaea8baf745088eab7ee7099afd26f6",
+   "chars": 949,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/basketball/6402304",
+   "fetched_at": "2026-12-30T07:40:09+09:00",
+   "sha256": "dc2b92fb9068060c1d67d53c8343e0645e4718423f311f8e49b8befa64ad7ffd",
+   "chars": 316,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
