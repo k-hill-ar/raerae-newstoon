@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "candidates": [
+    {
+      "emoji": "🚁",
+      "group": "과학·기술",
+      "title": "드론이 내려놓는 오뚝이, 나쁜 가스를 찾는다!",
+      "summary": "한국화학연구원과 한국기술교육대 등 공동 연구팀이 드론으로 옮기는 가스 센서를 개발했다. 뜨겁게 데우지 않고 자외선으로 이산화질소를 알아내며, 평평한 모양의 기존 센서보다 반응이 약 120배 크다.",
+      "hook": "왜 하필 넘어져도 일어나는 오뚝이 모양일까요? 스펀지처럼 구멍이 많으면 왜 냄새 탐정이 더 똑똑해질까요?",
+      "sources": [
+        "https://www.khan.co.kr/article/202612301401001/",
+        "https://www.news1.kr/local/daejeon-chungnam/6401484"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "박동원 떠난 LG 안방, 23살 이주헌이 지킬까?",
+      "summary": "4년 동안 LG 주전 포수였던 박동원이 두산으로 옮기면서, 2003년생 이주헌이 새 주전 후보로 떠올랐다. 이주헌은 2026년 포수로 346이닝을 뛰었고, 베테랑 김민식도 함께 준비한다.",
+      "hook": "포수는 왜 '안방마님'이라고 불릴까요? 선배의 큰 빈자리를 맡게 된 젊은 포수의 도전을 응원해 봐요!",
+      "sources": [
+        "https://www.newspim.com/news/view/20261230000035",
+        "https://www.osen.co.kr/article/G1112927568"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🔭",
+      "group": "우주·천문",
+      "title": "우주의 눈 '제임스웹', 다섯 살이 됐어요!",
+      "summary": "2021년 12월 25일 우주로 떠난 제임스웹 우주망원경이 발사 5년을 맞았다. 테니스장만 한 햇빛 가리개를 펴고 거울 18조각을 맞춘 뒤, 우주 초기의 별과 은하를 찾고 먼 행성의 대기를 살펴 왔다.",
+      "hook": "거울을 왜 한 장이 아니라 18조각으로 만들었을까요? 아주 멀리 보면 왜 아주 옛날 우주가 보일까요?",
+      "sources": [
+        "https://science.nasa.gov/asset/webb/webb-5-years-since-launch/",
+        "https://www.news1.kr/it-science/general-science/6398348",
+        "https://www.khan.co.kr/science/aerospace/article/202112252242001"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🖼️",
+      "group": "문화·세계",
+      "title": "24년 만에 돌아온 절 그림, 보물이 된다!",
+      "summary": "잃어버렸다가 2023년에 돌아온 포항 보경사의 불교 그림 '영산회상도'가 '팔상도'와 함께 보물로 지정 예고됐다. 국가유산청은 12월 30일 이 그림을 포함한 8건을 예고했고, 30일 동안 의견을 들은 뒤 심의한다.",
+      "hook": "그림에 적힌 기록이 망가졌는데 언제 그린 그림인지 어떻게 알아냈을까요? 짝꿍 그림이 결정적 힌트였대요!",
+      "sources": [
+        "https://www.khan.co.kr/article/202612301022001/",
+        "https://www.news1.kr/life-culture/cultural-policy/6402412"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🚢",
+      "group": "경제·생활",
+      "title": "우리나라 수출, 처음으로 1조 달러 넘었다!",
+      "summary": "2026년 우리나라가 다른 나라에 판 물건값이 사상 처음 1조 달러를 넘었다. 미국, 독일, 중국에 이어 세계 네 번째이며, 반도체와 컴퓨터가 큰 몫을 했다.",
+      "hook": "1948년 수출은 약 1,900만 달러였대요. 약 80년 만에 5만 배 넘게 커진 비결은 뭘까요?",
+      "sources": [
+        "https://www.news1.kr/economy/idustry-trade/6402836",
+        "https://www.hankyung.com/article/2026111974217"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

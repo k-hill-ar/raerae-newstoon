@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-31",
+ "sources": [
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "cd2d79f38aadc40e5320c136c882413e26958b667b88f40ad3fce0a961418104",
+   "chars": 1545,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612301022001/",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "c3b0f56767e5dd6f8c246cfd9c1081f1f12f54715f85af1ffeaee6ded89a1943",
+   "chars": 719,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/life-culture/cultural-policy/6402412",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "6e5611e350526bb85303d19c0876848f42dbf6b6c820494e03fd3aed5c7d506d",
+   "chars": 533,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "c5555ff83ee4ca1363a3ae3dee86dbb2bca91f0a6b3c8ff0280353503c7995a4",
+   "chars": 1659,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/science-research/astromaterials/nasa-finds-lunar-regolith-limits-meteorites-as-source-of-earths-water/",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "3dfa424e5f99ca5dce61d7cb260c35ef3873e318a85acd491e6978dfb65be7e6",
+   "chars": 1478,
+   "allowed_domain": true,
+   "flags": [
+    {
+     "kind": "AI 호출",
+     "excerpt": "ith using triple oxygen isotopes, which act as \"fingerprints\" of impactors and are les"
+    }
+   ]
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261230000035",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "7e20fdfbcf76f346696f451756baeb7be31fcfae312990a8c53736a383f1bb9c",
+   "chars": 1097,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6402763",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "98ce1e521c3078dd36fb62df9e4348136f37a5c9645827e67ea6bb32c1697a4e",
+   "chars": 776,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.osen.co.kr/article/G1112927568",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "848102ab3d247e295de122a74a27d045a64ba2936c7a5d2f7c5d77f6ce4848a7",
+   "chars": 1140,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026069",
+   "fetched_at": "2026-12-31T07:40:58+09:00",
+   "sha256": "904e5f04ffc38cd3a71a4ca5d11d61571bce0bd921817807aab9fd827905c67e",
+   "chars": 1208,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/idustry-trade/6402836",
+   "fetched_at": "2026-12-31T07:40:59+09:00",
+   "sha256": "e50994bf48bd24eeac16a4570f8d6ce55643fa492ccccae61c07acf076eaa92d",
+   "chars": 480,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6401484",
+   "fetched_at": "2026-12-31T07:40:59+09:00",
+   "sha256": "8b47a98e29fab33227ea5385acfd9a992e8269f975c99e1b3a74418fef0a7f98",
+   "chars": 725,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612301401001/",
+   "fetched_at": "2026-12-31T07:40:59+09:00",
+   "sha256": "9d4b9d2c7133dae1140dfa86f4331623fe6eb5c7ac8c2c14bd4ae726599fa87b",
+   "chars": 885,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026111974217",
+   "fetched_at": "2026-12-31T07:40:59+09:00",
+   "sha256": "fad772762c2928a2ddb2b402078d4edf88fff8c74e0eee3f263a57e620920f19",
+   "chars": 713,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/trend/6359396",
+   "fetched_at": "2026-12-31T07:40:59+09:00",
+   "sha256": "dee6559eb5100f332bf242b289e9f299f36054ce83dc86794edb88080ae44cbd",
+   "chars": 745,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/it-science/general-science/6398348",
+   "fetched_at": "2026-12-31T07:41:43+09:00",
+   "sha256": "77f0b5d361fb4a40bd5f4a30cc7567cabe6fa5ec3ae4db34b0fd113c6209e82d",
+   "chars": 695,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "fetched_at": "2026-12-31T07:41:43+09:00",
+   "sha256": "67c18f5688b051be3665c50d61f6b570dd93b90e1732471563107ccebb1bb782",
+   "chars": 2941,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/asset/webb/webb-5-years-since-launch/",
+   "fetched_at": "2026-12-31T07:41:44+09:00",
+   "sha256": "00031f1164e1da2c771e66cd1bcc72a1f80d2f3666f667d8b25554b6fe5ecae6",
+   "chars": 1304,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/science/aerospace/article/202112252242001",
+   "fetched_at": "2026-12-31T07:41:44+09:00",
+   "sha256": "5194e4ccf2eec3421727a1cc199faee6eeccf04e7a5476e9d8e838f49baf569f",
+   "chars": 1209,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
