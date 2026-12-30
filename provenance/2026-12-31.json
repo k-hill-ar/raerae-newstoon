@@ -149,6 +149,78 @@
    "chars": 1209,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612301401001/",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "a8d53bf6be4f1afdb0f24ee90ff45235be710d778cb43a368eeea746d7dae33b",
+   "chars": 317,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/daejeon-chungnam/6401484",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "c5aa9ecf959a6e9f5c442b91b587a5fc0ba8cc9ed698c31f0237b3941b5e58e4",
+   "chars": 151,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/en/article/202612302042087/",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "e8ffaa4ace6db23c22f573f938bb5c198fb21aa93744e813728f45929f0472ba",
+   "chars": 344,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/200410131739511",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "1a37c49121899ef76c4ca818364b595e773dc011f2afc98434bee1fc8bb3b4d1",
+   "chars": 99,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2017/08/170811124813.htm",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "4d5259311ac05240c03988bb0fe9df2c63d697698f5e98a7671b03ef77f91a92",
+   "chars": 201,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.jpl.nasa.gov/news/nasa-plans-test-of-electronic-nose-on-international-space-station/",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "de6ac82b5cb8cfc2cce1c87515dc62d60d80e28b03952431da8001ef71c0351e",
+   "chars": 268,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2009/09/090910235638.htm",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "f76243747cfdb283e26e63551c3113ca23789b227e916bbf0f4be2dd6c1da25a",
+   "chars": 219,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://airquality.gsfc.nasa.gov/no2",
+   "fetched_at": "2026-12-31T08:13:20+09:00",
+   "sha256": "e6432101128358ac29f0d3704196b3b0f3f28261ea8c8946d7453745c037fe0b",
+   "chars": 153,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0104_202511261400543012",
+   "fetched_at": "2026-12-31T08:13:31+09:00",
+   "sha256": "74bd27bfaf678555cb4320cd159a27f2c78f8f56f7afa4069ed5bfdd7e35d1b6",
+   "chars": 65,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
