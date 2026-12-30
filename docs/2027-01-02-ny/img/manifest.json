@@ -1,0 +1,42 @@
+{
+ "p1": {
+  "hash": "9dd1652e5a5835bc",
+  "model": "codex",
+  "ratio": "5:4"
+ },
+ "p2": {
+  "hash": "718e210aadf66bbd",
+  "model": "codex",
+  "ratio": "2:3"
+ },
+ "p3": {
+  "hash": "stock:pika-intro-a",
+  "model": "stock",
+  "stock": "pika-intro-a"
+ },
+ "p6": {
+  "hash": "ce3527f9bc79297d",
+  "model": "codex",
+  "ratio": "4:3"
+ },
+ "p7": {
+  "hash": "1182ae735569cd7c",
+  "model": "codex",
+  "ratio": "4:3"
+ },
+ "p8": {
+  "hash": "9761b109ee313cd6",
+  "model": "codex",
+  "ratio": "4:3"
+ },
+ "p9": {
+  "hash": "2be7b6a9f26c7f89",
+  "model": "codex",
+  "ratio": "4:3"
+ },
+ "p10": {
+  "hash": "stock:ending-c",
+  "model": "stock",
+  "stock": "ending-c"
+ }
+}
