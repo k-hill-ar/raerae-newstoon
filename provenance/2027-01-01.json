@@ -1,0 +1,141 @@
+{
+ "date": "2027-01-01",
+ "sources": [
+  {
+   "url": "https://www.sciencedaily.com/breaking/",
+   "fetched_at": "2027-01-01T07:42:45+09:00",
+   "sha256": "cec336c04278d92d1e7de978f102f4c1850afcaebd8686c6f5666e531213dcbb",
+   "chars": 34476,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/sports/20261218/kbo-to-have-earliest-start-to-season-in-2027",
+   "fetched_at": "2027-01-01T07:42:45+09:00",
+   "sha256": "5757740febcb1b0787d83e3cf58950e0210fe5af79769d129ac6537fe023f428",
+   "chars": 1099,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "fetched_at": "2027-01-01T07:42:45+09:00",
+   "sha256": "fb1782ca78c10db50b36b4b28f3413a70b56e0b06d5fd8ad39c3bcedec139eb5",
+   "chars": 1796,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "7ccf665b8798ebe94411a933f60bdab72b4c6dec329893f46f325eba19af0183",
+   "chars": 1696,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612311904005/",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "e0ac9b9632f9558dd6b600eb99b6864f40bd75ffebafb6998577b4c30784e676",
+   "chars": 3461,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6391566",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "16ae35767679c3f9d1468070edd4799e35ad78e2b8233ed227b8d79eb3407e2d",
+   "chars": 597,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "cbbfa1f9818cd3160e9fcbf12dbcd9d3f12c255235edba103ee29a3052912aca",
+   "chars": 3073,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "af914bc7c748f1de33b1c6478b391b8e7b998ca11e130f368de612a24e82bad6",
+   "chars": 3585,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261218000780",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "63c5b4f4b1bd4e733cd40c1aee5d4626f5542923685e6b9d1841bcec2236b441",
+   "chars": 1050,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/economy/trend/6403938",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "d9d8ba924334f03c894c98abb67959c4028f8f7f255a1002f49125f59688b0a4",
+   "chars": 415,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612201656001/",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "13dd5af1d6e79befbefb09791c9ac98c52205753c38b6a6c3f155e5ec98182b0",
+   "chars": 1148,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261231000226",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "b8579c5609d8c11261fd9c569f75551f95cf01de943f0bd4ce8bf27a0589246e",
+   "chars": 1517,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0115_202602270429385450",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "593ce10448746a294e9e9934780ff05e61278ed6b1984922d7cb2039e3de5b04",
+   "chars": 756,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.nasa.gov/missions/chandra/nasas-chandra-reveals-stars-inner-conflict-before-explosion/",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "32bdccf31701f52a90eae5e7217694b714434f54647148d839412f41d7a6c750",
+   "chars": 2180,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202610072235005",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "ee250fdd210cf0dcc7925fa4e7c6600e270fd852d37657763c8ccc799924b5e5",
+   "chars": 739,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025753",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "6d3f943bc28f516ab8b058ff8036a563b6c82b4c607ef65f7b34bb9897e8ec70",
+   "chars": 922,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/A2026022512460001428",
+   "fetched_at": "2027-01-01T07:42:46+09:00",
+   "sha256": "d6f53105102da917c48a5ed48a650b21a5a7224702fa7532fb7215ce7a0f0e03",
+   "chars": 1028,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}

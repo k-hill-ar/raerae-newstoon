@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-01",
+  "candidates": [
+    {
+      "emoji": "⚾",
+      "group": "야구·스포츠",
+      "title": "LG의 새 임시 집! 3월 20일 한화와 개막전",
+      "summary": "2027년 프로야구가 3월 20일 시작한다. 정든 잠실야구장은 2026년을 끝으로 문을 닫았고, LG는 잠실 주경기장에 마련되는 임시 야구장에서 한화와 첫 경기를 치른다. 옛 야구장 자리에는 돔구장이 들어설 예정이다.",
+      "hook": "달리기와 축구를 하던 경기장이 어떻게 야구장으로 변신할까요? 정든 야구장과 헤어진 LG 팬 형제의 마음도 들어 봐요!",
+      "sources": [
+        "https://www.koreatimes.co.kr/sports/20261218/kbo-to-have-earliest-start-to-season-in-2027",
+        "https://www.newspim.com/news/view/20261218000780",
+        "https://www.khan.co.kr/article/202610072235005"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🐘",
+      "group": "동물·식물",
+      "title": "코끼리 뭄미도 기다려요! 부산동물원 새 출발",
+      "summary": "2020년에 문을 닫은 부산의 동물원이 시가 운영하는 동물원으로 바뀌어 2027년 다시 열 준비를 하고 있다. 사육사들은 얼굴 안쪽으로 자란 코끼리 뭄미의 상아를 여러 번에 나눠 조금씩 자르며 돌보고 있다.",
+      "hook": "덩치 큰 코끼리가 톱을 무서워하지 않게 하려면 어떻게 할까요? 톱이 닿을 때마다 간식을 주는 훈련의 비밀을 알아봐요!",
+      "sources": [
+        "https://www.khan.co.kr/article/202612201656001/",
+        "https://www.hankookilbo.com/news/article/A2026022512460001428",
+        "https://www.ytn.co.kr/_ln/0115_202602270429385450"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "💥",
+      "group": "우주·천문",
+      "title": "별이 폭발하기 직전, 속이 뒤섞였다?",
+      "summary": "제임스웹 우주망원경이 폭발한 별의 흔적 '카시오페이아 A'의 먼지를 조사했다. 별이 폭발하기 전, 어쩌면 겨우 몇 시간 전에 속의 층들이 서로 섞였다는 생각을 뒷받침하는 결과다. 11월에 발표된 연구가 연말에 다시 소개됐다.",
+      "hook": "이미 사라진 별의 마지막 순간을 먼지만 보고 어떻게 알아냈을까요? 우주 탐정이 되어 단서를 찾아봐요!",
+      "sources": [
+        "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+        "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+        "https://www.nasa.gov/missions/chandra/nasas-chandra-reveals-stars-inner-conflict-before-explosion/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "📝",
+      "group": "과학·기술",
+      "title": "새해 결심은 작심삼일? 10명 중 6명은 지켰다!",
+      "summary": "스웨덴 스톡홀름대 연구팀이 새해 결심을 한 사람들을 1년 동안 살펴봤다. 1년 뒤 설문에 답한 453명 가운데 59.4%가 결심을 전부 또는 일부 지키고 있다고 했다. 1월 말에는 81%, 4월에는 67%였다.",
+      "hook": "오늘은 새해 첫날! '하지 않기'보다 '새로 해 보기' 결심이 조금 더 잘 지켜졌대요. 형제는 어떤 결심을 할까요?",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+      ],
+      "rejected_sources": [
+        "https://biz.heraldcorp.com/article/10983288"
+      ],
+      "guard": {
+        "status": "review",
+        "reasons": [
+          "출처 허용 목록 밖 도메인(biz.heraldcorp.com) → 제외",
+          "허용 사이트 출처가 1곳뿐(최소 2)"
+        ]
+      }
+    },
+    {
+      "emoji": "🛒",
+      "group": "경제·생활",
+      "title": "2026년 물가 2.7% 올랐다! 3년 만에 최고",
+      "summary": "2026년 소비자물가가 2025년보다 평균 2.7% 올랐다고 12월 31일 발표됐다. 2023년의 3.6% 이후 가장 많이 오른 것이다. 특히 석유류는 12.6%, 컴퓨터는 24.8% 비싸졌다.",
+      "hook": "1만 원 하던 장바구니가 평균 1만 270원이 된 셈이에요. 수많은 물건값을 어떻게 숫자 하나로 나타낼까요?",
+      "sources": [
+        "https://www.news1.kr/economy/trend/6403938",
+        "https://www.newspim.com/news/view/20261231000226"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}
