@@ -136,6 +136,174 @@
    "chars": 1028,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.koreatimes.co.kr/sports/20261218/kbo-to-have-earliest-start-to-season-in-2027",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "a50505452499227f701c21d1f577c135d22bce35f01cf18485c8eb0c9c5bbf64",
+   "chars": 1351,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202610072235005",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "c4042858c06341831aebdf475dd394b28b2f860dd67ca44dc8d367852f8b5fe2",
+   "chars": 588,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261218000780",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "b929ea082b9a0b8f648f44a4abbad037926d3656609081c8fdf9d193233ac5bd",
+   "chars": 540,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/article/202605140900006/amp",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "496c3edad86bfa739608319f68ee5b37f83bdb34eb07984fe4356685c074cbca",
+   "chars": 366,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/photos/8260562",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "2d6ab708f376c9c6bf99beb5ce53df0ad9e67cfc1b93d68b9f693f29cb8b54b5",
+   "chars": 673,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6327260",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "9ed4c7c153c632ab5bc1f9e31ef383c8c105d6a158aba6243d67280e57bdae0d",
+   "chars": 411,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026100426761",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "2de26e927fc0e53ee3f8d3caff501fde471f2c68b14da35bec34991aa5721514",
+   "chars": 548,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/A2026101217090003800",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "65750747225e5b4aa39bab5db0d4bcd1f91e11ea440221b9378a3e734af137b0",
+   "chars": 662,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/article/202611141700003",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "ffda8af2b617b6448c73786186a942fbcf207cd017266fde07ae0e045d93b64c",
+   "chars": 865,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008588562",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "af48f1e9f14e20cd29f6bffeee6aac3da6f6e7a4e2457219a2111d1c653d3fc0",
+   "chars": 832,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/A2024082009570000436",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "179ccf5b46dc4f3959c98a5a4b6a23a04904072ef3c70a2f042ebaeed6e8cd99",
+   "chars": 411,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=294259",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "25780acf1b787c222a7c767e044ec7b859c9c317016dc8c483040945f928ee5e",
+   "chars": 917,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=292200",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "f1f99ad5461c0115f896dd4c2449c94492b579a800f8312c9d267db869f5facd",
+   "chars": 354,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202407091000001",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "51d60133a54a3a152738115ea58f576df7e843e125ef169565c91f0ad62bf50b",
+   "chars": 953,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=690597",
+   "fetched_at": "2027-01-01T08:43:23+09:00",
+   "sha256": "ff7f8340509a80c4a2c146fd72cdf62fe25e2fe41e8ea3e4e16b4f17a58834af",
+   "chars": 810,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://mobile.newsis.com/view.html?ar_id=NISX20180509_0000303526",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "e517ca30c3f032ff9c39724bf6c625452a8acc9dff63e4eb8054f4788ce8795c",
+   "chars": 730,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201906301476396268",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "3b55f652744aa8bb4f001b685bd2b9c88174cc1a3ceb69c8b1a3c7df27b621f1",
+   "chars": 712,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026102168441",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "fdbc7086a09619347918d06129d1fe332d30af0f14ca084b761b19b6a3b4f077",
+   "chars": 1134,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://news.sbs.co.kr/news/endPage.do?newsId=N1004749502",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "d4f749b0a24b08e36e99c53f147569740b29527c15567fb165d3ace478b951cb",
+   "chars": 448,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/photos/8260555",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "d9f2fe7f2c157b1053beff031a3a561a3ca8f3299bcd140f826cd14c53c362a9",
+   "chars": 614,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://sports.khan.co.kr/sports/sk_index.html?art_id=201906301001003&sec_id=510301",
+   "fetched_at": "2027-01-01T08:43:24+09:00",
+   "sha256": "7615530fe9558a26b3cacdb90b7ebdc7f90e29e0fd45923d3d6686a2cd1d1723",
+   "chars": 563,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
