@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-02",
+  "candidates": [
+    {
+      "emoji": "🌠",
+      "group": "우주·천문",
+      "title": "1월 4일 새벽, 새해 첫 별똥별 쇼!",
+      "summary": "사분의자리 유성우가 1월 4일 새벽 찾아와요. 올해는 달이 가느다란 그믐달이라 밤하늘이 어두워서 흐린 별똥별까지 보기 좋아요.",
+      "hook": "'사분의자리'는 지금은 사라진 별자리예요! 게다가 별똥별 부스러기를 남긴 소행성 2003 EH1은 '죽은 혜성'일지도 몰라요.",
+      "sources": [
+        "https://www.newsis.com/view/NISX20261228_0003926212",
+        "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+        "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+        "https://www.khan.co.kr/article/202612280945001"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🏀",
+      "group": "야구·스포츠",
+      "title": "새해 첫 경기 3점슛 4개! 이현중의 NBA 꿈",
+      "summary": "NBA에 도전하는 이현중이 1월 1일 미국 G리그 경기에서 3점슛 5개 중 4개를 넣어 팀의 133-127 승리를 도왔어요. G리그는 NBA 바로 아래에서 선수를 키우는 리그예요.",
+      "hook": "야구의 2군처럼 농구에도 꿈을 키우는 무대가 있어요. 5개 중 4개면 성공률이 몇 퍼센트일까요?",
+      "sources": [
+        "https://www.newspim.com/news/view/20270101000099",
+        "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028121"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🤖",
+      "group": "과학·기술",
+      "title": "춤추던 로봇, 이제 일하러 간다!",
+      "summary": "1월 6일부터 9일까지 미국에서 열리는 기술 전시회 CES 2027에서 삼성전자가 직접 만든 사람 모양 로봇을 처음 공개하고, LG전자는 두 다리로 걷는 로봇을 선보일 예정이에요.",
+      "hook": "한쪽은 섬세한 손, 한쪽은 두 다리로 승부! 로봇에게는 전구 돌려 끼우기가 왜 어려울까요?",
+      "sources": [
+        "https://www.newspim.com/news/view/20261229000308",
+        "https://www.khan.co.kr/article/202611292025005",
+        "https://www.news1.kr/industry/general-industry/6404902"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🎣",
+      "group": "문화·세계",
+      "title": "꽁꽁 언 강 위로! 산천어축제 9일 개막",
+      "summary": "강원 화천 산천어축제가 1월 9일부터 31일까지 23일 동안 열려요. 강원도가 축제장 세 곳의 물을 검사했더니 배탈을 일으키는 병원성 대장균이 나오지 않았어요.",
+      "hook": "삿포로, 하얼빈, 캐나다 축제와 함께 세계 4대 겨울 축제로 꼽혀요. 물이 깨끗한지 물벼룩으로도 알아본대요!",
+      "sources": [
+        "https://www.news1.kr/local/kangwon/6399352",
+        "https://www.khan.co.kr/article/202612301020001/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    },
+    {
+      "emoji": "🚌",
+      "group": "경제·생활",
+      "title": "13~18살 버스비, 30% 돌려받는다!",
+      "summary": "대중교통비를 돌려주는 '모두의카드'의 만 13~18세 환급률이 1월 1일부터 20%에서 30%로 올랐어요. 붐비지 않는 정해진 시간에 타면 60%까지 돌려받아요.",
+      "hook": "왜 한가한 시간에 타면 더 많이 돌려줄까요? 사람들이 나눠 타게 만드는 경제의 비밀이 숨어 있어요.",
+      "sources": [
+        "https://www.hankyung.com/article/202612312705i",
+        "https://www.khan.co.kr/en/article/202612311525037/"
+      ],
+      "guard": {
+        "status": "ok",
+        "reasons": []
+      }
+    }
+  ]
+}

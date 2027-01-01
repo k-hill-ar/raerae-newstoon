@@ -1,0 +1,141 @@
+{
+ "date": "2027-01-02",
+ "sources": [
+  {
+   "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "795c796f7b5c5129f6fc2230ce8ae484c1cac909926d8852d97c937b99e9bbd5",
+   "chars": 552,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/it-science/general-science/6404770",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "e5237097bcdc056adc343a7c20b8b8ff346ec5a5f5b747bc97ceab947a1983f6",
+   "chars": 539,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261228_0003926212",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "407a85101170f5c3515c6038b1e638201e17ee9d58524111b04a31dbd031c92e",
+   "chars": 1142,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/local/kangwon/6399352",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "fda6a056e7beb209a268147a470359db6e07f241a8d47633b6a176e80a71a0a7",
+   "chars": 566,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "c78c8565cc74ad0f046bb3a9adfb9573c74c66c693109b9dc6e0773120b43eba",
+   "chars": 1481,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/sports/baseball/6404305",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "ec72aba0e02ae695aee22e0425234d2d31fd5f812e14f94313dd97d33a8d8967",
+   "chars": 661,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20270101000099",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "85629d6bdb484ffa900575cdf78e2182899a8c41e36b52248eb34fb1ca258969",
+   "chars": 915,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612301020001/",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "ecc705dcaa03e8173289422db0b079968101a149d9dd9c0868c4b1b4b8eafc11",
+   "chars": 999,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028121",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "94480fab81bd0ae18a70770cf313dfb0eec7521142a425049e94ac0d638dde0b",
+   "chars": 1223,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "400b9d0db0d60394afd2785bcaa12736df8050ee0161e8873af1d9e2c5342911",
+   "chars": 1693,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612280945001",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "5bdf11867248f7b91fcb4f6d56e938d8226947d1068d59103f0af99a269989bf",
+   "chars": 550,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026122136861",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "ea3b2bea54f2ea01a8711ace40870f8bc2c8403288d15a0fe9a49fcfdf1bf42c",
+   "chars": 1096,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.news1.kr/industry/general-industry/6404902",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "4093762ef8e3a6b1e9d02e72877000bff56dfa1e45c311fa5041e2a95e01a3ba",
+   "chars": 823,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/en/article/202612311525037/",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "8f53cc1779cb620a0612d6859e24b43fc55a56639d2fd4b0445c90be8d2d3965",
+   "chars": 1993,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankyung.com/article/202612312705i",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "8158650196d5c5a9c14dc8b7e4f3e3ba600f290ee78edb88ecd71827e03dfdc9",
+   "chars": 1359,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202611292025005",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "45be6cea1cd563b4d8d8064b45492f2dab2133b75375ad48b6678512a04174d3",
+   "chars": 802,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.newspim.com/news/view/20261229000308",
+   "fetched_at": "2027-01-02T07:39:58+09:00",
+   "sha256": "f5674b4b59480a2923d74c0b75c2a3bf9e9c64005b803c832b65eb7661f566f6",
+   "chars": 2413,
+   "allowed_domain": true,
+   "flags": []
+  }
+ ]
+}
