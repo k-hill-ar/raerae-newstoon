@@ -136,6 +136,70 @@
    "chars": 2413,
    "allowed_domain": true,
    "flags": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261228_0003926212",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "6c794aef652906979579a771de01d98590076f2aa6bde77221e2a352b4c29bf2",
+   "chars": 232,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "bff60d763aaf9038d19343263ef8915830b1890664bc50fd4cb371b9bc36e0ae",
+   "chars": 443,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "851ddc35d7a68bf9129d73da6c73c9dd689d532a2ff81d5c1348a584eea4d1c7",
+   "chars": 712,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612280945001",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "13b7b46e3a5f2e1d061090ea0a9e8ef2333999d7ac1e21b7bfb7fa70ec020a13",
+   "chars": 104,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/News/Read/A2020070914010004003",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "3c1548844fae0d80747bef8e5140f75e183cf3bf78391b76411abe3cbfebcc7e",
+   "chars": 136,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://science.nasa.gov/image-article/apod-2024-january-11-quadrantids-of-the-north",
+   "fetched_at": "2027-01-02T08:11:43+09:00",
+   "sha256": "433910b530cff38628da4d35c4eeef1974b59d78ba2de60c6d570ad856ba275b",
+   "chars": 328,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.hankookilbo.com/news/article/201006201255949179",
+   "fetched_at": "2027-01-02T08:14:02+09:00",
+   "sha256": "58301100b4cb4ccd015e6d4b90d56365b00f25a9f8589d7f78ab8139db852ed9",
+   "chars": 113,
+   "allowed_domain": true,
+   "flags": []
+  },
+  {
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=391885",
+   "fetched_at": "2027-01-02T08:14:02+09:00",
+   "sha256": "ced3aa504d60423c277965bc6d895270c42446d686394bdf0570154208a55e4b",
+   "chars": 108,
+   "allowed_domain": true,
+   "flags": []
   }
  ]
 }
